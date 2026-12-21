@@ -1,0 +1,389 @@
+{
+ "format": "app-ingles-content",
+ "version": 1,
+ "drills": [
+  {
+   "id": "d01",
+   "type": "translate",
+   "pt": "Eu tomei café porque estava cansado.",
+   "answer": [
+    "I drank coffee because I was tired"
+   ],
+   "tags": [
+    "spelling",
+    "past-irregular"
+   ],
+   "explain": "coffee: dois f e dois e. because: be-cau-se."
+  },
+  {
+   "id": "d02",
+   "type": "translate",
+   "pt": "Amanhã eu vou ensaiar.",
+   "answer": [
+    "Tomorrow I'm going to rehearse",
+    "Tomorrow I am going to rehearse",
+    "I'm going to rehearse tomorrow",
+    "I am going to rehearse tomorrow"
+   ],
+   "tags": [
+    "spelling",
+    "going-to"
+   ],
+   "explain": "tomorrow: um m e dois r. rehearse: re-hear-se."
+  },
+  {
+   "id": "d03",
+   "type": "translate",
+   "pt": "O ensaio foi ontem.",
+   "answer": [
+    "The rehearsal was yesterday"
+   ],
+   "tags": [
+    "spelling"
+   ],
+   "explain": "rehearsal: re-hear-sal."
+  },
+  {
+   "id": "d04",
+   "type": "translate",
+   "pt": "Eu toco violão.",
+   "answer": [
+    "I play guitar",
+    "I play the guitar"
+   ],
+   "tags": [
+    "spelling",
+    "music"
+   ],
+   "explain": "guitar: gu-i-tar (o u vem antes do i)."
+  },
+  {
+   "id": "d05",
+   "type": "translate",
+   "pt": "Foi uma Missa linda.",
+   "answer": [
+    "It was a beautiful Mass"
+   ],
+   "tags": [
+    "spelling"
+   ],
+   "explain": "beautiful: b-e-a-u-tiful."
+  },
+  {
+   "id": "d06",
+   "type": "translate",
+   "pt": "Eu acredito em Deus.",
+   "answer": [
+    "I believe in God"
+   ],
+   "tags": [
+    "spelling",
+    "prepositions"
+   ],
+   "explain": "believe: i antes do e. Acreditar EM = believe in."
+  },
+  {
+   "id": "d07",
+   "type": "fill",
+   "prompt": "I go to church every ___ (quarta-feira).",
+   "answer": "Wednesday",
+   "en": "I go to church every Wednesday.",
+   "pt": "Eu vou à igreja toda quarta-feira.",
+   "tags": [
+    "spelling"
+   ],
+   "explain": "Wednesday: Wed-nes-day (o d não soa)."
+  },
+  {
+   "id": "d08",
+   "type": "fill",
+   "prompt": "We have rehearsal on ___ (sábado).",
+   "answer": "Saturday",
+   "en": "We have rehearsal on Saturday.",
+   "pt": "Nós temos ensaio no sábado.",
+   "tags": [
+    "spelling",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "d09",
+   "type": "fill",
+   "prompt": "My girlfriend ___ (pray) every night.",
+   "answer": "prays",
+   "en": "My girlfriend prays every night.",
+   "pt": "Minha namorada reza toda noite.",
+   "tags": [
+    "third-person"
+   ]
+  },
+  {
+   "id": "d10",
+   "type": "fill",
+   "prompt": "The priest ___ (bless) the water.",
+   "answer": "blesses",
+   "en": "The priest blesses the water.",
+   "pt": "O padre abençoa a água.",
+   "tags": [
+    "third-person",
+    "spelling"
+   ],
+   "explain": "-ss ganha -es: bless → blesses."
+  },
+  {
+   "id": "d11",
+   "type": "fill",
+   "prompt": "The dashboard ___ (show) the sales data.",
+   "answer": "shows",
+   "en": "The dashboard shows the sales data.",
+   "pt": "O dashboard mostra os dados de vendas.",
+   "tags": [
+    "third-person",
+    "work"
+   ]
+  },
+  {
+   "id": "d12",
+   "type": "fill",
+   "prompt": "He ___ (do) the whole ETL process.",
+   "answer": "does",
+   "en": "He does the whole ETL process.",
+   "pt": "Ele faz todo o processo de ETL.",
+   "tags": [
+    "third-person",
+    "work"
+   ],
+   "explain": "do → does, go → goes."
+  },
+  {
+   "id": "d13",
+   "type": "fill",
+   "prompt": "She ___ (have) a beautiful voice.",
+   "answer": "has",
+   "en": "She has a beautiful voice.",
+   "pt": "Ela tem uma voz linda.",
+   "tags": [
+    "third-person",
+    "spelling"
+   ],
+   "explain": "have → has na 3ª pessoa."
+  },
+  {
+   "id": "d14",
+   "type": "fill",
+   "prompt": "My friend ___ (teach) catechism.",
+   "answer": "teaches",
+   "en": "My friend teaches catechism.",
+   "pt": "Meu amigo dá aula de catequese.",
+   "tags": [
+    "third-person"
+   ]
+  },
+  {
+   "id": "d15",
+   "type": "fill",
+   "prompt": "I was ___ the gym ___ two hours.",
+   "answer": [
+    "at for",
+    "at, for"
+   ],
+   "en": "I was at the gym for two hours.",
+   "pt": "Eu estive na academia por duas horas.",
+   "tags": [
+    "prepositions",
+    "gym"
+   ],
+   "explain": "Responda as duas palavras: at ... for."
+  },
+  {
+   "id": "d16",
+   "type": "fill",
+   "prompt": "I play ___ Mass ___ Sundays.",
+   "answer": [
+    "at on",
+    "at, on"
+   ],
+   "en": "I play at Mass on Sundays.",
+   "pt": "Eu toco na Missa aos domingos.",
+   "tags": [
+    "prepositions"
+   ],
+   "explain": "Responda as duas palavras: at ... on."
+  },
+  {
+   "id": "d17",
+   "type": "fill",
+   "prompt": "My birthday is ___ March.",
+   "answer": "in",
+   "en": "My birthday is in March.",
+   "pt": "Meu aniversário é em março.",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "d18",
+   "type": "fill",
+   "prompt": "I usually pray ___ night.",
+   "answer": "at",
+   "en": "I usually pray at night.",
+   "pt": "Eu costumo rezar à noite.",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "d19",
+   "type": "fill",
+   "prompt": "We walked ___ the church together.",
+   "answer": "to",
+   "en": "We walked to the church together.",
+   "pt": "Nós caminhamos até a igreja juntos.",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "d20",
+   "type": "fill",
+   "prompt": "I listened ___ the homily carefully.",
+   "answer": "to",
+   "en": "I listened to the homily carefully.",
+   "pt": "Eu escutei a homilia com atenção.",
+   "tags": [
+    "prepositions",
+    "past-ed"
+   ],
+   "explain": "listen TO: sempre com to."
+  },
+  {
+   "id": "d21",
+   "type": "translate",
+   "pt": "Eu bebi água e corri na esteira.",
+   "answer": [
+    "I drank water and ran on the treadmill"
+   ],
+   "tags": [
+    "past-irregular",
+    "prepositions",
+    "gym"
+   ]
+  },
+  {
+   "id": "d22",
+   "type": "translate",
+   "pt": "Eu encontrei meu amigo depois da Missa.",
+   "answer": [
+    "I met my friend after Mass"
+   ],
+   "tags": [
+    "past-irregular"
+   ]
+  },
+  {
+   "id": "d23",
+   "type": "translate",
+   "pt": "Eu assisti a um vídeo do Padre Mike.",
+   "answer": [
+    "I watched a video by Father Mike",
+    "I watched a video from Father Mike",
+    "I watched a Father Mike video"
+   ],
+   "tags": [
+    "past-ed"
+   ]
+  },
+  {
+   "id": "d24",
+   "type": "translate",
+   "pt": "Nós cantamos e rezamos juntos.",
+   "answer": [
+    "We sang and prayed together"
+   ],
+   "tags": [
+    "past-irregular",
+    "past-ed"
+   ]
+  },
+  {
+   "id": "d25",
+   "type": "translate",
+   "pt": "Ela não veio ao ensaio ontem.",
+   "answer": [
+    "She didn't come to rehearsal yesterday",
+    "She didn't come to the rehearsal yesterday",
+    "She did not come to rehearsal yesterday",
+    "She did not come to the rehearsal yesterday"
+   ],
+   "tags": [
+    "past-neg-q",
+    "spelling"
+   ]
+  },
+  {
+   "id": "d26",
+   "type": "translate",
+   "pt": "Você foi à academia hoje?",
+   "answer": [
+    "Did you go to the gym today"
+   ],
+   "tags": [
+    "past-neg-q",
+    "gym"
+   ]
+  },
+  {
+   "id": "d27",
+   "type": "translate",
+   "pt": "Eu vou ao retiro no fim de semana que vem.",
+   "answer": [
+    "I'm going to the retreat next weekend",
+    "I am going to the retreat next weekend",
+    "I'm going to go to the retreat next weekend",
+    "I am going to go to the retreat next weekend"
+   ],
+   "tags": [
+    "going-to"
+   ]
+  },
+  {
+   "id": "d28",
+   "type": "translate",
+   "pt": "Eu vou ler a história de um santo hoje.",
+   "answer": [
+    "I'm going to read a saint's story today",
+    "I am going to read a saint's story today",
+    "I'm going to read the story of a saint today",
+    "I am going to read the story of a saint today"
+   ],
+   "tags": [
+    "going-to"
+   ]
+  },
+  {
+   "id": "d29",
+   "type": "fill",
+   "prompt": "Last night I ___ (think) about my future.",
+   "answer": "thought",
+   "en": "Last night I thought about my future.",
+   "pt": "Ontem à noite eu pensei sobre o meu futuro.",
+   "tags": [
+    "past-irregular",
+    "spelling"
+   ]
+  },
+  {
+   "id": "d30",
+   "type": "fill",
+   "prompt": "I ___ (teach) my girlfriend a new chord.",
+   "answer": "taught",
+   "en": "I taught my girlfriend a new chord.",
+   "pt": "Eu ensinei um acorde novo para a minha namorada.",
+   "tags": [
+    "past-irregular",
+    "spelling",
+    "music"
+   ]
+  }
+ ]
+}

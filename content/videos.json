@@ -1,0 +1,562 @@
+{
+ "format": "app-ingles-content",
+ "version": 1,
+ "videos": [
+  {
+   "id": "v01",
+   "title": "The Power of Prayer",
+   "channel": "Ascension Presents",
+   "youtubeId": "kiAMzghLcMA",
+   "topic": "oração",
+   "level": "A2",
+   "verified": "Confirmado: vídeo do canal Ascension Presents, com o Padre Mike Schmitz.",
+   "keywords": [
+    {
+     "en": "prayer",
+     "pt": "oração"
+    },
+    {
+     "en": "God's will",
+     "pt": "a vontade de Deus"
+    },
+    {
+     "en": "relationship",
+     "pt": "relacionamento"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What is the main topic of the video?",
+     "options": [
+      "Why and how we should pray",
+      "How to sing at Mass",
+      "The history of the Church"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "According to Fr. Mike, prayer invites us into...",
+     "options": [
+      "God's will",
+      "a perfect life without problems",
+      "a new job"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What does prayer do to our relationship with God?",
+     "options": [
+      "It makes it stronger",
+      "It ends it",
+      "It does not change it"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Fr. Mike uses real-life examples to show...",
+     "options": [
+      "what prayer is",
+      "how to cook",
+      "how to play guitar"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: Prayer is talking with ___.",
+     "answers": [
+      "God",
+      "the Lord",
+      "Jesus"
+     ]
+    }
+   ],
+   "summaryModel": "Fr. Mike explains that prayer invites us into God's will and makes our relationship with God stronger."
+  },
+  {
+   "id": "v02",
+   "title": "Confissão (sacramento da Reconciliação)",
+   "channel": "Ascension Presents",
+   "youtubeId": "",
+   "topic": "confissão",
+   "level": "A2",
+   "searchHint": "Ascension Presents Fr Mike Schmitz confession",
+   "keywords": [
+    {
+     "en": "confession",
+     "pt": "confissão"
+    },
+    {
+     "en": "sin",
+     "pt": "pecado"
+    },
+    {
+     "en": "mercy",
+     "pt": "misericórdia"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "In confession, who forgives our sins?",
+     "options": [
+      "God, through the priest",
+      "Only our friends",
+      "Nobody"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What is another name for confession?",
+     "options": [
+      "Reconciliation",
+      "Confirmation",
+      "Baptism"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "How does a person usually feel after a good confession?",
+     "options": [
+      "Peace and relief",
+      "More guilt",
+      "Angry"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: God is full of ___ (misericórdia).",
+     "answers": [
+      "mercy"
+     ]
+    },
+    {
+     "type": "open",
+     "q": "What was one idea from the video that you liked?",
+     "model": "I liked the idea that confession is not about fear, it is about God's mercy."
+    }
+   ],
+   "summaryModel": "The video says that confession is a meeting with God's mercy, and we can always come back to Him."
+  },
+  {
+   "id": "v03",
+   "title": "Esperança cristã",
+   "channel": "Ascension Presents",
+   "youtubeId": "",
+   "topic": "esperança",
+   "level": "A2",
+   "searchHint": "Ascension Presents Train Your Heart to Trust",
+   "keywords": [
+    {
+     "en": "hope",
+     "pt": "esperança"
+    },
+    {
+     "en": "trust",
+     "pt": "confiar"
+    },
+    {
+     "en": "future",
+     "pt": "futuro"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Christian hope is...",
+     "options": [
+      "trust in God's promises",
+      "just being optimistic",
+      "a kind of luck"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Hope is one of the three theological virtues. The other two are...",
+     "options": [
+      "faith and love",
+      "money and health",
+      "work and rest"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "When do we need hope the most?",
+     "options": [
+      "In hard times",
+      "Only on holidays",
+      "Never"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Write the English word for \"esperança\".",
+     "answers": [
+      "hope"
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Why do you need hope in your life? Answer in one sentence.",
+     "model": "I need hope because life is hard sometimes, and hope helps me trust God and keep going."
+    }
+   ],
+   "summaryModel": "The video explains that hope is trust in God, and it helps us keep going in difficult times."
+  },
+  {
+   "id": "v04",
+   "title": "Perdão e reconciliação",
+   "channel": "Ascension Presents",
+   "youtubeId": "",
+   "topic": "perdão",
+   "level": "A2",
+   "searchHint": "Ascension Presents Forgiveness is Not the Same as Reconciliation",
+   "keywords": [
+    {
+     "en": "forgive",
+     "pt": "perdoar"
+    },
+    {
+     "en": "reconciliation",
+     "pt": "reconciliação"
+    },
+    {
+     "en": "hurt",
+     "pt": "machucar, magoar"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "To forgive someone means...",
+     "options": [
+      "to let go of the desire for revenge",
+      "to say the problem never happened",
+      "to forget everything"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Is forgiveness the same as reconciliation?",
+     "options": [
+      "No, reconciliation needs both people",
+      "Yes, they are exactly the same",
+      "Reconciliation is not Christian"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "In the Our Father we pray: \"forgive us our trespasses, as we...\"",
+     "options": [
+      "forgive those who trespass against us",
+      "forget our enemies",
+      "go to Mass"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"forgive\"?",
+     "answers": [
+      "forgave"
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Summarize the difference between forgiveness and reconciliation.",
+     "model": "Forgiveness is my decision to let go, but reconciliation needs both people to rebuild the relationship."
+    }
+   ],
+   "summaryModel": "The video explains that I can forgive someone alone, but reconciliation needs both people."
+  },
+  {
+   "id": "v05",
+   "title": "A Eucaristia e a Missa",
+   "channel": "Ascension Presents",
+   "youtubeId": "",
+   "topic": "Eucaristia",
+   "level": "A2",
+   "searchHint": "Ascension Presents The Power of Adoration",
+   "keywords": [
+    {
+     "en": "Eucharist",
+     "pt": "Eucaristia"
+    },
+    {
+     "en": "Real Presence",
+     "pt": "Presença Real"
+    },
+    {
+     "en": "worship",
+     "pt": "adoração, culto"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Catholics believe that in the Eucharist Jesus is...",
+     "options": [
+      "really present",
+      "only a symbol",
+      "not present"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Where do we receive the Eucharist?",
+     "options": [
+      "At Mass",
+      "At the gym",
+      "At work"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "\"Eucharist\" comes from a Greek word that means...",
+     "options": [
+      "thanksgiving",
+      "bread",
+      "church"
+     ],
+     "answer": 0,
+     "explain": "Eucaristia vem do grego e quer dizer ação de graças."
+    },
+    {
+     "type": "short",
+     "q": "Complete: Sunday Mass is the most important ___ of the week. (encontro)",
+     "answers": [
+      "meeting",
+      "encounter"
+     ]
+    },
+    {
+     "type": "open",
+     "q": "What will you do differently at your next Mass?",
+     "model": "At my next Mass I'm going to pay more attention to the consecration and pray before Communion."
+    }
+   ],
+   "summaryModel": "The video talks about the Eucharist, and it says that Jesus is really present at Mass."
+  },
+  {
+   "id": "v06",
+   "title": "Advento: esperar com o coração",
+   "channel": "Ascension Presents",
+   "youtubeId": "",
+   "topic": "Advento",
+   "level": "A2",
+   "searchHint": "Ascension Presents The Science and Spirituality of Waiting Well",
+   "keywords": [
+    {
+     "en": "Advent",
+     "pt": "Advento"
+    },
+    {
+     "en": "wait",
+     "pt": "esperar"
+    },
+    {
+     "en": "prepare",
+     "pt": "preparar"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "How many Sundays does Advent have?",
+     "options": [
+      "Four",
+      "Two",
+      "Seven"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "During Advent we prepare for...",
+     "options": [
+      "Christmas",
+      "Easter",
+      "Pentecost"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "The color of Advent is usually...",
+     "options": [
+      "purple",
+      "green",
+      "red"
+     ],
+     "answer": 0,
+     "explain": "O terceiro domingo (Gaudete) pode usar rosa."
+    },
+    {
+     "type": "short",
+     "q": "Complete: In Advent we ___ for Jesus. (esperar)",
+     "answers": [
+      "wait",
+      "are waiting"
+     ]
+    },
+    {
+     "type": "open",
+     "q": "How are you going to prepare for Christmas this year?",
+     "model": "I'm going to pray more, go to confession and spend time with my family."
+    }
+   ],
+   "summaryModel": "The video explains that Advent is a time to wait and prepare our hearts for Christmas."
+  },
+  {
+   "id": "v07",
+   "title": "O chamado à santidade",
+   "channel": "Ascension Presents",
+   "youtubeId": "",
+   "topic": "santidade",
+   "level": "A2",
+   "searchHint": "Ascension Presents holiness saints",
+   "keywords": [
+    {
+     "en": "holiness",
+     "pt": "santidade"
+    },
+    {
+     "en": "saint",
+     "pt": "santo"
+    },
+    {
+     "en": "everyday life",
+     "pt": "dia a dia"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Who is called to be holy?",
+     "options": [
+      "Everybody",
+      "Only priests",
+      "Only nuns"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "We can become holy...",
+     "options": [
+      "in our everyday life, at work and at home",
+      "only in a monastery",
+      "only on Sundays"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Saints were people who...",
+     "options": [
+      "loved God and others, even with weaknesses",
+      "never made mistakes",
+      "lived without problems"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Write the English word for \"santidade\".",
+     "answers": [
+      "holiness"
+     ]
+    },
+    {
+     "type": "open",
+     "q": "How can you be holy at work?",
+     "model": "I can be holy at work when I do my job well, I am honest and I help my colleagues."
+    }
+   ],
+   "summaryModel": "The video says that everybody is called to be a saint, also in normal everyday life."
+  },
+  {
+   "id": "v08",
+   "title": "O terço e Nossa Senhora",
+   "channel": "Ascension Presents",
+   "youtubeId": "",
+   "topic": "terço",
+   "level": "A2",
+   "searchHint": "Ascension Presents rosary",
+   "keywords": [
+    {
+     "en": "rosary",
+     "pt": "terço"
+    },
+    {
+     "en": "mystery",
+     "pt": "mistério"
+    },
+    {
+     "en": "bead",
+     "pt": "conta (do terço)"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "When we pray the rosary, we think about...",
+     "options": [
+      "the life of Jesus and Mary",
+      "our work tasks",
+      "football"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "How many Hail Marys are in one decade?",
+     "options": [
+      "Ten",
+      "Five",
+      "Twenty"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Which group of mysteries do we pray on Tuesdays and Fridays?",
+     "options": [
+      "Sorrowful",
+      "Joyful",
+      "Glorious"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Write the English word for \"terço\".",
+     "answers": [
+      "rosary",
+      "the rosary"
+     ]
+    },
+    {
+     "type": "open",
+     "q": "When do you usually pray the rosary?",
+     "model": "I usually pray the rosary at night, before I go to bed."
+    }
+   ],
+   "summaryModel": "The video talks about the rosary as a simple way to pray with Mary and think about the life of Jesus."
+  }
+ ]
+}

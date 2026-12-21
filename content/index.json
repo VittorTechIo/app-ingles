@@ -1,0 +1,12 @@
+{
+ "files": [
+  "units.json",
+  "cards.json",
+  "drills.json",
+  "videos.json",
+  "readings.json",
+  "prayers.json",
+  "speaking.json",
+  "cando.json"
+ ]
+}

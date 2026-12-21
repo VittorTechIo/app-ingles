@@ -1,0 +1,1731 @@
+{
+ "format": "app-ingles-content",
+ "version": 1,
+ "units": [
+  {
+   "id": "a2-u01",
+   "level": "A2",
+   "order": 1,
+   "title": "Passado simples: verbos regulares (-ed)",
+   "tags": [
+    "past-ed"
+   ],
+   "lesson": {
+    "intro": "O passado simples conta algo que começou e terminou no passado: ontem, semana passada, hoje de manhã. Nos verbos regulares, é só colocar -ed no final. A forma é a mesma para todas as pessoas (I, you, he, she, we, they).",
+    "points": [
+     "Regra geral: watch → watched, play → played, rehearse → rehearsed.",
+     "Verbo que termina em -e: só coloca -d. like → liked, live → lived, practice → practiced.",
+     "Consoante + y: troca o y por -ied. study → studied, carry → carried. Mas vogal + y fica: play → played, pray → prayed.",
+     "Verbo curto que termina em consoante-vogal-consoante: dobra a última letra. stop → stopped, plan → planned.",
+     "Palavras de tempo que pedem passado: yesterday, last night, last Sunday, this morning (já passou), two days ago."
+    ],
+    "table": [
+     [
+      "Verbo",
+      "Passado",
+      "Exemplo"
+     ],
+     [
+      "watch",
+      "watched",
+      "I watched a homily."
+     ],
+     [
+      "pray",
+      "prayed",
+      "We prayed together."
+     ],
+     [
+      "study",
+      "studied",
+      "She studied for Mass readings."
+     ],
+     [
+      "stop",
+      "stopped",
+      "The rain stopped."
+     ]
+    ],
+    "examples": [
+     {
+      "en": "I rehearsed for two hours.",
+      "pt": "Eu ensaiei por duas horas."
+     },
+     {
+      "en": "I liked this song.",
+      "pt": "Eu gostei desta música."
+     },
+     {
+      "en": "We prayed the rosary last night.",
+      "pt": "Nós rezamos o terço ontem à noite."
+     },
+     {
+      "en": "I worked on a data pipeline yesterday.",
+      "pt": "Eu trabalhei num pipeline de dados ontem."
+     }
+    ],
+    "tip": "A pronúncia do -ed muda: watched soa \"uótcht\", played soa \"plêid\" e só depois de t ou d vira \"id\": wanted, needed. Nunca diga \"uótched\"."
+   },
+   "exercises": [
+    {
+     "type": "fill",
+     "prompt": "Yesterday I ___ (watch) a homily online.",
+     "answer": "watched",
+     "en": "Yesterday I watched a homily online.",
+     "pt": "Ontem eu assisti a uma homilia online.",
+     "tags": [
+      "past-ed"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "We ___ (pray) the rosary last night.",
+     "answer": "prayed",
+     "en": "We prayed the rosary last night.",
+     "pt": "Nós rezamos o terço ontem à noite.",
+     "tags": [
+      "past-ed",
+      "spelling"
+     ],
+     "explain": "Vogal + y só ganha -ed: pray → prayed."
+    },
+    {
+     "type": "fill",
+     "prompt": "She ___ (study) the readings before Mass.",
+     "answer": "studied",
+     "en": "She studied the readings before Mass.",
+     "pt": "Ela estudou as leituras antes da Missa.",
+     "tags": [
+      "past-ed",
+      "spelling"
+     ],
+     "explain": "Consoante + y vira -ied: study → studied."
+    },
+    {
+     "type": "fill",
+     "prompt": "I ___ (rehearse) on guitar for two hours.",
+     "answer": "rehearsed",
+     "en": "I rehearsed on guitar for two hours.",
+     "pt": "Eu ensaiei no violão por duas horas.",
+     "tags": [
+      "past-ed",
+      "spelling"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "The music ___ (stop) during the homily.",
+     "answer": "stopped",
+     "en": "The music stopped during the homily.",
+     "pt": "A música parou durante a homilia.",
+     "tags": [
+      "past-ed",
+      "spelling"
+     ],
+     "explain": "Consoante-vogal-consoante: dobra a última letra. stop → stopped."
+    },
+    {
+     "type": "fill",
+     "prompt": "I ___ (like) the new song at church.",
+     "answer": "liked",
+     "en": "I liked the new song at church.",
+     "pt": "Eu gostei da música nova na igreja.",
+     "tags": [
+      "past-ed"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "My girlfriend ___ (call) me after work.",
+     "answer": "called",
+     "en": "My girlfriend called me after work.",
+     "pt": "Minha namorada me ligou depois do trabalho.",
+     "tags": [
+      "past-ed"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I ___ (finish) the ETL job this morning.",
+     "answer": "finished",
+     "en": "I finished the ETL job this morning.",
+     "pt": "Eu terminei o job de ETL hoje de manhã.",
+     "tags": [
+      "past-ed",
+      "work"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Last Sunday we ___ a beautiful song.",
+     "options": [
+      "play",
+      "played",
+      "plaied"
+     ],
+     "answer": "played",
+     "en": "Last Sunday we played a beautiful song.",
+     "pt": "Domingo passado nós tocamos uma música linda.",
+     "tags": [
+      "past-ed",
+      "spelling"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu trabalhei de casa ontem.",
+     "answer": [
+      "I worked from home yesterday",
+      "Yesterday I worked from home"
+     ],
+     "tags": [
+      "past-ed",
+      "work"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Nós planejamos a Missa de domingo.",
+     "answer": [
+      "We planned the Sunday Mass",
+      "We planned Sunday's Mass",
+      "We planned the Mass for Sunday"
+     ],
+     "tags": [
+      "past-ed",
+      "spelling"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu treinei na academia por uma hora.",
+     "answer": [
+      "I trained at the gym for an hour",
+      "I trained at the gym for one hour",
+      "I worked out at the gym for an hour",
+      "I worked out at the gym for one hour"
+     ],
+     "tags": [
+      "past-ed",
+      "prepositions",
+      "gym"
+     ],
+     "explain": "Na academia = at the gym. Por uma hora = for an hour."
+    }
+   ]
+  },
+  {
+   "id": "a2-u02",
+   "level": "A2",
+   "order": 2,
+   "title": "Passado simples: verbos irregulares",
+   "tags": [
+    "past-irregular"
+   ],
+   "lesson": {
+    "intro": "Muitos verbos comuns não usam -ed. Eles têm uma forma própria no passado, e é preciso decorar. A boa notícia: são sempre os mesmos, e a forma serve para todas as pessoas.",
+    "points": [
+     "go → went, have → had, do → did, make → made, get → got.",
+     "eat → ate, drink → drank, run → ran, meet → met, see → saw.",
+     "come → came, take → took, give → gave, buy → bought, think → thought.",
+     "sing → sang, write → wrote, read → read (a escrita é igual, mas o som muda para \"réd\").",
+     "build → built, teach → taught, feel → felt, leave → left, know → knew."
+    ],
+    "table": [
+     [
+      "Presente",
+      "Passado",
+      "Como soa"
+     ],
+     [
+      "drink",
+      "drank",
+      "drénk"
+     ],
+     [
+      "run",
+      "ran",
+      "rén"
+     ],
+     [
+      "meet",
+      "met",
+      "mét"
+     ],
+     [
+      "go",
+      "went",
+      "uént"
+     ],
+     [
+      "buy",
+      "bought",
+      "bót"
+     ]
+    ],
+    "examples": [
+     {
+      "en": "I met my girlfriend this morning.",
+      "pt": "Eu encontrei minha namorada hoje de manhã."
+     },
+     {
+      "en": "I drank coffee before Mass.",
+      "pt": "Eu tomei café antes da Missa."
+     },
+     {
+      "en": "I ran on the treadmill for thirty minutes.",
+      "pt": "Eu corri na esteira por trinta minutos."
+     },
+     {
+      "en": "We went to confession on Saturday.",
+      "pt": "Nós fomos à confissão no sábado."
+     }
+    ],
+    "tip": "Nunca coloque -ed num irregular: \"drinked\", \"runned\" e \"goed\" estão errados. Se tiver dúvida, o app destaca a palavra em vermelho e mostra a certa."
+   },
+   "exercises": [
+    {
+     "type": "fill",
+     "prompt": "I ___ (meet) my girlfriend this morning.",
+     "answer": "met",
+     "en": "I met my girlfriend this morning.",
+     "pt": "Eu encontrei minha namorada hoje de manhã.",
+     "tags": [
+      "past-irregular"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I ___ (drink) two cups of coffee today.",
+     "answer": "drank",
+     "en": "I drank two cups of coffee today.",
+     "pt": "Eu tomei duas xícaras de café hoje.",
+     "tags": [
+      "past-irregular",
+      "spelling"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I ___ (run) on the treadmill for twenty minutes.",
+     "answer": "ran",
+     "en": "I ran on the treadmill for twenty minutes.",
+     "pt": "Eu corri na esteira por vinte minutos.",
+     "tags": [
+      "past-irregular",
+      "prepositions",
+      "gym"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "We ___ (go) to Mass on Sunday morning.",
+     "answer": "went",
+     "en": "We went to Mass on Sunday morning.",
+     "pt": "Nós fomos à Missa no domingo de manhã.",
+     "tags": [
+      "past-irregular"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "The choir ___ (sing) a hymn to Mary.",
+     "answer": "sang",
+     "en": "The choir sang a hymn to Mary.",
+     "pt": "O coral cantou um hino a Maria.",
+     "tags": [
+      "past-irregular"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I ___ (build) a new pipeline last week.",
+     "answer": "built",
+     "en": "I built a new pipeline last week.",
+     "pt": "Eu construí um pipeline novo semana passada.",
+     "tags": [
+      "past-irregular",
+      "work"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "The priest ___ (give) a short homily.",
+     "answer": "gave",
+     "en": "The priest gave a short homily.",
+     "pt": "O padre fez uma homilia curta.",
+     "tags": [
+      "past-irregular",
+      "church-vocab"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I ___ (buy) new guitar strings yesterday.",
+     "answer": "bought",
+     "en": "I bought new guitar strings yesterday.",
+     "pt": "Eu comprei cordas novas de violão ontem.",
+     "tags": [
+      "past-irregular",
+      "spelling",
+      "music"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "After the gym, I ___ a lot of water.",
+     "options": [
+      "drinked",
+      "drank",
+      "drunk"
+     ],
+     "answer": "drank",
+     "en": "After the gym, I drank a lot of water.",
+     "pt": "Depois da academia, eu bebi muita água.",
+     "tags": [
+      "past-irregular"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu li o Evangelho de hoje.",
+     "answer": [
+      "I read today's Gospel",
+      "I read the Gospel of today",
+      "I read the Gospel today"
+     ],
+     "tags": [
+      "past-irregular"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Nós comemos pizza depois do ensaio.",
+     "answer": [
+      "We ate pizza after the rehearsal",
+      "We ate pizza after rehearsal"
+     ],
+     "tags": [
+      "past-irregular",
+      "spelling"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu acordei cedo e fui à academia.",
+     "answer": [
+      "I woke up early and went to the gym",
+      "I got up early and went to the gym"
+     ],
+     "tags": [
+      "past-irregular",
+      "gym"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u03",
+   "level": "A2",
+   "order": 3,
+   "title": "Passado simples: negativa e pergunta",
+   "tags": [
+    "past-neg-q"
+   ],
+   "lesson": {
+    "intro": "Para negar ou perguntar no passado, usamos o auxiliar DID. Com did, o verbo principal volta para a forma básica, sem -ed e sem forma irregular. Quem já está no passado é o did.",
+    "points": [
+     "Negativa: did not (didn't) + verbo básico. I didn't go. She didn't watch.",
+     "Pergunta: Did + pessoa + verbo básico? Did you pray? Did he run?",
+     "Pergunta com palavra: What did you do? Where did you go? When did you meet her?",
+     "Respostas curtas: Yes, I did. / No, I didn't.",
+     "Erro comum: \"I didn't went\" está errado. O certo é \"I didn't go\"."
+    ],
+    "table": [
+     [
+      "Afirmativa",
+      "Negativa",
+      "Pergunta"
+     ],
+     [
+      "I went.",
+      "I didn't go.",
+      "Did you go?"
+     ],
+     [
+      "She watched.",
+      "She didn't watch.",
+      "Did she watch?"
+     ],
+     [
+      "We met.",
+      "We didn't meet.",
+      "Did you meet?"
+     ]
+    ],
+    "examples": [
+     {
+      "en": "I didn't go to the gym yesterday.",
+      "pt": "Eu não fui à academia ontem."
+     },
+     {
+      "en": "Did you go to Mass on Sunday?",
+      "pt": "Você foi à Missa no domingo?"
+     },
+     {
+      "en": "What did you eat for breakfast?",
+      "pt": "O que você comeu no café da manhã?"
+     },
+     {
+      "en": "The pipeline didn't run last night.",
+      "pt": "O pipeline não rodou ontem à noite."
+     }
+    ],
+    "tip": "Pense assim: o \"passado\" só pode aparecer uma vez na frase. Se o did já apareceu, o verbo fica no básico."
+   },
+   "exercises": [
+    {
+     "type": "fill",
+     "prompt": "I didn't ___ (go) to the gym yesterday.",
+     "answer": "go",
+     "en": "I didn't go to the gym yesterday.",
+     "pt": "Eu não fui à academia ontem.",
+     "tags": [
+      "past-neg-q"
+     ],
+     "explain": "Depois de didn't, o verbo fica no básico."
+    },
+    {
+     "type": "fill",
+     "prompt": "Did you ___ (pray) the Angelus at noon?",
+     "answer": "pray",
+     "en": "Did you pray the Angelus at noon?",
+     "pt": "Você rezou o Ângelus ao meio-dia?",
+     "tags": [
+      "past-neg-q",
+      "prepositions"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "What ___ you do last weekend?",
+     "answer": "did",
+     "en": "What did you do last weekend?",
+     "pt": "O que você fez no fim de semana passado?",
+     "tags": [
+      "past-neg-q"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "She ___ (not / come) to the rehearsal.",
+     "answer": [
+      "didn't come",
+      "did not come"
+     ],
+     "en": "She didn't come to the rehearsal.",
+     "pt": "Ela não veio ao ensaio.",
+     "tags": [
+      "past-neg-q",
+      "spelling"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "Where did you ___ (meet) your girlfriend?",
+     "answer": "meet",
+     "en": "Where did you meet your girlfriend?",
+     "pt": "Onde você conheceu sua namorada?",
+     "tags": [
+      "past-neg-q"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "The job ___ (not / finish) on time.",
+     "answer": [
+      "didn't finish",
+      "did not finish"
+     ],
+     "en": "The job didn't finish on time.",
+     "pt": "O job não terminou a tempo.",
+     "tags": [
+      "past-neg-q",
+      "work"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "I ___ my guitar to church today.",
+     "options": [
+      "didn't brought",
+      "didn't bring",
+      "don't brought"
+     ],
+     "answer": "didn't bring",
+     "en": "I didn't bring my guitar to church today.",
+     "pt": "Eu não levei meu violão à igreja hoje.",
+     "tags": [
+      "past-neg-q"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "___ you go to confession last month?",
+     "options": [
+      "Do",
+      "Did",
+      "Were"
+     ],
+     "answer": "Did",
+     "en": "Did you go to confession last month?",
+     "pt": "Você foi se confessar no mês passado?",
+     "tags": [
+      "past-neg-q"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu não bebi café hoje.",
+     "answer": [
+      "I didn't drink coffee today",
+      "I did not drink coffee today"
+     ],
+     "tags": [
+      "past-neg-q"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Você assistiu ao vídeo?",
+     "answer": [
+      "Did you watch the video"
+     ],
+     "tags": [
+      "past-neg-q"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Quando você começou a tocar violão?",
+     "answer": [
+      "When did you start playing guitar",
+      "When did you start to play guitar",
+      "When did you start playing the guitar",
+      "When did you start to play the guitar"
+     ],
+     "tags": [
+      "past-neg-q",
+      "music"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Nós não ensaiamos ontem.",
+     "answer": [
+      "We didn't rehearse yesterday",
+      "We did not rehearse yesterday"
+     ],
+     "tags": [
+      "past-neg-q",
+      "spelling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u04",
+   "level": "A2",
+   "order": 4,
+   "title": "Preposições de tempo e lugar",
+   "tags": [
+    "prepositions"
+   ],
+   "lesson": {
+    "intro": "Preposições quase nunca são tradução direta do português. O jeito mais rápido é aprender em blocos prontos, como \"at church\" e \"on the treadmill\".",
+    "points": [
+     "AT para ponto exato e lugares de rotina: at 7 a.m., at noon, at church, at work, at the gym, at home.",
+     "ON para dias e superfícies: on Sunday, on Christmas Day, on the treadmill, on the altar, on the table.",
+     "IN para meses, anos, partes do dia e dentro de algo: in December, in 2027, in the morning, in the church (dentro do prédio).",
+     "FOR para duração: for two hours, for ten minutes, for a week.",
+     "TO para movimento: go to Mass, go to the gym, go to confession. Exceção: go home (sem to)."
+    ],
+    "table": [
+     [
+      "Use",
+      "Exemplos"
+     ],
+     [
+      "at",
+      "at church, at 7 a.m., at night"
+     ],
+     [
+      "on",
+      "on Sunday, on the treadmill"
+     ],
+     [
+      "in",
+      "in the morning, in May"
+     ],
+     [
+      "for",
+      "for two hours"
+     ]
+    ],
+    "examples": [
+     {
+      "en": "I rehearsed on guitar for tomorrow at church.",
+      "pt": "Eu ensaiei no violão para amanhã na igreja."
+     },
+     {
+      "en": "I ran on the treadmill for twenty minutes.",
+      "pt": "Eu corri na esteira por vinte minutos."
+     },
+     {
+      "en": "Mass starts at seven on Sunday.",
+      "pt": "A Missa começa às sete no domingo."
+     },
+     {
+      "en": "I pray in the morning.",
+      "pt": "Eu rezo de manhã."
+     }
+    ],
+    "tip": "\"Na igreja\" pode ser at church (estar lá para a Missa, rotina) ou in the church (dentro do prédio). No dia a dia, quase sempre é at church."
+   },
+   "exercises": [
+    {
+     "type": "fill",
+     "prompt": "I play guitar ___ church on Sundays.",
+     "answer": "at",
+     "en": "I play guitar at church on Sundays.",
+     "pt": "Eu toco violão na igreja aos domingos.",
+     "tags": [
+      "prepositions"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I ran ___ the treadmill this morning.",
+     "answer": "on",
+     "en": "I ran on the treadmill this morning.",
+     "pt": "Eu corri na esteira hoje de manhã.",
+     "tags": [
+      "prepositions",
+      "gym"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "We rehearsed ___ two hours.",
+     "answer": "for",
+     "en": "We rehearsed for two hours.",
+     "pt": "Nós ensaiamos por duas horas.",
+     "tags": [
+      "prepositions"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "Mass starts ___ 7 a.m.",
+     "answer": "at",
+     "en": "Mass starts at 7 a.m.",
+     "pt": "A Missa começa às 7 da manhã.",
+     "tags": [
+      "prepositions",
+      "third-person"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "Christmas is ___ December.",
+     "answer": "in",
+     "en": "Christmas is in December.",
+     "pt": "O Natal é em dezembro.",
+     "tags": [
+      "prepositions"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I go to the gym ___ Monday, Wednesday and Friday.",
+     "answer": "on",
+     "en": "I go to the gym on Monday, Wednesday and Friday.",
+     "pt": "Eu vou à academia na segunda, quarta e sexta.",
+     "tags": [
+      "prepositions",
+      "gym"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I study English ___ the evening.",
+     "answer": "in",
+     "en": "I study English in the evening.",
+     "pt": "Eu estudo inglês à noite.",
+     "tags": [
+      "prepositions"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "The priest put the chalice ___ the altar.",
+     "answer": "on",
+     "en": "The priest put the chalice on the altar.",
+     "pt": "O padre colocou o cálice sobre o altar.",
+     "tags": [
+      "prepositions",
+      "church-vocab"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "I went ___ yesterday after work.",
+     "options": [
+      "to home",
+      "home",
+      "at home"
+     ],
+     "answer": "home",
+     "en": "I went home yesterday after work.",
+     "pt": "Eu fui para casa ontem depois do trabalho.",
+     "tags": [
+      "prepositions"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "We pray the Angelus ___ noon.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": "at",
+     "en": "We pray the Angelus at noon.",
+     "pt": "Nós rezamos o Ângelus ao meio-dia.",
+     "tags": [
+      "prepositions"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu estava no trabalho às nove.",
+     "answer": [
+      "I was at work at nine",
+      "I was at work at 9"
+     ],
+     "tags": [
+      "prepositions"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu toquei violão na Missa por uma hora.",
+     "answer": [
+      "I played guitar at Mass for an hour",
+      "I played guitar at Mass for one hour",
+      "I played the guitar at Mass for an hour",
+      "I played the guitar at Mass for one hour"
+     ],
+     "tags": [
+      "prepositions",
+      "past-ed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u05",
+   "level": "A2",
+   "order": 5,
+   "title": "Futuro com going to",
+   "tags": [
+    "going-to"
+   ],
+   "lesson": {
+    "intro": "Going to fala de planos e intenções: coisas que você já decidiu fazer. A estrutura é: pessoa + am/is/are + going to + verbo básico.",
+    "points": [
+     "I am (I'm) going to... / He is (he's) going to... / We are (we're) going to...",
+     "Negativa: I'm not going to... / She isn't going to...",
+     "Pergunta: Are you going to...? / Is he going to...?",
+     "Use para planos: tomorrow, next week, this weekend, tonight.",
+     "Também para algo que está claramente para acontecer: Look at the clouds! It is going to rain."
+    ],
+    "table": [
+     [
+      "Pessoa",
+      "Verbo to be",
+      "Exemplo"
+     ],
+     [
+      "I",
+      "am",
+      "I'm going to rehearse."
+     ],
+     [
+      "he / she / it",
+      "is",
+      "She's going to sing."
+     ],
+     [
+      "we / you / they",
+      "are",
+      "We're going to pray."
+     ]
+    ],
+    "examples": [
+     {
+      "en": "I'm going to play guitar at Mass tomorrow.",
+      "pt": "Eu vou tocar violão na Missa amanhã."
+     },
+     {
+      "en": "We are going to visit my girlfriend's parents.",
+      "pt": "Nós vamos visitar os pais da minha namorada."
+     },
+     {
+      "en": "Are you going to go to confession this week?",
+      "pt": "Você vai se confessar esta semana?"
+     },
+     {
+      "en": "I'm not going to work on Saturday.",
+      "pt": "Eu não vou trabalhar no sábado."
+     }
+    ],
+    "tip": "Não esqueça o verbo to be: \"I going to\" está errado. O certo é \"I'm going to\". E depois de \"to\", o verbo fica no básico."
+   },
+   "exercises": [
+    {
+     "type": "fill",
+     "prompt": "I ___ going to rehearse tonight.",
+     "answer": [
+      "am",
+      "'m"
+     ],
+     "en": "I am going to rehearse tonight.",
+     "pt": "Eu vou ensaiar hoje à noite.",
+     "tags": [
+      "going-to"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "She ___ going to sing the psalm.",
+     "answer": "is",
+     "en": "She is going to sing the psalm.",
+     "pt": "Ela vai cantar o salmo.",
+     "tags": [
+      "going-to"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "We're going to ___ (visit) the cathedral next week.",
+     "answer": "visit",
+     "en": "We're going to visit the cathedral next week.",
+     "pt": "Nós vamos visitar a catedral semana que vem.",
+     "tags": [
+      "going-to"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "___ you going to go to Mass on Christmas Eve?",
+     "answer": "Are",
+     "en": "Are you going to go to Mass on Christmas Eve?",
+     "pt": "Você vai à Missa na véspera de Natal?",
+     "tags": [
+      "going-to",
+      "prepositions"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I'm going to ___ (run) on the treadmill tomorrow.",
+     "answer": "run",
+     "en": "I'm going to run on the treadmill tomorrow.",
+     "pt": "Eu vou correr na esteira amanhã.",
+     "tags": [
+      "going-to",
+      "prepositions",
+      "gym"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "They ___ going to come to the rehearsal.",
+     "answer": [
+      "aren't",
+      "are not"
+     ],
+     "en": "They aren't going to come to the rehearsal.",
+     "pt": "Eles não vão vir ao ensaio.",
+     "tags": [
+      "going-to",
+      "spelling"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "My girlfriend is going to ___ (cook) dinner tomorrow.",
+     "answer": "cook",
+     "en": "My girlfriend is going to cook dinner tomorrow.",
+     "pt": "Minha namorada vai fazer o jantar amanhã.",
+     "tags": [
+      "going-to",
+      "spelling"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "I ___ to build a new dashboard next week.",
+     "options": [
+      "going",
+      "am going",
+      "am go"
+     ],
+     "answer": "am going",
+     "en": "I am going to build a new dashboard next week.",
+     "pt": "Eu vou construir um dashboard novo semana que vem.",
+     "tags": [
+      "going-to",
+      "work"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Look at the sky! It ___ rain.",
+     "options": [
+      "is going to",
+      "going to",
+      "goes to"
+     ],
+     "answer": "is going to",
+     "en": "Look at the sky! It is going to rain.",
+     "pt": "Olha o céu! Vai chover.",
+     "tags": [
+      "going-to"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu vou estudar inglês amanhã.",
+     "answer": [
+      "I'm going to study English tomorrow",
+      "I am going to study English tomorrow"
+     ],
+     "tags": [
+      "going-to",
+      "spelling"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Nós vamos rezar o terço hoje à noite.",
+     "answer": [
+      "We're going to pray the rosary tonight",
+      "We are going to pray the rosary tonight"
+     ],
+     "tags": [
+      "going-to"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Você vai tocar violão no domingo?",
+     "answer": [
+      "Are you going to play guitar on Sunday",
+      "Are you going to play the guitar on Sunday"
+     ],
+     "tags": [
+      "going-to",
+      "prepositions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u06",
+   "level": "A2",
+   "order": 6,
+   "title": "Futuro com will e o presente na 3ª pessoa",
+   "tags": [
+    "will",
+    "third-person"
+   ],
+   "lesson": {
+    "intro": "Will serve para decisões na hora, promessas e previsões. É simples: will + verbo básico, igual para todas as pessoas. Nesta unidade também revisamos o -s da 3ª pessoa no presente (he works, she prays), um ponto fraco seu.",
+    "points": [
+     "Decisão na hora: The phone is ringing. I'll answer it.",
+     "Promessa: I will pray for you. I won't forget.",
+     "Previsão: I think it will be a good Mass.",
+     "Negativa: will not = won't. Pergunta: Will you help me?",
+     "Presente, 3ª pessoa (he, she, it): coloque -s. He works, she plays, it starts. Com -sh, -ch, -o: -es (watches, goes). Consoante + y: -ies (studies)."
+    ],
+    "table": [
+     [
+      "Uso",
+      "Exemplo"
+     ],
+     [
+      "promessa",
+      "I will pray for you."
+     ],
+     [
+      "decisão na hora",
+      "I'll take the guitar."
+     ],
+     [
+      "3ª pessoa",
+      "My girlfriend works downtown."
+     ],
+     [
+      "3ª pessoa -es",
+      "Father John watches the choir."
+     ]
+    ],
+    "examples": [
+     {
+      "en": "I will pray for your family.",
+      "pt": "Eu vou rezar pela sua família."
+     },
+     {
+      "en": "Don't worry, I'll bring the songbook.",
+      "pt": "Não se preocupe, eu trago o livro de cantos."
+     },
+     {
+      "en": "My girlfriend works at a hospital.",
+      "pt": "Minha namorada trabalha num hospital."
+     },
+     {
+      "en": "The pipeline runs every night.",
+      "pt": "O pipeline roda toda noite."
+     }
+    ],
+    "tip": "Planos já decididos: going to. Decisão no momento ou promessa: will. Na dúvida, as duas costumam ser entendidas."
+   },
+   "exercises": [
+    {
+     "type": "fill",
+     "prompt": "I ___ pray for you, I promise.",
+     "answer": "will",
+     "en": "I will pray for you, I promise.",
+     "pt": "Eu vou rezar por você, eu prometo.",
+     "tags": [
+      "will"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "Don't worry, I ___ (not) forget the songbook.",
+     "answer": [
+      "won't",
+      "will not"
+     ],
+     "en": "Don't worry, I won't forget the songbook.",
+     "pt": "Não se preocupe, eu não vou esquecer o livro de cantos.",
+     "tags": [
+      "will",
+      "spelling"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "___ you help me with the dashboard?",
+     "answer": "Will",
+     "en": "Will you help me with the dashboard?",
+     "pt": "Você me ajuda com o dashboard?",
+     "tags": [
+      "will",
+      "work"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "My girlfriend ___ (work) at a hospital.",
+     "answer": "works",
+     "en": "My girlfriend works at a hospital.",
+     "pt": "Minha namorada trabalha num hospital.",
+     "tags": [
+      "third-person"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "Father Paul ___ (watch) the choir rehearse.",
+     "answer": "watches",
+     "en": "Father Paul watches the choir rehearse.",
+     "pt": "O padre Paulo assiste ao coral ensaiar.",
+     "tags": [
+      "third-person",
+      "spelling"
+     ],
+     "explain": "Verbo terminado em -ch ganha -es: watch → watches."
+    },
+    {
+     "type": "fill",
+     "prompt": "The pipeline ___ (run) every night at two.",
+     "answer": "runs",
+     "en": "The pipeline runs every night at two.",
+     "pt": "O pipeline roda toda noite às duas.",
+     "tags": [
+      "third-person",
+      "work",
+      "prepositions"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "She ___ (study) theology on Saturdays.",
+     "answer": "studies",
+     "en": "She studies theology on Saturdays.",
+     "pt": "Ela estuda teologia aos sábados.",
+     "tags": [
+      "third-person",
+      "spelling"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "He ___ (go) to Mass every day.",
+     "answer": "goes",
+     "en": "He goes to Mass every day.",
+     "pt": "Ele vai à Missa todo dia.",
+     "tags": [
+      "third-person"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "It's cold. I ___ close the window.",
+     "options": [
+      "will",
+      "am",
+      "going"
+     ],
+     "answer": "will",
+     "en": "It's cold. I will close the window.",
+     "pt": "Está frio. Vou fechar a janela.",
+     "tags": [
+      "will"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "My brother ___ guitar very well.",
+     "options": [
+      "play",
+      "plays",
+      "playes"
+     ],
+     "answer": "plays",
+     "en": "My brother plays guitar very well.",
+     "pt": "Meu irmão toca violão muito bem.",
+     "tags": [
+      "third-person",
+      "spelling"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu vou te ligar amanhã.",
+     "answer": [
+      "I'll call you tomorrow",
+      "I will call you tomorrow"
+     ],
+     "tags": [
+      "will"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Ele constrói pipelines de ETL.",
+     "answer": [
+      "He builds ETL pipelines"
+     ],
+     "tags": [
+      "third-person",
+      "work"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u07",
+   "level": "B1",
+   "order": 7,
+   "title": "Present perfect: experiências (ever, never)",
+   "tags": [
+    "present-perfect"
+   ],
+   "lesson": {
+    "intro": "O present perfect liga o passado ao presente. Aqui usamos para experiências de vida, sem dizer quando: \"Você já...?\". A forma é have/has + particípio (a 3ª coluna do verbo).",
+    "points": [
+     "I have (I've) visited Rome. She has (she's) read the Bible.",
+     "Pergunta de experiência: Have you ever been to Aparecida?",
+     "Never = nunca: I have never played the organ.",
+     "Particípio regular = igual ao passado: worked, prayed, studied. Irregulares: be → been, go → gone/been, see → seen, do → done, eat → eaten, write → written, meet → met.",
+     "Se você diz QUANDO (yesterday, in 2020), use o passado simples: I went to Rome in 2020."
+    ],
+    "table": [
+     [
+      "Verbo",
+      "Passado",
+      "Particípio"
+     ],
+     [
+      "be",
+      "was/were",
+      "been"
+     ],
+     [
+      "see",
+      "saw",
+      "seen"
+     ],
+     [
+      "do",
+      "did",
+      "done"
+     ],
+     [
+      "write",
+      "wrote",
+      "written"
+     ],
+     [
+      "sing",
+      "sang",
+      "sung"
+     ]
+    ],
+    "examples": [
+     {
+      "en": "Have you ever been to a Latin Mass?",
+      "pt": "Você já foi a uma Missa em latim?"
+     },
+     {
+      "en": "I've never played the organ.",
+      "pt": "Eu nunca toquei órgão."
+     },
+     {
+      "en": "She has read the whole Bible.",
+      "pt": "Ela já leu a Bíblia inteira."
+     },
+     {
+      "en": "I have worked with data for five years.",
+      "pt": "Eu trabalho com dados há cinco anos."
+     }
+    ],
+    "tip": "\"Eu trabalho com dados há cinco anos\" em inglês usa present perfect + for: I have worked with data for five years. Não diga \"I work with data for five years\"."
+   },
+   "exercises": [
+    {
+     "type": "fill",
+     "prompt": "Have you ever ___ (be) to Aparecida?",
+     "answer": "been",
+     "en": "Have you ever been to Aparecida?",
+     "pt": "Você já foi a Aparecida?",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I've never ___ (play) the organ.",
+     "answer": "played",
+     "en": "I've never played the organ.",
+     "pt": "Eu nunca toquei órgão.",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "She ___ read the whole Bible.",
+     "answer": "has",
+     "en": "She has read the whole Bible.",
+     "pt": "Ela já leu a Bíblia inteira.",
+     "tags": [
+      "present-perfect",
+      "third-person"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "We have ___ (see) the Pope on TV many times.",
+     "answer": "seen",
+     "en": "We have seen the Pope on TV many times.",
+     "pt": "Nós já vimos o Papa na TV muitas vezes.",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I have ___ (write) three songs for the choir.",
+     "answer": "written",
+     "en": "I have written three songs for the choir.",
+     "pt": "Eu já escrevi três músicas para o coral.",
+     "tags": [
+      "present-perfect",
+      "spelling"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "Have you ever ___ (sing) in a choir?",
+     "answer": "sung",
+     "en": "Have you ever sung in a choir?",
+     "pt": "Você já cantou num coral?",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I have worked with data ___ five years.",
+     "answer": "for",
+     "en": "I have worked with data for five years.",
+     "pt": "Eu trabalho com dados há cinco anos.",
+     "tags": [
+      "present-perfect",
+      "prepositions"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "I ___ to Rome in 2019.",
+     "options": [
+      "have gone",
+      "went",
+      "have been"
+     ],
+     "answer": "went",
+     "en": "I went to Rome in 2019.",
+     "pt": "Eu fui a Roma em 2019.",
+     "tags": [
+      "present-perfect",
+      "past-irregular"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "___ you ever eaten feijoada at a church party?",
+     "options": [
+      "Did",
+      "Have",
+      "Has"
+     ],
+     "answer": "Have",
+     "en": "Have you ever eaten feijoada at a church party?",
+     "pt": "Você já comeu feijoada numa festa da igreja?",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu nunca fui a um retiro.",
+     "answer": [
+      "I've never been to a retreat",
+      "I have never been to a retreat",
+      "I've never gone to a retreat",
+      "I have never gone to a retreat"
+     ],
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Você já leu a vida de um santo?",
+     "answer": [
+      "Have you ever read a saint's life",
+      "Have you ever read the life of a saint"
+     ],
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Ela já conheceu meus pais.",
+     "answer": [
+      "She has met my parents",
+      "She's met my parents",
+      "She has already met my parents",
+      "She's already met my parents"
+     ],
+     "tags": [
+      "present-perfect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u08",
+   "level": "B1",
+   "order": 8,
+   "title": "Present perfect: already, yet, just",
+   "tags": [
+    "present-perfect"
+   ],
+   "lesson": {
+    "intro": "O present perfect também fala de coisas recentes que importam agora. Três palavras ajudam muito: already (já), yet (ainda / já, em perguntas) e just (acabei de).",
+    "points": [
+     "Already: afirmativa, no meio da frase. I've already finished the report.",
+     "Yet: negativa e pergunta, no fim. I haven't prayed yet. Have you eaten yet?",
+     "Just: acabou de acontecer. I've just come back from Mass.",
+     "Negativa: haven't / hasn't + particípio.",
+     "Particípios úteis: come → come, finish → finished, eat → eaten, do → done, start → started, leave → left."
+    ],
+    "table": [
+     [
+      "Palavra",
+      "Onde",
+      "Exemplo"
+     ],
+     [
+      "already",
+      "meio",
+      "I've already eaten."
+     ],
+     [
+      "yet",
+      "fim",
+      "Have you finished yet?"
+     ],
+     [
+      "just",
+      "meio",
+      "She's just arrived."
+     ]
+    ],
+    "examples": [
+     {
+      "en": "I've just come back from Mass.",
+      "pt": "Eu acabei de voltar da Missa."
+     },
+     {
+      "en": "Have you finished the ETL process yet?",
+      "pt": "Você já terminou o processo de ETL?"
+     },
+     {
+      "en": "I haven't prayed the rosary yet.",
+      "pt": "Eu ainda não rezei o terço."
+     },
+     {
+      "en": "We've already chosen the songs for Sunday.",
+      "pt": "Nós já escolhemos as músicas de domingo."
+     }
+    ],
+    "tip": "\"Já\" em pergunta costuma virar yet no fim: \"Você já almoçou?\" = Have you had lunch yet?"
+   },
+   "exercises": [
+    {
+     "type": "fill",
+     "prompt": "I've ___ come back from Mass. (acabei de)",
+     "answer": "just",
+     "en": "I've just come back from Mass.",
+     "pt": "Eu acabei de voltar da Missa.",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "Have you finished the report ___?",
+     "answer": "yet",
+     "en": "Have you finished the report yet?",
+     "pt": "Você já terminou o relatório?",
+     "tags": [
+      "present-perfect",
+      "work"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "I haven't prayed the rosary ___.",
+     "answer": "yet",
+     "en": "I haven't prayed the rosary yet.",
+     "pt": "Eu ainda não rezei o terço.",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "We've ___ chosen the songs for Sunday. (já)",
+     "answer": "already",
+     "en": "We've already chosen the songs for Sunday.",
+     "pt": "Nós já escolhemos as músicas de domingo.",
+     "tags": [
+      "present-perfect",
+      "spelling"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "She ___ (not) arrived yet.",
+     "answer": [
+      "hasn't",
+      "has not"
+     ],
+     "en": "She hasn't arrived yet.",
+     "pt": "Ela ainda não chegou.",
+     "tags": [
+      "present-perfect",
+      "third-person"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "The job has just ___ (start).",
+     "answer": "started",
+     "en": "The job has just started.",
+     "pt": "O job acabou de começar.",
+     "tags": [
+      "present-perfect",
+      "work"
+     ]
+    },
+    {
+     "type": "fill",
+     "prompt": "Have you ___ (eat) lunch yet?",
+     "answer": "eaten",
+     "en": "Have you eaten lunch yet?",
+     "pt": "Você já almoçou?",
+     "tags": [
+      "present-perfect",
+      "spelling"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "I've ___ done my exercises today.",
+     "options": [
+      "yet",
+      "already",
+      "ever"
+     ],
+     "answer": "already",
+     "en": "I've already done my exercises today.",
+     "pt": "Eu já fiz meus exercícios hoje.",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "choice",
+     "prompt": "Has the priest ___ yet?",
+     "options": [
+      "arrive",
+      "arrived",
+      "arriving"
+     ],
+     "answer": "arrived",
+     "en": "Has the priest arrived yet?",
+     "pt": "O padre já chegou?",
+     "tags": [
+      "present-perfect"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Eu acabei de terminar o treino.",
+     "answer": [
+      "I've just finished my workout",
+      "I have just finished my workout",
+      "I've just finished the workout",
+      "I have just finished the workout",
+      "I've just finished training",
+      "I have just finished training"
+     ],
+     "tags": [
+      "present-perfect",
+      "gym"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Você já ensaiou a música nova?",
+     "answer": [
+      "Have you rehearsed the new song yet",
+      "Have you already rehearsed the new song"
+     ],
+     "tags": [
+      "present-perfect",
+      "spelling"
+     ]
+    },
+    {
+     "type": "translate",
+     "pt": "Ela ainda não leu o Evangelho.",
+     "answer": [
+      "She hasn't read the Gospel yet",
+      "She has not read the Gospel yet"
+     ],
+     "tags": [
+      "present-perfect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1-u09",
+   "level": "B1",
+   "order": 9,
+   "title": "Passado contínuo (was/were + -ing)",
+   "placeholder": true
+  },
+  {
+   "id": "b1-u10",
+   "level": "B1",
+   "order": 10,
+   "title": "Comparativos e superlativos",
+   "placeholder": true
+  },
+  {
+   "id": "b1-u11",
+   "level": "B1",
+   "order": 11,
+   "title": "Primeira condicional (if + presente, will)",
+   "placeholder": true
+  },
+  {
+   "id": "b1-u12",
+   "level": "B1",
+   "order": 12,
+   "title": "Verbos modais: can, could, should, must",
+   "placeholder": true
+  },
+  {
+   "id": "b2-u13",
+   "level": "B2",
+   "order": 13,
+   "title": "Segunda condicional",
+   "placeholder": true
+  },
+  {
+   "id": "b2-u14",
+   "level": "B2",
+   "order": 14,
+   "title": "Voz passiva",
+   "placeholder": true
+  },
+  {
+   "id": "b2-u15",
+   "level": "B2",
+   "order": 15,
+   "title": "Discurso indireto",
+   "placeholder": true
+  },
+  {
+   "id": "c1-u16",
+   "level": "C1",
+   "order": 16,
+   "title": "Terceira condicional e mistas",
+   "placeholder": true
+  }
+ ]
+}

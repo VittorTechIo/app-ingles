@@ -1,0 +1,106 @@
+{
+ "format": "app-ingles-content",
+ "version": 1,
+ "cando": [
+  {
+   "id": "cd01",
+   "level": "A2",
+   "text": "Consigo contar em inglês o que fiz no fim de semana, com frases simples no passado."
+  },
+  {
+   "id": "cd02",
+   "level": "A2",
+   "text": "Consigo me apresentar e explicar o que faço no trabalho."
+  },
+  {
+   "id": "cd03",
+   "level": "A2",
+   "text": "Consigo entender as ideias principais de um vídeo curto e claro sobre um tema que conheço."
+  },
+  {
+   "id": "cd04",
+   "level": "A2",
+   "text": "Consigo escrever uma mensagem curta sobre meus planos (ex.: para um amigo ou para o coral)."
+  },
+  {
+   "id": "cd05",
+   "level": "A2",
+   "text": "Consigo ler um texto curto e simples, como a história de um santo, e entender o essencial."
+  },
+  {
+   "id": "cd06",
+   "level": "A2",
+   "text": "Consigo fazer e responder perguntas simples sobre rotina, gostos e família."
+  },
+  {
+   "id": "cd07",
+   "level": "A2",
+   "text": "Consigo rezar o Pai-Nosso e a Ave-Maria em inglês sem ler."
+  },
+  {
+   "id": "cd08",
+   "level": "A2",
+   "text": "Consigo entender instruções e avisos simples, como horários de Missa e de eventos."
+  },
+  {
+   "id": "cd09",
+   "level": "B1",
+   "text": "Consigo contar uma história ou experiência, dizendo o que senti e por quê."
+  },
+  {
+   "id": "cd10",
+   "level": "B1",
+   "text": "Consigo entender a maior parte de uma homilia ou palestra clara em inglês, se o tema for conhecido."
+  },
+  {
+   "id": "cd11",
+   "level": "B1",
+   "text": "Consigo manter uma conversa simples sobre trabalho, fé ou música sem me preparar antes."
+  },
+  {
+   "id": "cd12",
+   "level": "B1",
+   "text": "Consigo escrever um e-mail de trabalho simples explicando um problema e a solução."
+  },
+  {
+   "id": "cd13",
+   "level": "B1",
+   "text": "Consigo explicar rapidamente minhas opiniões e planos, dando motivos."
+  },
+  {
+   "id": "cd14",
+   "level": "B1",
+   "text": "Consigo ler textos sobre a fé ou sobre tecnologia e entender os pontos principais."
+  },
+  {
+   "id": "cd15",
+   "level": "B1",
+   "text": "Consigo lidar com a maioria das situações de uma viagem a um país de língua inglesa."
+  },
+  {
+   "id": "cd16",
+   "level": "B2",
+   "text": "Consigo acompanhar uma discussão longa e argumentos complexos, se o tema for conhecido."
+  },
+  {
+   "id": "cd17",
+   "level": "B2",
+   "text": "Consigo falar com fluência e naturalidade com falantes nativos, sem esforço demais dos dois lados."
+  },
+  {
+   "id": "cd18",
+   "level": "B2",
+   "text": "Consigo escrever textos claros e detalhados, defendendo um ponto de vista."
+  },
+  {
+   "id": "cd19",
+   "level": "C1",
+   "text": "Consigo me expressar com fluência e espontaneidade, sem procurar muito as palavras."
+  },
+  {
+   "id": "cd20",
+   "level": "C1",
+   "text": "Consigo usar a língua de modo flexível em situações sociais, acadêmicas e profissionais."
+  }
+ ]
+}

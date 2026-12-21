@@ -1,0 +1,274 @@
+{
+ "format": "app-ingles-content",
+ "version": 1,
+ "speaking": [
+  {
+   "id": "sq01",
+   "type": "question",
+   "level": "A2",
+   "q": "What did you do last Sunday?",
+   "model": "Last Sunday I went to Mass with my girlfriend, and after that we had lunch with my family.",
+   "pt": "O que você fez no domingo passado?"
+  },
+  {
+   "id": "sq02",
+   "type": "question",
+   "level": "A2",
+   "q": "What did you have for breakfast today?",
+   "model": "I had coffee and bread with cheese. I drank two cups of coffee.",
+   "pt": "O que você comeu no café da manhã?"
+  },
+  {
+   "id": "sq03",
+   "type": "question",
+   "level": "A2",
+   "q": "How did you meet your girlfriend?",
+   "model": "I met her at church. We sang in the choir together.",
+   "pt": "Como você conheceu sua namorada?"
+  },
+  {
+   "id": "sq04",
+   "type": "question",
+   "level": "A2",
+   "q": "What do you do at work?",
+   "model": "I'm a data engineer. I build ETL pipelines and I take care of the data for my company.",
+   "pt": "O que você faz no trabalho?"
+  },
+  {
+   "id": "sq05",
+   "type": "question",
+   "level": "A2",
+   "q": "When did you start playing guitar?",
+   "model": "I started playing guitar when I was a teenager. Now I play at Mass on Sundays.",
+   "pt": "Quando você começou a tocar violão?"
+  },
+  {
+   "id": "sq06",
+   "type": "question",
+   "level": "A2",
+   "q": "What are you going to do this weekend?",
+   "model": "I'm going to rehearse with the choir on Saturday, and on Sunday I'm going to play at Mass.",
+   "pt": "O que você vai fazer no fim de semana?"
+  },
+  {
+   "id": "sq07",
+   "type": "question",
+   "level": "A2",
+   "q": "How often do you go to the gym?",
+   "model": "I go to the gym three times a week. I usually run on the treadmill and lift weights.",
+   "pt": "Com que frequência você vai à academia?"
+  },
+  {
+   "id": "sq08",
+   "type": "question",
+   "level": "A2",
+   "q": "Who is your favorite saint, and why?",
+   "model": "My favorite saint is Saint Francis, because he loved the poor and lived a simple life.",
+   "pt": "Qual é o seu santo favorito e por quê?"
+  },
+  {
+   "id": "sq09",
+   "type": "question",
+   "level": "A2",
+   "q": "What did you do yesterday after work?",
+   "model": "After work I went to the gym, then I studied English for thirty minutes.",
+   "pt": "O que você fez ontem depois do trabalho?"
+  },
+  {
+   "id": "sq10",
+   "type": "question",
+   "level": "A2",
+   "q": "What is your favorite song to play at Mass?",
+   "model": "My favorite song is a hymn to Mary. It is simple, but very beautiful.",
+   "pt": "Qual a sua música favorita para tocar na Missa?"
+  },
+  {
+   "id": "sq11",
+   "type": "question",
+   "level": "A2",
+   "q": "What are you going to do for Christmas?",
+   "model": "I'm going to go to Midnight Mass, and then we are going to have dinner with my family.",
+   "pt": "O que você vai fazer no Natal?"
+  },
+  {
+   "id": "sq12",
+   "type": "question",
+   "level": "A2",
+   "q": "Describe your morning routine.",
+   "model": "I wake up at six, I pray, I drink coffee and I go to work. Sometimes I go to the gym first.",
+   "pt": "Descreva sua rotina da manhã."
+  },
+  {
+   "id": "sq13",
+   "type": "question",
+   "level": "A2",
+   "q": "Why are you learning English?",
+   "model": "I'm learning English because I want to grow in my career and understand Catholic content in English.",
+   "pt": "Por que você está aprendendo inglês?"
+  },
+  {
+   "id": "sq14",
+   "type": "question",
+   "level": "A2",
+   "q": "What did you learn in your last homily?",
+   "model": "The priest talked about forgiveness. He said we need to forgive every day.",
+   "pt": "O que você aprendeu na última homilia?"
+  },
+  {
+   "id": "sq15",
+   "type": "question",
+   "level": "A2",
+   "q": "Tell me about a problem you solved at work.",
+   "model": "Last week a pipeline failed at night. I found the bug and fixed it in the morning.",
+   "pt": "Fale de um problema que você resolveu no trabalho."
+  },
+  {
+   "id": "sq16",
+   "type": "question",
+   "level": "B1",
+   "q": "Have you ever been to a famous church?",
+   "model": "Yes, I have. I've been to the Basilica of Aparecida. It's huge and beautiful.",
+   "pt": "Você já foi a uma igreja famosa?"
+  },
+  {
+   "id": "sq17",
+   "type": "question",
+   "level": "B1",
+   "q": "What have you done today?",
+   "model": "I've already prayed, I've worked for six hours and I've studied English.",
+   "pt": "O que você já fez hoje?"
+  },
+  {
+   "id": "sq18",
+   "type": "question",
+   "level": "B1",
+   "q": "How long have you worked with data?",
+   "model": "I've worked with data for about five years.",
+   "pt": "Há quanto tempo você trabalha com dados?"
+  },
+  {
+   "id": "sq19",
+   "type": "question",
+   "level": "A2",
+   "q": "What do you usually do in Lent?",
+   "model": "In Lent I pray more, I go to confession and I try to fast on Fridays.",
+   "pt": "O que você costuma fazer na Quaresma?"
+  },
+  {
+   "id": "sq20",
+   "type": "question",
+   "level": "B1",
+   "q": "What will you do if the rehearsal is cancelled?",
+   "model": "If the rehearsal is cancelled, I'll practice at home and I'll send the songs to the choir.",
+   "pt": "O que você vai fazer se o ensaio for cancelado?"
+  },
+  {
+   "id": "sh01",
+   "type": "shadow",
+   "text": "I rehearsed on guitar for tomorrow at church.",
+   "pt": "Eu ensaiei no violão para amanhã na igreja."
+  },
+  {
+   "id": "sh02",
+   "type": "shadow",
+   "text": "I met my girlfriend this morning.",
+   "pt": "Eu encontrei minha namorada hoje de manhã."
+  },
+  {
+   "id": "sh03",
+   "type": "shadow",
+   "text": "I drank coffee and ran on the treadmill.",
+   "pt": "Eu tomei café e corri na esteira."
+  },
+  {
+   "id": "sh04",
+   "type": "shadow",
+   "text": "I'm a data engineer. I build ETL pipelines.",
+   "pt": "Eu sou engenheiro de dados. Eu construo pipelines de ETL."
+  },
+  {
+   "id": "sh05",
+   "type": "shadow",
+   "text": "I'm going to play at Mass on Sunday.",
+   "pt": "Eu vou tocar na Missa no domingo."
+  },
+  {
+   "id": "sh06",
+   "type": "shadow",
+   "text": "We prayed the rosary together last night.",
+   "pt": "Nós rezamos o terço juntos ontem à noite."
+  },
+  {
+   "id": "sh07",
+   "type": "shadow",
+   "text": "The priest gave a beautiful homily about hope.",
+   "pt": "O padre fez uma homilia linda sobre esperança."
+  },
+  {
+   "id": "sh08",
+   "type": "shadow",
+   "text": "I didn't go to the gym yesterday because I was tired.",
+   "pt": "Eu não fui à academia ontem porque estava cansado."
+  },
+  {
+   "id": "sh09",
+   "type": "shadow",
+   "text": "Did you go to confession before Christmas?",
+   "pt": "Você se confessou antes do Natal?"
+  },
+  {
+   "id": "sh10",
+   "type": "shadow",
+   "text": "My girlfriend works downtown, and she studies at night.",
+   "pt": "Minha namorada trabalha no centro e estuda à noite."
+  },
+  {
+   "id": "sh11",
+   "type": "shadow",
+   "text": "I've just come back from Mass.",
+   "pt": "Acabei de voltar da Missa."
+  },
+  {
+   "id": "sh12",
+   "type": "shadow",
+   "text": "Have you ever been to a retreat?",
+   "pt": "Você já foi a um retiro?"
+  },
+  {
+   "id": "sh13",
+   "type": "shadow",
+   "text": "I will pray for you and your family.",
+   "pt": "Vou rezar por você e pela sua família."
+  },
+  {
+   "id": "sh14",
+   "type": "shadow",
+   "text": "The choir sang a hymn, and everybody stood up.",
+   "pt": "O coral cantou um hino e todo mundo se levantou."
+  },
+  {
+   "id": "sh15",
+   "type": "shadow",
+   "text": "I worked on the pipeline for three hours.",
+   "pt": "Eu trabalhei no pipeline por três horas."
+  },
+  {
+   "id": "sh16",
+   "type": "shadow",
+   "text": "Because of the rain, we stayed at home.",
+   "pt": "Por causa da chuva, ficamos em casa."
+  },
+  {
+   "id": "sh17",
+   "type": "shadow",
+   "text": "Tomorrow I am going to wake up early.",
+   "pt": "Amanhã eu vou acordar cedo."
+  },
+  {
+   "id": "sh18",
+   "type": "shadow",
+   "text": "Thank you, Lord, for this beautiful day.",
+   "pt": "Obrigado, Senhor, por este dia lindo."
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "format": "app-ingles-content",
+ "version": 1,
+ "readings": [
+  {
+   "id": "s01",
+   "kind": "saint",
+   "title": "Saint Francis of Assisi",
+   "feast": "4 de outubro",
+   "level": "A2",
+   "text": [
+    "Francis was born in Assisi, a small town in Italy, around the year 1181. His father was a rich merchant. As a young man, Francis loved parties, beautiful clothes and music.",
+    "He wanted to be a knight, so he went to war. But he was captured and stayed in prison for a year. After that, he felt sick and sad, and he started to pray more.",
+    "One day he prayed in an old, broken church called San Damiano. He heard Jesus say: \"Francis, rebuild my church.\" First he repaired the building with his own hands. Later he understood that God wanted more.",
+    "Francis gave all his money and clothes back to his father. He lived as a poor man, helped the sick and preached the Gospel with joy. He loved animals, the sun and the moon, and he called them brothers and sisters. Many young men followed him. He died in 1226."
+   ],
+   "glossary": [
+    {
+     "en": "merchant",
+     "pt": "comerciante"
+    },
+    {
+     "en": "knight",
+     "pt": "cavaleiro"
+    },
+    {
+     "en": "rebuild",
+     "pt": "reconstruir"
+    },
+    {
+     "en": "preached",
+     "pt": "pregou"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Where was Francis born?",
+     "options": [
+      "In Assisi, Italy",
+      "In Lisbon, Portugal",
+      "In Paris, France"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did Jesus ask Francis to do?",
+     "options": [
+      "Rebuild his church",
+      "Become a knight",
+      "Go to Brazil"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"give\"? (Francis ___ all his money back.)",
+     "answers": [
+      "gave"
+     ]
+    }
+   ],
+   "image": "images/francis.jpg",
+   "credit": "Francisco de Zurbarán, Meditação de São Francisco (século XVII). Domínio público."
+  },
+  {
+   "id": "s02",
+   "kind": "saint",
+   "title": "Saint Thérèse of Lisieux",
+   "feast": "1º de outubro",
+   "level": "A2",
+   "text": [
+    "Thérèse Martin was born in France in 1873. She was the youngest of five sisters. Her mother died when Thérèse was only four years old, and she was a very sensitive little girl.",
+    "When she was fifteen, she entered the Carmel, a convent of nuns who pray all day. She asked the Pope himself for permission because she was very young.",
+    "Thérèse did not do big things. She called her spirituality \"the little way\": to do small, simple things with great love. She smiled at difficult sisters, she worked in silence and she prayed for priests and missionaries.",
+    "She got sick with tuberculosis and died in 1897, when she was only twenty-four. Her book, \"Story of a Soul\", became famous all over the world. Today she is a Doctor of the Church."
+   ],
+   "glossary": [
+    {
+     "en": "youngest",
+     "pt": "a mais nova"
+    },
+    {
+     "en": "convent",
+     "pt": "convento"
+    },
+    {
+     "en": "nuns",
+     "pt": "freiras"
+    },
+    {
+     "en": "little way",
+     "pt": "pequeno caminho"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What is \"the little way\"?",
+     "options": [
+      "Doing small things with great love",
+      "Walking to church every day",
+      "Writing big books"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "How old was Thérèse when she entered the Carmel?",
+     "options": [
+      "Fifteen",
+      "Twenty-four",
+      "Four"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"die\"? (She ___ in 1897.)",
+     "answers": [
+      "died"
+     ]
+    }
+   ],
+   "image": "images/rose.jpg",
+   "credit": "Arte relacionada: Pierre-Joseph Redouté, Rosa (1817–1824). Santa Teresinha prometeu \"uma chuva de rosas\". Domínio público."
+  },
+  {
+   "id": "s03",
+   "kind": "saint",
+   "title": "Saint Anthony of Padua",
+   "feast": "13 de junho",
+   "level": "A2",
+   "text": [
+    "Anthony was born in Lisbon, Portugal, around 1195. His family was rich, but he wanted to give his life to God. He studied a lot and became a priest.",
+    "One day he saw the bodies of five Franciscan martyrs. He felt a strong call, and he joined the Franciscans. He wanted to go to Africa as a missionary, but he got very sick, and his ship went to Italy.",
+    "In Italy, nobody knew that Anthony was a great preacher. At a meeting, a priest did not come to give the homily, so Anthony spoke. Everybody was amazed. After that, he preached in many cities, and thousands of people listened to him.",
+    "He died in 1231 near Padua. He was only about thirty-six. Today many people pray to him when they lose something. In Brazil, people also call him the matchmaker saint."
+   ],
+   "glossary": [
+    {
+     "en": "martyrs",
+     "pt": "mártires"
+    },
+    {
+     "en": "preacher",
+     "pt": "pregador"
+    },
+    {
+     "en": "amazed",
+     "pt": "impressionados"
+    },
+    {
+     "en": "matchmaker",
+     "pt": "casamenteiro"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Where was Anthony born?",
+     "options": [
+      "In Lisbon",
+      "In Padua",
+      "In Rome"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Why did people discover that Anthony was a great preacher?",
+     "options": [
+      "A priest did not come, so he gave the homily",
+      "He wrote a book",
+      "He sang in the choir"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: People pray to Saint Anthony when they ___ something. (perdem)",
+     "answers": [
+      "lose"
+     ]
+    }
+   ],
+   "image": "images/anthony.jpg",
+   "credit": "Bartolomé Esteban Murillo, Santo Antônio de Pádua e o Menino (século XVII). Domínio público."
+  },
+  {
+   "id": "s04",
+   "kind": "saint",
+   "title": "Saint Joseph",
+   "feast": "19 de março",
+   "level": "A2",
+   "text": [
+    "Joseph lived in Nazareth. He was a carpenter, and he worked with wood every day. He was engaged to a young woman called Mary.",
+    "When Joseph learned that Mary was pregnant, he was confused. But an angel spoke to him in a dream and said: \"Do not be afraid to take Mary as your wife.\" Joseph woke up and obeyed.",
+    "Later, another angel warned him in a dream that King Herod wanted to kill the baby. That same night, Joseph took Mary and Jesus and traveled to Egypt. They lived there until it was safe to go home.",
+    "The Bible does not record any words from Joseph. He listened, he worked and he protected his family. Today he is the patron saint of workers, fathers and the whole Church."
+   ],
+   "glossary": [
+    {
+     "en": "carpenter",
+     "pt": "carpinteiro"
+    },
+    {
+     "en": "engaged",
+     "pt": "noivo"
+    },
+    {
+     "en": "obeyed",
+     "pt": "obedeceu"
+    },
+    {
+     "en": "warned",
+     "pt": "avisou"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What was Joseph's job?",
+     "options": [
+      "Carpenter",
+      "Fisherman",
+      "Priest"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "How did God speak to Joseph?",
+     "options": [
+      "In dreams, through an angel",
+      "In a letter",
+      "On the phone"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Where did Joseph take Mary and Jesus? (one word)",
+     "answers": [
+      "Egypt",
+      "to Egypt"
+     ]
+    }
+   ],
+   "image": "images/joseph.jpg",
+   "credit": "Guido Reni, São José e o Menino Jesus (c. 1635). Domínio público."
+  },
+  {
+   "id": "s05",
+   "kind": "saint",
+   "title": "Saint Augustine",
+   "feast": "28 de agosto",
+   "level": "A2",
+   "text": [
+    "Augustine was born in North Africa in the year 354. His mother, Monica, was a strong Christian, but his father was not. Augustine was very intelligent, and he studied and taught rhetoric.",
+    "As a young man, he did not want to follow God. He looked for happiness in parties, success and new ideas. His mother cried and prayed for him for many years.",
+    "In Milan, Augustine listened to the homilies of the bishop Ambrose. Slowly his heart changed. One day, in a garden, he heard a child singing: \"Take and read.\" He opened the Bible, read a passage and decided to change his life. Ambrose baptized him in 387.",
+    "Augustine became a priest and later the bishop of Hippo. He wrote many books, like \"Confessions\". He wrote: \"Our heart is restless until it rests in you.\" He died in 430."
+   ],
+   "glossary": [
+    {
+     "en": "rhetoric",
+     "pt": "retórica"
+    },
+    {
+     "en": "success",
+     "pt": "sucesso"
+    },
+    {
+     "en": "passage",
+     "pt": "trecho"
+    },
+    {
+     "en": "restless",
+     "pt": "inquieto"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Who prayed for Augustine for many years?",
+     "options": [
+      "His mother, Monica",
+      "His father",
+      "The Pope"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did the child sing in the garden?",
+     "options": [
+      "\"Take and read\"",
+      "\"Go to Mass\"",
+      "\"Be happy\""
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: \"Our heart is ___ until it rests in you.\"",
+     "answers": [
+      "restless"
+     ]
+    }
+   ],
+   "image": "images/augustine.jpg",
+   "credit": "Philippe de Champaigne, Santo Agostinho (1645–1650). Domínio público."
+  },
+  {
+   "id": "s06",
+   "kind": "saint",
+   "title": "Saint Cecilia",
+   "feast": "22 de novembro",
+   "level": "A2",
+   "text": [
+    "Cecilia lived in Rome a long time ago, probably in the third century. She came from a noble family, and she loved Jesus with all her heart. At that time, being a Christian was dangerous.",
+    "An old story says that, on her wedding day, while the musicians played, Cecilia sang to God in her heart. Because of this story, she became the patron saint of musicians and of sacred music.",
+    "The same story tells that her husband, Valerian, also became a Christian, and together they helped the poor and buried the martyrs. Later the authorities arrested Cecilia, and she died as a martyr.",
+    "Today many church choirs and musicians pray to Saint Cecilia before they play or sing. When you rehearse on guitar for Mass, you can ask for her help too."
+   ],
+   "glossary": [
+    {
+     "en": "noble",
+     "pt": "nobre"
+    },
+    {
+     "en": "patron saint",
+     "pt": "padroeira"
+    },
+    {
+     "en": "sacred music",
+     "pt": "música sacra"
+    },
+    {
+     "en": "arrested",
+     "pt": "prenderam"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Saint Cecilia is the patron saint of...",
+     "options": [
+      "musicians",
+      "doctors",
+      "farmers"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did Cecilia do on her wedding day, according to the story?",
+     "options": [
+      "She sang to God in her heart",
+      "She went to the gym",
+      "She wrote a book"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"sing\"? (Cecilia ___ to God.)",
+     "answers": [
+      "sang"
+     ]
+    }
+   ],
+   "image": "images/cecilia.jpg",
+   "credit": "Guido Reni, Santa Cecília (1606). Domínio público."
+  },
+  {
+   "id": "s07",
+   "kind": "saint",
+   "title": "Saint Teresa of Calcutta",
+   "feast": "5 de setembro",
+   "level": "A2",
+   "text": [
+    "Agnes Bojaxhiu was born in 1910 in Skopje, in Europe. When she was eighteen, she left her family and became a nun. She took the name Teresa and went to India to teach at a school for girls.",
+    "In 1946, on a train, she felt a \"call within the call\": God wanted her to serve the poorest of the poor. She left the school and went to live in the streets of Calcutta.",
+    "She took care of people who were dying alone, of children without parents and of the sick. Other women joined her, and in 1950 she started the Missionaries of Charity. Today the sisters work in many countries.",
+    "In 1979 she received the Nobel Peace Prize. She often said that we do not need to do great things, only small things with great love. She died in 1997, and Pope Francis declared her a saint in 2016."
+   ],
+   "glossary": [
+    {
+     "en": "nun",
+     "pt": "freira"
+    },
+    {
+     "en": "the poorest of the poor",
+     "pt": "os mais pobres entre os pobres"
+    },
+    {
+     "en": "dying",
+     "pt": "morrendo"
+    },
+    {
+     "en": "Peace Prize",
+     "pt": "Prêmio da Paz"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Where did Mother Teresa serve the poor?",
+     "options": [
+      "In Calcutta, India",
+      "In Rome",
+      "In New York"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did she start in 1950?",
+     "options": [
+      "The Missionaries of Charity",
+      "A hospital in Brazil",
+      "A university"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"take\"? (She ___ care of the sick.)",
+     "answers": [
+      "took"
+     ]
+    }
+   ],
+   "image": "images/samaritan.jpg",
+   "credit": "Arte relacionada: Vincent van Gogh, O Bom Samaritano (1890), o cuidado com quem sofre. Domínio público."
+  },
+  {
+   "id": "s08",
+   "kind": "saint",
+   "title": "Saint Carlo Acutis",
+   "feast": "12 de outubro",
+   "level": "A2",
+   "text": [
+    "Carlo Acutis was born in London in 1991 and grew up in Milan, Italy. He was a normal teenager: he played video games, he loved his dogs and he played football with his friends.",
+    "Carlo was also very good with computers. He learned to program by himself, and he created websites. His biggest project was a website about Eucharistic miracles around the world.",
+    "He went to Mass every day and prayed the rosary. He said: \"The Eucharist is my highway to heaven.\" He also helped homeless people in his city with food and blankets.",
+    "In 2006, when he was fifteen, Carlo got leukemia and died very quickly. His body rests in Assisi. In 2025 the Church declared him a saint. He shows that a young person who loves technology can also be holy."
+   ],
+   "glossary": [
+    {
+     "en": "teenager",
+     "pt": "adolescente"
+    },
+    {
+     "en": "to program",
+     "pt": "programar"
+    },
+    {
+     "en": "miracles",
+     "pt": "milagres"
+    },
+    {
+     "en": "homeless",
+     "pt": "pessoas em situação de rua"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What did Carlo create?",
+     "options": [
+      "A website about Eucharistic miracles",
+      "A video game",
+      "A hospital"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did Carlo call the Eucharist?",
+     "options": [
+      "\"My highway to heaven\"",
+      "\"My best website\"",
+      "\"My little way\""
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: Carlo was very good with ___. (computadores)",
+     "answers": [
+      "computers"
+     ]
+    }
+   ],
+   "image": "images/lastsupper.jpg",
+   "credit": "Arte relacionada: Juan de Juanes, A Última Ceia (século XVI), a Eucaristia que Carlo tanto amava. Domínio público."
+  }
+ ]
+}

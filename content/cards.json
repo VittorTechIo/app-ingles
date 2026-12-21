@@ -1,0 +1,1492 @@
+{
+ "format": "app-ingles-content",
+ "version": 1,
+ "cards": [
+  {
+   "id": "c001",
+   "front": "Eu encontrei minha namorada hoje de manhã.",
+   "back": "I met my girlfriend this morning.",
+   "tags": [
+    "past-irregular",
+    "daily-life"
+   ]
+  },
+  {
+   "id": "c002",
+   "front": "Eu ensaiei no violão para amanhã na igreja.",
+   "back": "I rehearsed on guitar for tomorrow at church.",
+   "tags": [
+    "past-ed",
+    "prepositions",
+    "spelling",
+    "music"
+   ],
+   "note": "\"No violão\" = on guitar; \"na igreja\" = at church; \"para amanhã\" = for tomorrow."
+  },
+  {
+   "id": "c003",
+   "front": "Eu ensaiei por duas horas.",
+   "back": "I rehearsed for two hours.",
+   "tags": [
+    "past-ed",
+    "prepositions",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c004",
+   "front": "Eu gostei desta música.",
+   "back": "I liked this song.",
+   "tags": [
+    "past-ed",
+    "music"
+   ]
+  },
+  {
+   "id": "c005",
+   "front": "Eu construo pipelines de ETL e faço todo o processo de ETL.",
+   "back": "I build ETL pipelines, and I do the whole ETL process.",
+   "tags": [
+    "third-person",
+    "work"
+   ],
+   "note": "Presente com I: build e do, sem -s. Com he/she seria builds e does."
+  },
+  {
+   "id": "c006",
+   "front": "Eu sou engenheiro de dados.",
+   "back": [
+    "I'm a data engineer.",
+    "I am a data engineer."
+   ],
+   "tags": [
+    "work"
+   ]
+  },
+  {
+   "id": "c007",
+   "front": "altar",
+   "back": "altar",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c008",
+   "front": "homilia",
+   "back": "homily",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c009",
+   "front": "Eucaristia",
+   "back": "Eucharist",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c010",
+   "front": "confissão",
+   "back": "confession",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c011",
+   "front": "terço / rosário",
+   "back": "rosary",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c012",
+   "front": "santo / santa",
+   "back": "saint",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c013",
+   "front": "dia de festa (de um santo)",
+   "back": "feast day",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c014",
+   "front": "paróquia",
+   "back": "parish",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c015",
+   "front": "padre",
+   "back": [
+    "priest",
+    "father"
+   ],
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c016",
+   "front": "coral",
+   "back": "choir",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c017",
+   "front": "ensaio",
+   "back": "rehearsal",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c018",
+   "front": "violão",
+   "back": "guitar",
+   "tags": [
+    "music",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c019",
+   "front": "hino / canto de igreja",
+   "back": "hymn",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c020",
+   "front": "salmo",
+   "back": "psalm",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c021",
+   "front": "Evangelho",
+   "back": "Gospel",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c022",
+   "front": "Missa",
+   "back": "Mass",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c023",
+   "front": "sacramento",
+   "back": "sacrament",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c024",
+   "front": "batismo",
+   "back": "baptism",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c025",
+   "front": "crisma",
+   "back": "confirmation",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c026",
+   "front": "casamento (sacramento)",
+   "back": [
+    "marriage",
+    "matrimony"
+   ],
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c027",
+   "front": "Quaresma",
+   "back": "Lent",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c028",
+   "front": "Advento",
+   "back": "Advent",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c029",
+   "front": "Páscoa",
+   "back": "Easter",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c030",
+   "front": "Natal",
+   "back": "Christmas",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c031",
+   "front": "Pentecostes",
+   "back": "Pentecost",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c032",
+   "front": "vela",
+   "back": "candle",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c033",
+   "front": "cálice",
+   "back": "chalice",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c034",
+   "front": "abençoar",
+   "back": "bless",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c035",
+   "front": "pecado",
+   "back": "sin",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c036",
+   "front": "perdão",
+   "back": "forgiveness",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c037",
+   "front": "oração",
+   "back": "prayer",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c038",
+   "front": "fé",
+   "back": "faith",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c039",
+   "front": "catedral",
+   "back": "cathedral",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c040",
+   "front": "retiro",
+   "back": "retreat",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c041",
+   "front": "leitura (da Missa)",
+   "back": "reading",
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c042",
+   "front": "ano litúrgico",
+   "back": "liturgical year",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c043",
+   "front": "café",
+   "back": "coffee",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c044",
+   "front": "porque",
+   "back": "because",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c045",
+   "front": "amanhã",
+   "back": "tomorrow",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c046",
+   "front": "ontem",
+   "back": "yesterday",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c047",
+   "front": "semana",
+   "back": "week",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c048",
+   "front": "quarta-feira",
+   "back": "Wednesday",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c049",
+   "front": "sábado",
+   "back": "Saturday",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c050",
+   "front": "acreditar",
+   "back": "believe",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c051",
+   "front": "bonito, lindo",
+   "back": "beautiful",
+   "tags": [
+    "spelling"
+   ]
+  },
+  {
+   "id": "c052",
+   "front": "Eu tomei café antes da Missa.",
+   "back": "I drank coffee before Mass.",
+   "tags": [
+    "past-irregular",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c053",
+   "front": "Eu corri na esteira por trinta minutos.",
+   "back": "I ran on the treadmill for thirty minutes.",
+   "tags": [
+    "past-irregular",
+    "prepositions",
+    "gym"
+   ]
+  },
+  {
+   "id": "c054",
+   "front": "Nós fomos à confissão no sábado.",
+   "back": "We went to confession on Saturday.",
+   "tags": [
+    "past-irregular",
+    "prepositions",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c055",
+   "front": "Eu comprei cordas novas para o violão.",
+   "back": "I bought new strings for the guitar.",
+   "tags": [
+    "past-irregular",
+    "spelling",
+    "music"
+   ]
+  },
+  {
+   "id": "c056",
+   "front": "O padre fez uma homilia linda.",
+   "back": "The priest gave a beautiful homily.",
+   "tags": [
+    "past-irregular",
+    "spelling",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c057",
+   "front": "O coral cantou muito bem hoje.",
+   "back": "The choir sang very well today.",
+   "tags": [
+    "past-irregular",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c058",
+   "front": "Eu acordei às seis.",
+   "back": [
+    "I woke up at six.",
+    "I woke up at 6."
+   ],
+   "tags": [
+    "past-irregular",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c059",
+   "front": "Eu comi um sanduíche no almoço.",
+   "back": [
+    "I ate a sandwich for lunch.",
+    "I had a sandwich for lunch."
+   ],
+   "tags": [
+    "past-irregular",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c060",
+   "front": "Ela veio à Missa com a família.",
+   "back": "She came to Mass with her family.",
+   "tags": [
+    "past-irregular"
+   ]
+  },
+  {
+   "id": "c061",
+   "front": "Eu escrevi uma consulta SQL nova.",
+   "back": "I wrote a new SQL query.",
+   "tags": [
+    "past-irregular",
+    "work"
+   ]
+  },
+  {
+   "id": "c062",
+   "front": "Eu senti paz depois da confissão.",
+   "back": "I felt peace after confession.",
+   "tags": [
+    "past-irregular",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c063",
+   "front": "Nós saímos da igreja às dez.",
+   "back": [
+    "We left the church at ten.",
+    "We left church at ten."
+   ],
+   "tags": [
+    "past-irregular",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c064",
+   "front": "Eu tive uma reunião longa hoje.",
+   "back": "I had a long meeting today.",
+   "tags": [
+    "past-irregular",
+    "work"
+   ]
+  },
+  {
+   "id": "c065",
+   "front": "Eu fiz o jantar para minha namorada.",
+   "back": [
+    "I made dinner for my girlfriend.",
+    "I cooked dinner for my girlfriend."
+   ],
+   "tags": [
+    "past-irregular",
+    "daily-life"
+   ]
+  },
+  {
+   "id": "c066",
+   "front": "Eu vi um vídeo sobre São Francisco.",
+   "back": [
+    "I saw a video about Saint Francis.",
+    "I watched a video about Saint Francis."
+   ],
+   "tags": [
+    "past-irregular"
+   ]
+  },
+  {
+   "id": "c067",
+   "front": "Eu pensei em você durante a oração.",
+   "back": "I thought about you during the prayer.",
+   "tags": [
+    "past-irregular",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c068",
+   "front": "Ele me ensinou um acorde novo.",
+   "back": "He taught me a new chord.",
+   "tags": [
+    "past-irregular",
+    "spelling",
+    "music"
+   ]
+  },
+  {
+   "id": "c069",
+   "front": "Nós nos encontramos depois do ensaio.",
+   "back": [
+    "We met after the rehearsal.",
+    "We met after rehearsal."
+   ],
+   "tags": [
+    "past-irregular",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c070",
+   "front": "Eu levei o violão para a igreja.",
+   "back": [
+    "I took the guitar to church.",
+    "I took my guitar to church."
+   ],
+   "tags": [
+    "past-irregular",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c071",
+   "front": "Eu esqueci o livro de cantos em casa.",
+   "back": [
+    "I forgot the songbook at home.",
+    "I forgot my songbook at home."
+   ],
+   "tags": [
+    "past-irregular",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c072",
+   "front": "Eu assisti à Missa online.",
+   "back": "I watched Mass online.",
+   "tags": [
+    "past-ed"
+   ]
+  },
+  {
+   "id": "c073",
+   "front": "Nós rezamos juntos.",
+   "back": "We prayed together.",
+   "tags": [
+    "past-ed",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c074",
+   "front": "Eu estudei inglês por uma hora.",
+   "back": [
+    "I studied English for an hour.",
+    "I studied English for one hour."
+   ],
+   "tags": [
+    "past-ed",
+    "spelling",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c075",
+   "front": "Minha namorada me ligou à noite.",
+   "back": [
+    "My girlfriend called me at night.",
+    "My girlfriend called me in the evening."
+   ],
+   "tags": [
+    "past-ed",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c076",
+   "front": "Eu treinei pernas hoje.",
+   "back": [
+    "I trained legs today.",
+    "I worked out my legs today."
+   ],
+   "tags": [
+    "past-ed",
+    "gym"
+   ]
+  },
+  {
+   "id": "c077",
+   "front": "Nós planejamos o casamento.",
+   "back": "We planned the wedding.",
+   "tags": [
+    "past-ed",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c078",
+   "front": "O pipeline parou às três.",
+   "back": [
+    "The pipeline stopped at three.",
+    "The pipeline stopped at 3."
+   ],
+   "tags": [
+    "past-ed",
+    "spelling",
+    "work"
+   ]
+  },
+  {
+   "id": "c079",
+   "front": "Eu limpei os dados ontem.",
+   "back": "I cleaned the data yesterday.",
+   "tags": [
+    "past-ed",
+    "work"
+   ]
+  },
+  {
+   "id": "c080",
+   "front": "Eu toquei duas músicas na Missa.",
+   "back": "I played two songs at Mass.",
+   "tags": [
+    "past-ed",
+    "prepositions",
+    "music"
+   ]
+  },
+  {
+   "id": "c081",
+   "front": "Eu terminei o relatório antes do almoço.",
+   "back": "I finished the report before lunch.",
+   "tags": [
+    "past-ed",
+    "work"
+   ]
+  },
+  {
+   "id": "c082",
+   "front": "Eu precisei de ajuda com o Spark.",
+   "back": "I needed help with Spark.",
+   "tags": [
+    "past-ed",
+    "work"
+   ]
+  },
+  {
+   "id": "c083",
+   "front": "Eu caminhei até a igreja.",
+   "back": "I walked to church.",
+   "tags": [
+    "past-ed",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c084",
+   "front": "Eu não fui à academia ontem.",
+   "back": [
+    "I didn't go to the gym yesterday.",
+    "I did not go to the gym yesterday."
+   ],
+   "tags": [
+    "past-neg-q",
+    "gym"
+   ]
+  },
+  {
+   "id": "c085",
+   "front": "Você foi à Missa no domingo?",
+   "back": "Did you go to Mass on Sunday?",
+   "tags": [
+    "past-neg-q",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c086",
+   "front": "O que você fez no fim de semana?",
+   "back": [
+    "What did you do on the weekend?",
+    "What did you do last weekend?",
+    "What did you do at the weekend?"
+   ],
+   "tags": [
+    "past-neg-q"
+   ]
+  },
+  {
+   "id": "c087",
+   "front": "Ela não gostou do filme.",
+   "back": [
+    "She didn't like the movie.",
+    "She did not like the movie."
+   ],
+   "tags": [
+    "past-neg-q"
+   ]
+  },
+  {
+   "id": "c088",
+   "front": "O job não rodou ontem à noite.",
+   "back": [
+    "The job didn't run last night.",
+    "The job did not run last night."
+   ],
+   "tags": [
+    "past-neg-q",
+    "work"
+   ]
+  },
+  {
+   "id": "c089",
+   "front": "Onde você conheceu sua namorada?",
+   "back": "Where did you meet your girlfriend?",
+   "tags": [
+    "past-neg-q"
+   ]
+  },
+  {
+   "id": "c090",
+   "front": "Você rezou hoje?",
+   "back": "Did you pray today?",
+   "tags": [
+    "past-neg-q"
+   ]
+  },
+  {
+   "id": "c091",
+   "front": "Eu não entendi a pergunta.",
+   "back": [
+    "I didn't understand the question.",
+    "I did not understand the question."
+   ],
+   "tags": [
+    "past-neg-q"
+   ]
+  },
+  {
+   "id": "c092",
+   "front": "Ela trabalha num hospital.",
+   "back": "She works at a hospital.",
+   "tags": [
+    "third-person",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c093",
+   "front": "Ele vai à Missa todo dia.",
+   "back": "He goes to Mass every day.",
+   "tags": [
+    "third-person"
+   ]
+  },
+  {
+   "id": "c094",
+   "front": "O padre abençoa as crianças.",
+   "back": "The priest blesses the children.",
+   "tags": [
+    "third-person",
+    "spelling",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c095",
+   "front": "Minha namorada estuda à noite.",
+   "back": [
+    "My girlfriend studies at night.",
+    "My girlfriend studies in the evening."
+   ],
+   "tags": [
+    "third-person",
+    "spelling",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c096",
+   "front": "O pipeline roda toda noite.",
+   "back": "The pipeline runs every night.",
+   "tags": [
+    "third-person",
+    "work"
+   ]
+  },
+  {
+   "id": "c097",
+   "front": "Ele toca violão na igreja.",
+   "back": [
+    "He plays guitar at church.",
+    "He plays the guitar at church."
+   ],
+   "tags": [
+    "third-person",
+    "prepositions",
+    "music"
+   ]
+  },
+  {
+   "id": "c098",
+   "front": "A Missa começa às sete.",
+   "back": [
+    "Mass starts at seven.",
+    "The Mass starts at seven.",
+    "Mass begins at seven."
+   ],
+   "tags": [
+    "third-person",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c099",
+   "front": "Ela reza o terço todos os dias.",
+   "back": [
+    "She prays the rosary every day."
+   ],
+   "tags": [
+    "third-person"
+   ]
+  },
+  {
+   "id": "c100",
+   "front": "Eu treino na academia de manhã.",
+   "back": [
+    "I work out at the gym in the morning.",
+    "I train at the gym in the morning."
+   ],
+   "tags": [
+    "prepositions",
+    "gym"
+   ]
+  },
+  {
+   "id": "c101",
+   "front": "Eu trabalho com dados.",
+   "back": "I work with data.",
+   "tags": [
+    "work"
+   ]
+  },
+  {
+   "id": "c102",
+   "front": "na igreja",
+   "back": "at church",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c103",
+   "front": "na esteira",
+   "back": "on the treadmill",
+   "tags": [
+    "prepositions",
+    "gym"
+   ]
+  },
+  {
+   "id": "c104",
+   "front": "por duas horas",
+   "back": "for two hours",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c105",
+   "front": "no domingo",
+   "back": "on Sunday",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c106",
+   "front": "de manhã",
+   "back": "in the morning",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c107",
+   "front": "ao meio-dia",
+   "back": "at noon",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c108",
+   "front": "em dezembro",
+   "back": "in December",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c109",
+   "front": "no trabalho",
+   "back": "at work",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c110",
+   "front": "em casa",
+   "back": "at home",
+   "tags": [
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c111",
+   "front": "Eu fui para casa depois da Missa.",
+   "back": "I went home after Mass.",
+   "tags": [
+    "prepositions",
+    "past-irregular"
+   ]
+  },
+  {
+   "id": "c112",
+   "front": "Eu vou tocar violão amanhã.",
+   "back": [
+    "I'm going to play guitar tomorrow.",
+    "I am going to play guitar tomorrow.",
+    "I'm going to play the guitar tomorrow.",
+    "I am going to play the guitar tomorrow."
+   ],
+   "tags": [
+    "going-to",
+    "music"
+   ]
+  },
+  {
+   "id": "c113",
+   "front": "Nós vamos rezar o terço hoje à noite.",
+   "back": [
+    "We're going to pray the rosary tonight.",
+    "We are going to pray the rosary tonight."
+   ],
+   "tags": [
+    "going-to"
+   ]
+  },
+  {
+   "id": "c114",
+   "front": "Você vai se confessar esta semana?",
+   "back": [
+    "Are you going to go to confession this week?"
+   ],
+   "tags": [
+    "going-to"
+   ]
+  },
+  {
+   "id": "c115",
+   "front": "Eu não vou trabalhar no sábado.",
+   "back": [
+    "I'm not going to work on Saturday.",
+    "I am not going to work on Saturday."
+   ],
+   "tags": [
+    "going-to",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c116",
+   "front": "Ela vai cantar o salmo.",
+   "back": [
+    "She's going to sing the psalm.",
+    "She is going to sing the psalm."
+   ],
+   "tags": [
+    "going-to",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c117",
+   "front": "Eu vou construir um dashboard novo.",
+   "back": [
+    "I'm going to build a new dashboard.",
+    "I am going to build a new dashboard."
+   ],
+   "tags": [
+    "going-to",
+    "work"
+   ]
+  },
+  {
+   "id": "c118",
+   "front": "Vai chover hoje.",
+   "back": [
+    "It's going to rain today.",
+    "It is going to rain today."
+   ],
+   "tags": [
+    "going-to"
+   ]
+  },
+  {
+   "id": "c119",
+   "front": "Eu vou rezar por você.",
+   "back": [
+    "I'll pray for you.",
+    "I will pray for you."
+   ],
+   "tags": [
+    "will"
+   ]
+  },
+  {
+   "id": "c120",
+   "front": "Eu te ligo amanhã.",
+   "back": [
+    "I'll call you tomorrow.",
+    "I will call you tomorrow."
+   ],
+   "tags": [
+    "will",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c121",
+   "front": "Eu não vou esquecer.",
+   "back": [
+    "I won't forget.",
+    "I will not forget."
+   ],
+   "tags": [
+    "will"
+   ]
+  },
+  {
+   "id": "c122",
+   "front": "Você me ajuda?",
+   "back": "Will you help me?",
+   "tags": [
+    "will"
+   ]
+  },
+  {
+   "id": "c123",
+   "front": "Eu acho que vai ser uma Missa bonita.",
+   "back": [
+    "I think it will be a beautiful Mass.",
+    "I think it'll be a beautiful Mass."
+   ],
+   "tags": [
+    "will",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c124",
+   "front": "Você já foi a Aparecida?",
+   "back": "Have you ever been to Aparecida?",
+   "tags": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "c125",
+   "front": "Eu nunca toquei órgão.",
+   "back": [
+    "I've never played the organ.",
+    "I have never played the organ."
+   ],
+   "tags": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "c126",
+   "front": "Eu trabalho com dados há cinco anos.",
+   "back": [
+    "I've worked with data for five years.",
+    "I have worked with data for five years.",
+    "I've been working with data for five years.",
+    "I have been working with data for five years."
+   ],
+   "tags": [
+    "present-perfect",
+    "prepositions",
+    "work"
+   ]
+  },
+  {
+   "id": "c127",
+   "front": "Eu acabei de voltar da Missa.",
+   "back": [
+    "I've just come back from Mass.",
+    "I have just come back from Mass.",
+    "I've just got back from Mass.",
+    "I have just gotten back from Mass."
+   ],
+   "tags": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "c128",
+   "front": "Você já terminou?",
+   "back": [
+    "Have you finished yet?",
+    "Have you already finished?"
+   ],
+   "tags": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "c129",
+   "front": "Eu ainda não rezei o terço.",
+   "back": [
+    "I haven't prayed the rosary yet.",
+    "I have not prayed the rosary yet."
+   ],
+   "tags": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "c130",
+   "front": "Ela já conheceu meus pais.",
+   "back": [
+    "She has met my parents.",
+    "She's met my parents.",
+    "She has already met my parents.",
+    "She's already met my parents."
+   ],
+   "tags": [
+    "present-perfect"
+   ]
+  },
+  {
+   "id": "c131",
+   "front": "Nós já escolhemos as músicas.",
+   "back": [
+    "We've already chosen the songs.",
+    "We have already chosen the songs."
+   ],
+   "tags": [
+    "present-perfect",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c132",
+   "front": "Eu estou cansado, mas feliz.",
+   "back": [
+    "I'm tired, but happy.",
+    "I am tired, but happy.",
+    "I'm tired but happy.",
+    "I am tired but happy."
+   ],
+   "tags": [
+    "daily-life"
+   ]
+  },
+  {
+   "id": "c133",
+   "front": "Eu preciso praticar mais.",
+   "back": "I need to practice more.",
+   "tags": [
+    "daily-life",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c134",
+   "front": "Eu gosto de tocar na Missa.",
+   "back": [
+    "I like playing at Mass.",
+    "I like to play at Mass."
+   ],
+   "tags": [
+    "music",
+    "prepositions"
+   ]
+  },
+  {
+   "id": "c135",
+   "front": "Minha namorada é muito paciente.",
+   "back": "My girlfriend is very patient.",
+   "tags": [
+    "daily-life"
+   ]
+  },
+  {
+   "id": "c136",
+   "front": "Eu estou aprendendo inglês.",
+   "back": [
+    "I'm learning English.",
+    "I am learning English."
+   ],
+   "tags": [
+    "daily-life"
+   ]
+  },
+  {
+   "id": "c137",
+   "front": "Obrigado por rezar por mim.",
+   "back": [
+    "Thank you for praying for me.",
+    "Thanks for praying for me."
+   ],
+   "tags": [
+    "faith"
+   ]
+  },
+  {
+   "id": "c138",
+   "front": "Que Deus te abençoe.",
+   "back": "May God bless you.",
+   "tags": [
+    "faith"
+   ]
+  },
+  {
+   "id": "c139",
+   "front": "Eu rezo antes de dormir.",
+   "back": [
+    "I pray before I sleep.",
+    "I pray before going to bed.",
+    "I pray before bed.",
+    "I pray before sleeping."
+   ],
+   "tags": [
+    "faith"
+   ]
+  },
+  {
+   "id": "c140",
+   "front": "Eu levo meu violão para o ensaio.",
+   "back": [
+    "I take my guitar to rehearsal.",
+    "I take my guitar to the rehearsal."
+   ],
+   "tags": [
+    "music",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c141",
+   "front": "Eu fiz supino hoje.",
+   "back": [
+    "I did bench press today.",
+    "I did the bench press today."
+   ],
+   "tags": [
+    "past-irregular",
+    "gym"
+   ]
+  },
+  {
+   "id": "c142",
+   "front": "Eu bebo muita água no treino.",
+   "back": [
+    "I drink a lot of water during my workout.",
+    "I drink a lot of water at the gym."
+   ],
+   "tags": [
+    "gym"
+   ]
+  },
+  {
+   "id": "c143",
+   "front": "A consulta está lenta.",
+   "back": "The query is slow.",
+   "tags": [
+    "work"
+   ]
+  },
+  {
+   "id": "c144",
+   "front": "Eu corrigi o bug ontem.",
+   "back": [
+    "I fixed the bug yesterday."
+   ],
+   "tags": [
+    "past-ed",
+    "work"
+   ]
+  },
+  {
+   "id": "c145",
+   "front": "O banco de dados caiu de madrugada.",
+   "back": [
+    "The database went down at dawn.",
+    "The database went down early in the morning.",
+    "The database went down overnight."
+   ],
+   "tags": [
+    "past-irregular",
+    "work"
+   ]
+  },
+  {
+   "id": "c146",
+   "front": "Eu vou apresentar os dados na reunião.",
+   "back": [
+    "I'm going to present the data in the meeting.",
+    "I am going to present the data in the meeting.",
+    "I'm going to present the data at the meeting.",
+    "I am going to present the data at the meeting."
+   ],
+   "tags": [
+    "going-to",
+    "prepositions",
+    "work"
+   ]
+  },
+  {
+   "id": "c147",
+   "front": "O santo do dia é São José.",
+   "back": [
+    "Today's saint is Saint Joseph.",
+    "The saint of the day is Saint Joseph."
+   ],
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c148",
+   "front": "Hoje é dia de festa de Nossa Senhora.",
+   "back": [
+    "Today is Our Lady's feast day.",
+    "Today is the feast day of Our Lady."
+   ],
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c149",
+   "front": "Eu me confessei antes do Natal.",
+   "back": [
+    "I went to confession before Christmas."
+   ],
+   "tags": [
+    "past-irregular",
+    "spelling",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c150",
+   "front": "Nós acendemos uma vela no Advento.",
+   "back": [
+    "We lit a candle in Advent.",
+    "We lit a candle during Advent."
+   ],
+   "tags": [
+    "past-irregular",
+    "prepositions",
+    "church-vocab"
+   ]
+  }
+ ]
+}
