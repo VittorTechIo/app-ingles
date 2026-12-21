@@ -2,6 +2,7 @@
 import { esc, $, $$, INPUT_ATTRS, feedbackHtml, speakBtn, toast, celebrate, floatXp, icon } from './ui.js';
 import { saintArt, candleArt, saintPicture, bindFallbacks, figure } from './art.js';
 import { checkAnswer } from './core/check.js';
+import { shuffle } from './core/util.js';
 import { schedule, buildQueue, requeue } from './core/srs.js';
 import { recordTopic } from './core/store.js';
 import { exerciseMap, exerciseEnglish } from './core/content.js';
@@ -273,7 +274,7 @@ export function runQuestions(ctx, questions, el, onFinish) {
     const nextBtn = '<button type="button" class="btn primary wide next">Próximo →</button>';
     if (q.type === 'mc') {
       el.innerHTML = `${counter}<div class="card big"><div class="prompt en">${esc(q.q)}</div>
-        <div class="options">${q.options.map((o, k) => `<button class="btn option" data-k="${k}">${esc(o)}</button>`).join('')}</div><div class="after"></div></div>`;
+        <div class="options">${shuffle(q.options.map((o, k) => ({ o, k }))).map(({ o, k }) => `<button class="btn option" data-k="${k}">${esc(o)}</button>`).join('')}</div><div class="after"></div></div>`;
       $$('.option', el).forEach((b) => b.addEventListener('click', () => {
         const ok = Number(b.dataset.k) === q.answer;
         $$('.option', el).forEach((x) => { x.disabled = true; if (Number(x.dataset.k) === q.answer) x.classList.add('right'); });
