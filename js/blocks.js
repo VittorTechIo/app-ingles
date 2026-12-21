@@ -321,7 +321,7 @@ export function runQuestions(ctx, questions, el, onFinish) {
 
 // ---------- Listening com vídeo ----------
 export function runVideo(ctx, video, el, onDone) {
-  const ytId = ctx.state.videoIds[video.id] || video.youtubeId;
+  const ytId = video.youtubeId || ctx.state.videoIds[video.id];
   if (!ytId) {
     const q = encodeURIComponent(video.searchHint || `Ascension Presents ${video.title}`);
     el.innerHTML = `<div class="card">
@@ -341,8 +341,10 @@ export function runVideo(ctx, video, el, onDone) {
     $('.skip', el).addEventListener('click', () => questionsStep());
     return;
   }
-  // 1) Antes: 3 palavras-chave
+  // 1) Antes: palavras-chave
+  const meta = [video.speaker || video.channel, video.duration, video.level].filter(Boolean).map(esc).join(' · ');
   el.innerHTML = `<div class="card"><div class="kind">Antes do vídeo: palavras-chave</div><h2>${esc(video.title)}</h2>
+      ${meta ? `<p class="small">${meta}</p>` : ''}${video.tip ? `<p class="small">${icon('info')} ${esc(video.tip)}</p>` : ''}
       <div class="keywords">${(video.keywords || []).map((k) => `<div class="kw"><b>${esc(k.en)}</b><span>${esc(k.pt)}</span>${speakBtn(k.en, '')}</div>`).join('')}</div></div>
     <button class="btn primary wide go">Assistir ao vídeo →</button>`;
   bindSpeak(ctx, el);
@@ -354,12 +356,12 @@ export function runVideo(ctx, video, el, onDone) {
         <div class="row wrap speeds">${[0.5, 0.75, 1].map((r) => `<button class="btn ghost small speed ${r === 1 ? 'on' : ''}" data-r="${r}">${r}x</button>`).join('')}</div>
         <div class="row wrap"><button class="btn ghost small back" data-s="10">${icon('rewind')} 10 s</button><button class="btn ghost small back" data-s="30">${icon('rewind')} 30 s</button><button class="btn ghost small cc">Legenda</button></div>
         <p class="small">Dica: assista uma vez inteiro, depois volte nos trechos difíceis em 0.75x. Para legenda em inglês, use o botão CC do próprio vídeo.</p>
-        <button class="btn ghost small pid">Trocar o vídeo</button>
+        <a class="btn ghost small" href="https://www.youtube.com/watch?v=${encodeURIComponent(ytId)}${video.start ? `&t=${Number(video.start)}s` : ''}" target="_blank" rel="noopener">${icon('external-link')} Abrir no YouTube</a>
       </div>
       <button class="btn primary wide go">Já assisti → perguntas</button>`;
     let player = null;
-    createPlayer($('#yt-player', el), ytId).then((p) => { player = p; }).catch(() => {
-      $('#yt-player', el).outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?playsinline=1&rel=0" allowfullscreen allow="encrypted-media; picture-in-picture" title="Vídeo"></iframe>`;
+    createPlayer($('#yt-player', el), ytId, Number(video.start) || 0).then((p) => { player = p; }).catch(() => {
+      $('#yt-player', el).outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?playsinline=1&rel=0${video.start ? `&start=${Number(video.start)}` : ''}" allowfullscreen allow="encrypted-media; picture-in-picture" title="Vídeo"></iframe>`;
       toast('Os controles de velocidade precisam de internet. Use os do próprio vídeo.');
     });
     $$('.speed', el).forEach((b) => b.addEventListener('click', () => {
@@ -369,7 +371,6 @@ export function runVideo(ctx, video, el, onDone) {
     }));
     $$('.back', el).forEach((b) => b.addEventListener('click', () => { if (player) player.seekTo(Math.max(0, player.getCurrentTime() - Number(b.dataset.s)), true); }));
     $('.cc', el).addEventListener('click', () => { try { player && player.loadModule('captions'); player && player.setOption('captions', 'track', { languageCode: 'en' }); } catch { /* sem legenda */ } });
-    $('.pid', el).addEventListener('click', () => { delete ctx.state.videoIds[video.id]; ctx.state.videoIds[video.id] = ''; ctx.save(); const copy = { ...video, youtubeId: '' }; runVideo(ctx, copy, el, onDone); });
     $('.go', el).addEventListener('click', () => { try { player && player.pauseVideo(); } catch { /* */ } questionsStep(); });
   }
 

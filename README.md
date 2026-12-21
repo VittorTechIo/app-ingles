@@ -172,7 +172,7 @@ Regras gerais:
   "videos": [
     {
       "id": "prof-v01", "title": "Título do vídeo", "channel": "Ascension Presents",
-      "youtubeId": "", "searchHint": "Ascension Presents tema do vídeo", "topic": "tema", "level": "A2",
+      "youtubeId": "ID de 11 letras do link", "duration": "6:00", "topic": "tema", "level": "A2",
       "keywords": [{ "en": "mercy", "pt": "misericórdia" }, { "en": "grace", "pt": "graça" }, { "en": "trust", "pt": "confiar" }],
       "questions": [
         { "type": "mc", "q": "What is the video about?", "options": ["Mercy", "Sports", "Food"], "answer": 0 },
@@ -275,10 +275,24 @@ Como o pacote substitui a leitura inteira, copie junto o texto, o glossário e a
 
 O app só incorpora o vídeo pelo ID (nada é baixado). Os controles de 0.5x / 0.75x / 1x e "voltar 10 s / 30 s" usam o player oficial do YouTube.
 
-- **Vídeo 1 (The Power of Prayer)** já vem com o ID `kiAMzghLcMA`, que eu confirmei que é do canal Ascension Presents.
-- **Vídeos 2 a 8** vêm sem ID, porque eu não consegui confirmar os IDs com segurança. Quando chegar a vez de um deles, o app mostra um botão **Procurar no YouTube**: escolha um vídeo do Ascension Presents sobre o tema, copie o link (Compartilhar → Copiar link) e cole no app. Pode colar o link inteiro.
-- As perguntas desses vídeos foram escritas sobre o **tema**, não sobre um vídeo exato. Algumas são de resposta aberta, comparadas com uma resposta-modelo.
-- Para trocar um vídeo: **Mais → Ler e rezar → Vídeos**, abra o vídeo e toque em **Trocar o vídeo**.
+Os 8 vídeos já vêm prontos, todos do canal **Ascension Presents**. Você não precisa colar nenhum link.
+
+| # | Vídeo | Quem fala | Duração | Nível |
+|---|---|---|---|---|
+| 1 | The Power of Prayer | Fr. Mike Schmitz | 6:05 | A2 |
+| 2 | How to Go to Confession (Step-by-Step Guide) | Fr. David Michael Moses | 6:00 | A2 |
+| 3 | Are You Hoping for the Right Things? | Fr. Mark Mary | 8:05 | B1 |
+| 4 | Priest Explains How to Actually Apologize | Fr. Mark Mary | 8:46 | B1 |
+| 5 | The Shocking Reality of the Eucharist | Fr. Mike Schmitz | 8:26 | B1 |
+| 6 | The True Meaning of Advent | Fr. Mike Schmitz | 8:27 | B1 |
+| 7 | St. Francis' Secret to Holiness | Fr. Mark Mary | 7:43 | B1 |
+| 8 | Memorize These Three Prayers Today | Fr. Mark Mary | 8:47 | A2 |
+
+- Antes de cada vídeo aparecem 6 ou 7 palavras-chave com tradução e áudio.
+- Depois vêm 7 perguntas feitas a partir do que o padre fala de verdade no vídeo (eu li a transcrição de cada um), mais um resumo em uma frase, comparado com uma resposta-modelo.
+- O vídeo 3 começa com um anúncio; o app já abre o vídeo em 0:34.
+- Se o vídeo não tocar dentro do app, use o botão **Abrir no YouTube**.
+- Para adicionar mais vídeos depois, crie um pacote com a lista `videos` no mesmo formato de `content/videos.json` e importe em **Mais → Importar conteúdo**.
 
 ---
 
@@ -332,12 +346,12 @@ cd app
 node --test tests/*.test.js
 ```
 
-Resultado na entrega: **54 testes, 54 passaram, 0 falharam**. Eles conferem:
+Resultado na entrega: **55 testes, 55 passaram, 0 falharam**. Eles conferem:
 - **Repetição espaçada:** intervalos de cada botão, "Errei" volta no mesmo dia, facilidade mínima 1,3, máximo de 365 dias, ordem da fila e cartão errado voltando na sessão.
 - **Correção digitada:** maiúsculas, pontuação final, apóstrofo do iPhone, contrações, vírgulas, verbo errado (drinked → drank), grafia (coffe → coffee), preposição errada, 3ª pessoa sem -s e respostas alternativas.
 - **Backup:** exportar e importar devolve exatamente os mesmos dados, passando pelo armazenamento do aparelho; arquivos errados, de outra versão ou corrompidos dão mensagem clara.
 - **Nível e previsão:** ponto de partida, ritmo real e pela meta, fator de qualidade, datas previstas, horas por semana necessárias quando está atrasado, cenários, limite da autoavaliação, tendência de acerto, habilidade e tema mais fracos.
-- **Conteúdo e semana:** todos os JSON válidos, 150 cartões com os seus 6, o ciclo de 5 dias, perder um dia não pune, sessões de 50 a 70 min, a regra dos 80% e o arquivo de lembretes.
+- **Conteúdo e semana:** todos os JSON válidos, 150 cartões com os seus 6, os 8 vídeos com ID e exercícios, o ciclo de 5 dias, perder um dia não pune, sessões de 50 a 70 min, a regra dos 80% e o arquivo de lembretes.
 
 ---
 

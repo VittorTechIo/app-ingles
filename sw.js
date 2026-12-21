@@ -1,6 +1,6 @@
 // Service worker: guarda o app e o conteúdo no aparelho para funcionar offline (menos os vídeos).
 // Ao mudar qualquer arquivo do app, aumente a versão abaixo para o iPhone baixar a nova.
-const VERSION = 'v1.5.0';
+const VERSION = 'v1.6.0';
 const CACHE = 'app-ingles-' + VERSION;
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',

@@ -23,13 +23,13 @@ export function parseYouTubeId(input) {
   return m ? m[1] : null;
 }
 
-export async function createPlayer(el, videoId) {
+export async function createPlayer(el, videoId, start = 0) {
   const YT = await loadApi();
   return new Promise((resolve) => {
     const p = new YT.Player(el, {
       host: 'https://www.youtube-nocookie.com',
       videoId,
-      playerVars: { playsinline: 1, rel: 0, modestbranding: 1, cc_load_policy: 0 },
+      playerVars: { playsinline: 1, rel: 0, modestbranding: 1, cc_load_policy: 0, ...(start ? { start } : {}) },
       events: { onReady: () => resolve(p) },
     });
   });

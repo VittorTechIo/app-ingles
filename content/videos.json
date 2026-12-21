@@ -1,23 +1,37 @@
 {
  "format": "app-ingles-content",
- "version": 1,
+ "version": 2,
  "videos": [
   {
    "id": "v01",
    "title": "The Power of Prayer",
    "channel": "Ascension Presents",
    "youtubeId": "kiAMzghLcMA",
+   "duration": "6:05",
    "topic": "oração",
    "level": "A2",
-   "verified": "Confirmado: vídeo do canal Ascension Presents, com o Padre Mike Schmitz.",
+   "speaker": "Fr. Mike Schmitz",
+   "verified": "Confirmado no canal Ascension Presents (2/11/2016). Perguntas feitas a partir da transcrição do vídeo.",
    "keywords": [
     {
-     "en": "prayer",
-     "pt": "oração"
+     "en": "prayer / to pray",
+     "pt": "oração / rezar"
     },
     {
-     "en": "God's will",
-     "pt": "a vontade de Deus"
+     "en": "to ask",
+     "pt": "pedir"
+    },
+    {
+     "en": "to change",
+     "pt": "mudar"
+    },
+    {
+     "en": "coworker",
+     "pt": "colega de trabalho"
+    },
+    {
+     "en": "shed",
+     "pt": "galpão, depósito no quintal"
     },
     {
      "en": "relationship",
@@ -27,536 +41,831 @@
    "questions": [
     {
      "type": "mc",
-     "q": "What is the main topic of the video?",
+     "q": "Does our prayer change God, according to Fr. Mike?",
      "options": [
-      "Why and how we should pray",
-      "How to sing at Mass",
-      "The history of the Church"
+      "No. God is already good and already loves us",
+      "Yes, it makes God good",
+      "Yes, it makes God love us more"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "According to Fr. Mike, prayer invites us into...",
+     "q": "What is the first reason we pray?",
      "options": [
-      "God's will",
-      "a perfect life without problems",
-      "a new job"
+      "Because Jesus told us to pray",
+      "Because it is a nice habit",
+      "Because our parents pray"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "What does prayer do to our relationship with God?",
+     "q": "In prayer, God invites us to be his...",
      "options": [
-      "It makes it stronger",
-      "It ends it",
-      "It does not change it"
+      "coworkers",
+      "teachers",
+      "bosses"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "Fr. Mike uses real-life examples to show...",
+     "q": "What did Fr. Mike's dad build with his children?",
      "options": [
-      "what prayer is",
-      "how to cook",
-      "how to play guitar"
+      "A shed in the backyard",
+      "A church",
+      "A car"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What does prayer give us, more than an answer?",
+     "options": [
+      "A relationship with our Father",
+      "More money",
+      "A perfect day"
      ],
      "answer": 0
     },
     {
      "type": "short",
-     "q": "Complete: Prayer is talking with ___.",
+     "q": "Complete: Prayer doesn't change God, but it changes things and it changes ___.",
      "answers": [
-      "God",
-      "the Lord",
-      "Jesus"
+      "us"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Complete: So today, take the time and pray for ___.",
+     "answers": [
+      "someone",
+      "somebody"
      ]
     }
    ],
-   "summaryModel": "Fr. Mike explains that prayer invites us into God's will and makes our relationship with God stronger."
+   "summaryModel": "Fr. Mike says that prayer doesn't change God, but it changes things and changes us. God invites us to work with him and to know his heart."
   },
   {
    "id": "v02",
-   "title": "Confissão (sacramento da Reconciliação)",
+   "title": "How to Go to Confession (Step-by-Step Guide)",
    "channel": "Ascension Presents",
-   "youtubeId": "",
+   "youtubeId": "a0sNNXaHwVY",
+   "duration": "6:00",
    "topic": "confissão",
    "level": "A2",
-   "searchHint": "Ascension Presents Fr Mike Schmitz confession",
+   "speaker": "Fr. David Michael Moses",
+   "verified": "Confirmado no canal Ascension Presents (11/3/2025). Perguntas feitas a partir da transcrição do vídeo.",
    "keywords": [
     {
      "en": "confession",
      "pt": "confissão"
     },
     {
-     "en": "sin",
-     "pt": "pecado"
+     "en": "sin / sinner",
+     "pt": "pecado / pecador"
     },
     {
-     "en": "mercy",
-     "pt": "misericórdia"
+     "en": "examination of conscience",
+     "pt": "exame de consciência"
+    },
+    {
+     "en": "confessional",
+     "pt": "confessionário"
+    },
+    {
+     "en": "penance",
+     "pt": "penitência"
+    },
+    {
+     "en": "absolution",
+     "pt": "absolvição"
+    },
+    {
+     "en": "to be forgiven",
+     "pt": "ser perdoado"
     }
    ],
    "questions": [
     {
      "type": "mc",
-     "q": "In confession, who forgives our sins?",
+     "q": "What is step two, before you go to the church?",
      "options": [
-      "God, through the priest",
-      "Only our friends",
-      "Nobody"
+      "Make an examination of conscience",
+      "Buy a new Bible",
+      "Call a friend"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "What is another name for confession?",
+     "q": "Where can you find the confession times?",
      "options": [
-      "Reconciliation",
-      "Confirmation",
-      "Baptism"
+      "On the parish website or bulletin, or by calling the parish office",
+      "Only on TV",
+      "In the newspaper"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "How does a person usually feel after a good confession?",
+     "q": "Some confessionals have a light. What does a red light mean?",
      "options": [
-      "Peace and relief",
-      "More guilt",
-      "Angry"
+      "Don't go in, someone is already inside",
+      "Welcome, come in",
+      "The church is closed"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What can you say if your last confession was a long time ago?",
+     "options": [
+      "'Father, it's been a while. Can you walk me through it?'",
+      "'I don't want to talk.'",
+      "'Please give me a book.'"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What is the trick when you confess your sins?",
+     "options": [
+      "Be specific, but not too specific",
+      "Tell long stories",
+      "Say only 'I'm a good person'"
      ],
      "answer": 0
     },
     {
      "type": "short",
-     "q": "Complete: God is full of ___ (misericórdia).",
+     "q": "Complete how you start: Bless me, Father, for I have ___.",
      "answers": [
-      "mercy"
+      "sinned"
      ]
     },
     {
-     "type": "open",
-     "q": "What was one idea from the video that you liked?",
-     "model": "I liked the idea that confession is not about fear, it is about God's mercy."
+     "type": "short",
+     "q": "Complete: When you leave, you have been fully ___ of your sins.",
+     "answers": [
+      "forgiven"
+     ]
     }
    ],
-   "summaryModel": "The video says that confession is a meeting with God's mercy, and we can always come back to Him."
+   "summaryModel": "Fr. David Michael explains confession step by step: examine your conscience, find a time, confess your sins, say the Act of Contrition and do your penance."
   },
   {
    "id": "v03",
-   "title": "Esperança cristã",
+   "title": "Are You Hoping for the Right Things?",
    "channel": "Ascension Presents",
-   "youtubeId": "",
+   "youtubeId": "rSa8wBXrF8I",
+   "duration": "8:05",
+   "start": 34,
    "topic": "esperança",
-   "level": "A2",
-   "searchHint": "Ascension Presents Train Your Heart to Trust",
+   "level": "B1",
+   "speaker": "Fr. Mark Mary, CFR",
+   "verified": "Confirmado no canal Ascension Presents (14/12/2026). Perguntas feitas a partir da transcrição do vídeo.",
+   "tip": "O vídeo começa com um anúncio de 30 segundos. A parte do Fr. Mark Mary começa em 0:34.",
    "keywords": [
     {
      "en": "hope",
      "pt": "esperança"
     },
     {
-     "en": "trust",
-     "pt": "confiar"
+     "en": "promise",
+     "pt": "promessa"
     },
     {
-     "en": "future",
-     "pt": "futuro"
+     "en": "grace",
+     "pt": "graça"
+    },
+    {
+     "en": "salvation",
+     "pt": "salvação"
+    },
+    {
+     "en": "to sweat",
+     "pt": "suar"
+    },
+    {
+     "en": "goal",
+     "pt": "objetivo, meta"
+    },
+    {
+     "en": "pilgrim",
+     "pt": "peregrino"
     }
    ],
    "questions": [
     {
      "type": "mc",
-     "q": "Christian hope is...",
+     "q": "What kind of hope is Fr. Mark Mary talking about?",
      "options": [
-      "trust in God's promises",
-      "just being optimistic",
-      "a kind of luck"
+      "The virtue of hope, a gift that God gives us",
+      "Hope to get a new job",
+      "Hope that our team wins the game"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "Hope is one of the three theological virtues. The other two are...",
+     "q": "Where does this hope point us?",
      "options": [
-      "faith and love",
-      "money and health",
-      "work and rest"
+      "To heaven, to be with God forever",
+      "To money and success",
+      "To perfect health"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "When do we need hope the most?",
+     "q": "What does he say about hoping for a job or a good interview?",
      "options": [
-      "In hard times",
-      "Only on holidays",
-      "Never"
+      "It is good to bring it to God, but it is not promised",
+      "It is a sin",
+      "It always happens if we pray"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "In his NBA example, what does the player worry about?",
+     "options": [
+      "Not sweating",
+      "His new shoes",
+      "The music in the stadium"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What is the lesson of the NBA example?",
+     "options": [
+      "Don't forget the real goal of your life",
+      "Never play sports",
+      "Always stay comfortable"
      ],
      "answer": 0
     },
     {
      "type": "short",
-     "q": "Write the English word for \"esperança\".",
+     "q": "Complete: God is the Father who always keeps his ___.",
      "answers": [
-      "hope"
+      "promises",
+      "promise"
      ]
     },
     {
-     "type": "open",
-     "q": "Why do you need hope in your life? Answer in one sentence.",
-     "model": "I need hope because life is hard sometimes, and hope helps me trust God and keep going."
+     "type": "short",
+     "q": "Complete: Remember, we are pilgrims on this ___.",
+     "answers": [
+      "earth"
+     ]
     }
    ],
-   "summaryModel": "The video explains that hope is trust in God, and it helps us keep going in difficult times."
+   "summaryModel": "Fr. Mark Mary says that true hope is a gift from God. It points us to heaven, because God always keeps his promises."
   },
   {
    "id": "v04",
-   "title": "Perdão e reconciliação",
+   "title": "Priest Explains How to Actually Apologize",
    "channel": "Ascension Presents",
-   "youtubeId": "",
+   "youtubeId": "P4yTBOZLmyM",
+   "duration": "8:46",
    "topic": "perdão",
-   "level": "A2",
-   "searchHint": "Ascension Presents Forgiveness is Not the Same as Reconciliation",
+   "level": "B1",
+   "speaker": "Fr. Mark Mary, CFR",
+   "verified": "Confirmado no canal Ascension Presents (9/11/2026). Perguntas feitas a partir da transcrição do vídeo.",
    "keywords": [
     {
-     "en": "forgive",
-     "pt": "perdoar"
+     "en": "I'm sorry",
+     "pt": "me desculpe, sinto muito"
     },
     {
-     "en": "reconciliation",
-     "pt": "reconciliação"
+     "en": "apology",
+     "pt": "pedido de desculpas"
     },
     {
-     "en": "hurt",
-     "pt": "machucar, magoar"
+     "en": "Act of Contrition",
+     "pt": "Ato de Contrição"
+    },
+    {
+     "en": "to hurt someone",
+     "pt": "magoar alguém"
+    },
+    {
+     "en": "ownership",
+     "pt": "assumir a responsabilidade"
+    },
+    {
+     "en": "trust",
+     "pt": "confiança"
+    },
+    {
+     "en": "to do better",
+     "pt": "melhorar, fazer melhor"
     }
    ],
    "questions": [
     {
      "type": "mc",
-     "q": "To forgive someone means...",
+     "q": "Which two words do we have to get good at saying?",
      "options": [
-      "to let go of the desire for revenge",
-      "to say the problem never happened",
-      "to forget everything"
+      "I'm sorry",
+      "Thank you",
+      "Good morning"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "Is forgiveness the same as reconciliation?",
+     "q": "Where does he find the 'formula' for a good apology?",
      "options": [
-      "No, reconciliation needs both people",
-      "Yes, they are exactly the same",
-      "Reconciliation is not Christian"
+      "In the Act of Contrition",
+      "In a self-help book",
+      "In a movie"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "In the Our Father we pray: \"forgive us our trespasses, as we...\"",
+     "q": "Which apology is better, according to him?",
      "options": [
-      "forgive those who trespass against us",
-      "forget our enemies",
-      "go to Mass"
+      "'Sorry I was rude and selfish.'",
+      "'Sorry this upset you.'",
+      "'Hey, we good?'"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What does 'ownership' mean in a good apology?",
+     "options": [
+      "I say: I'm sorry for what I did",
+      "I say: I'm sorry you didn't like it",
+      "I don't say anything"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "After an apology, what may still take time?",
+     "options": [
+      "To rebuild trust",
+      "To find a new friend",
+      "To forget the person"
      ],
      "answer": 0
     },
     {
      "type": "short",
-     "q": "What is the past of \"forgive\"?",
+     "q": "Complete the Act of Contrition: O God, I am truly ___ for my sins.",
      "answers": [
-      "forgave"
+      "sorry"
      ]
     },
     {
-     "type": "open",
-     "q": "Summarize the difference between forgiveness and reconciliation.",
-     "model": "Forgiveness is my decision to let go, but reconciliation needs both people to rebuild the relationship."
+     "type": "short",
+     "q": "Complete: You deserve ___.",
+     "answers": [
+      "better"
+     ]
     }
    ],
-   "summaryModel": "The video explains that I can forgive someone alone, but reconciliation needs both people."
+   "summaryModel": "Fr. Mark Mary uses the Act of Contrition to teach a good apology: be personal, name what you did, take ownership and promise to do better."
   },
   {
    "id": "v05",
-   "title": "A Eucaristia e a Missa",
+   "title": "The Shocking Reality of the Eucharist",
    "channel": "Ascension Presents",
-   "youtubeId": "",
-   "topic": "Eucaristia",
-   "level": "A2",
-   "searchHint": "Ascension Presents The Power of Adoration",
+   "youtubeId": "UQPTfyxZLKI",
+   "duration": "8:26",
+   "topic": "Eucaristia e Missa",
+   "level": "B1",
+   "speaker": "Fr. Mike Schmitz",
+   "verified": "Confirmado no canal Ascension Presents (27/7/2022). Perguntas feitas a partir da transcrição do vídeo.",
+   "tip": "Este vídeo é um pouco mais difícil. Assista uma vez sem legenda e outra com a legenda em inglês.",
    "keywords": [
     {
-     "en": "Eucharist",
-     "pt": "Eucaristia"
+     "en": "the Eucharist",
+     "pt": "a Eucaristia"
     },
     {
-     "en": "Real Presence",
-     "pt": "Presença Real"
+     "en": "truly present",
+     "pt": "verdadeiramente presente"
     },
     {
-     "en": "worship",
-     "pt": "adoração, culto"
+     "en": "the Last Supper",
+     "pt": "a Última Ceia"
+    },
+    {
+     "en": "flesh",
+     "pt": "carne"
+    },
+    {
+     "en": "a hard saying",
+     "pt": "uma palavra difícil de aceitar"
+    },
+    {
+     "en": "symbol",
+     "pt": "símbolo"
+    },
+    {
+     "en": "eternal life",
+     "pt": "vida eterna"
     }
    ],
    "questions": [
     {
      "type": "mc",
-     "q": "Catholics believe that in the Eucharist Jesus is...",
+     "q": "According to Fr. Mike, what is the greatest gift God has given us?",
      "options": [
-      "really present",
-      "only a symbol",
-      "not present"
+      "The Eucharist: God himself, truly present",
+      "A long and easy life",
+      "A beautiful church"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "Where do we receive the Eucharist?",
+     "q": "What did Jesus say at the Last Supper?",
      "options": [
-      "At Mass",
-      "At the gym",
-      "At work"
+      "'This is my body'",
+      "'This is like my body'",
+      "'This is a symbol of my body'"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "\"Eucharist\" comes from a Greek word that means...",
+     "q": "In which chapter of the Bible does Jesus give the 'bread of life' teaching?",
      "options": [
-      "thanksgiving",
-      "bread",
-      "church"
+      "John chapter 6",
+      "Genesis chapter 1",
+      "Psalm 23"
      ],
-     "answer": 0,
-     "explain": "Eucaristia vem do grego e quer dizer ação de graças."
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did many disciples say about this teaching?",
+     "options": [
+      "'This saying is hard. Who can accept it?'",
+      "'This is very easy.'",
+      "'We don't care.'"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Where do we receive the body and blood of Jesus today?",
+     "options": [
+      "At every Mass",
+      "Only at Christmas",
+      "Only in Rome"
+     ],
+     "answer": 0
     },
     {
      "type": "short",
-     "q": "Complete: Sunday Mass is the most important ___ of the week. (encontro)",
+     "q": "Complete Jesus' words: My flesh is true food and my blood is true ___.",
      "answers": [
-      "meeting",
-      "encounter"
+      "drink"
      ]
     },
     {
-     "type": "open",
-     "q": "What will you do differently at your next Mass?",
-     "model": "At my next Mass I'm going to pay more attention to the consecration and pray before Communion."
+     "type": "short",
+     "q": "Complete: Jesus is truly ___ in the Eucharist.",
+     "answers": [
+      "present"
+     ]
     }
    ],
-   "summaryModel": "The video talks about the Eucharist, and it says that Jesus is really present at Mass."
+   "summaryModel": "Fr. Mike explains that Jesus is truly present in the Eucharist. At the Last Supper he said 'This is my body', and we receive him at every Mass."
   },
   {
    "id": "v06",
-   "title": "Advento: esperar com o coração",
+   "title": "The True Meaning of Advent",
    "channel": "Ascension Presents",
-   "youtubeId": "",
-   "topic": "Advento",
-   "level": "A2",
-   "searchHint": "Ascension Presents The Science and Spirituality of Waiting Well",
+   "youtubeId": "WD357YYDk1A",
+   "duration": "8:27",
+   "topic": "Advento e Natal",
+   "level": "B1",
+   "speaker": "Fr. Mike Schmitz",
+   "verified": "Confirmado no canal Ascension Presents (4/12/2019). Perguntas feitas a partir da transcrição do vídeo.",
    "keywords": [
     {
      "en": "Advent",
      "pt": "Advento"
     },
     {
-     "en": "wait",
-     "pt": "esperar"
+     "en": "to get ready / to prepare",
+     "pt": "se preparar"
     },
     {
-     "en": "prepare",
-     "pt": "preparar"
+     "en": "decorations",
+     "pt": "enfeites"
+    },
+    {
+     "en": "the second coming",
+     "pt": "a segunda vinda"
+    },
+    {
+     "en": "face to face",
+     "pt": "face a face"
+    },
+    {
+     "en": "forgiveness",
+     "pt": "perdão"
+    },
+    {
+     "en": "to reconcile",
+     "pt": "fazer as pazes, reconciliar-se"
     }
    ],
    "questions": [
     {
      "type": "mc",
-     "q": "How many Sundays does Advent have?",
+     "q": "Is it forbidden to listen to Christmas music during Advent?",
      "options": [
-      "Four",
-      "Two",
-      "Seven"
+      "No. You are free, if it helps you prepare",
+      "Yes, always",
+      "Only on Sundays"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "During Advent we prepare for...",
+     "q": "What is the first purpose of Advent?",
      "options": [
-      "Christmas",
-      "Easter",
-      "Pentecost"
+      "To prepare to celebrate the first coming of Jesus at Christmas",
+      "To buy many presents",
+      "To rest from work"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "The color of Advent is usually...",
+     "q": "What is the second, deeper purpose of Advent?",
      "options": [
-      "purple",
-      "green",
-      "red"
+      "To prepare for the second coming of Jesus",
+      "To plan the new year",
+      "To decorate the church"
      ],
-     "answer": 0,
-     "explain": "O terceiro domingo (Gaudete) pode usar rosa."
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did the student do after Fr. Mike's homily?",
+     "options": [
+      "She called a woman from high school and asked for forgiveness",
+      "She bought a new dress",
+      "She stopped going to Mass"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What might we change this Advent, according to Fr. Mike?",
+     "options": [
+      "Pray more and forgive people",
+      "Watch more TV",
+      "Work more hours"
+     ],
+     "answer": 0
     },
     {
      "type": "short",
-     "q": "Complete: In Advent we ___ for Jesus. (esperar)",
+     "q": "Complete: You can only be ready if you get ___.",
      "answers": [
-      "wait",
-      "are waiting"
+      "ready"
      ]
     },
     {
-     "type": "open",
-     "q": "How are you going to prepare for Christmas this year?",
-     "model": "I'm going to pray more, go to confession and spend time with my family."
+     "type": "short",
+     "q": "Complete: One day we will see God face to ___.",
+     "answers": [
+      "face"
+     ]
     }
    ],
-   "summaryModel": "The video explains that Advent is a time to wait and prepare our hearts for Christmas."
+   "summaryModel": "Fr. Mike says Advent prepares us for Christmas and for meeting Jesus face to face. This Advent we can pray more and ask for forgiveness."
   },
   {
    "id": "v07",
-   "title": "O chamado à santidade",
+   "title": "St. Francis' Secret to Holiness",
    "channel": "Ascension Presents",
-   "youtubeId": "",
+   "youtubeId": "DZa5Yv7F3Y8",
+   "duration": "7:43",
    "topic": "santidade",
-   "level": "A2",
-   "searchHint": "Ascension Presents holiness saints",
+   "level": "B1",
+   "speaker": "Fr. Mark Mary, CFR",
+   "verified": "Confirmado no canal Ascension Presents (23/11/2026). Perguntas feitas a partir da transcrição do vídeo.",
    "keywords": [
     {
      "en": "holiness",
      "pt": "santidade"
     },
     {
-     "en": "saint",
-     "pt": "santo"
+     "en": "pride",
+     "pt": "orgulho"
     },
     {
-     "en": "everyday life",
-     "pt": "dia a dia"
+     "en": "self-reliance",
+     "pt": "contar só consigo mesmo"
+    },
+    {
+     "en": "grace",
+     "pt": "graça"
+    },
+    {
+     "en": "gratitude",
+     "pt": "gratidão"
+    },
+    {
+     "en": "manger",
+     "pt": "manjedoura"
+    },
+    {
+     "en": "humble",
+     "pt": "humilde"
     }
    ],
    "questions": [
     {
      "type": "mc",
-     "q": "Who is called to be holy?",
+     "q": "What wrong 'fuel' do we often use to try to become holy?",
      "options": [
-      "Everybody",
-      "Only priests",
-      "Only nuns"
+      "Pride and self-reliance: 'I will do it by my own strength'",
+      "Too much prayer",
+      "Going to Mass every day"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "We can become holy...",
+     "q": "What is the real fuel for our conversion?",
      "options": [
-      "in our everyday life, at work and at home",
-      "only in a monastery",
-      "only on Sundays"
+      "Grace, the life of God himself",
+      "A new app on the phone",
+      "Cold showers"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "Saints were people who...",
+     "q": "St. Francis received everything from God with...",
      "options": [
-      "loved God and others, even with weaknesses",
-      "never made mistakes",
-      "lived without problems"
+      "great gratitude",
+      "fear",
+      "frustration"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Where did St. Francis contemplate Jesus?",
+     "options": [
+      "In the manger, on the cross and in the Eucharist",
+      "Only in books",
+      "In the mountains"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "How does Jesus look in these three places?",
+     "options": [
+      "Poor, humble and dependent",
+      "Rich and strong",
+      "Angry and tired"
      ],
      "answer": 0
     },
     {
      "type": "short",
-     "q": "Write the English word for \"santidade\".",
+     "q": "Complete: My brothers and sisters, Jesus is the ___.",
      "answers": [
-      "holiness"
+      "way"
      ]
     },
     {
-     "type": "open",
-     "q": "How can you be holy at work?",
-     "model": "I can be holy at work when I do my job well, I am honest and I help my colleagues."
+     "type": "short",
+     "q": "Complete: Little by ___, we're going to make it.",
+     "answers": [
+      "little"
+     ]
     }
    ],
-   "summaryModel": "The video says that everybody is called to be a saint, also in normal everyday life."
+   "summaryModel": "Fr. Mark Mary says that we cannot become holy by our own strength. Like St. Francis, we receive grace from Jesus with gratitude."
   },
   {
    "id": "v08",
-   "title": "O terço e Nossa Senhora",
+   "title": "Memorize These Three Prayers Today",
    "channel": "Ascension Presents",
-   "youtubeId": "",
-   "topic": "terço",
+   "youtubeId": "W-4D7Hz7wAw",
+   "duration": "8:47",
+   "topic": "orações e Nossa Senhora",
    "level": "A2",
-   "searchHint": "Ascension Presents rosary",
+   "speaker": "Fr. Mark Mary, CFR",
+   "verified": "Confirmado no canal Ascension Presents (26/10/2026). Perguntas feitas a partir da transcrição do vídeo.",
    "keywords": [
     {
-     "en": "rosary",
-     "pt": "terço"
+     "en": "to memorize",
+     "pt": "decorar, memorizar"
     },
     {
-     "en": "mystery",
-     "pt": "mistério"
+     "en": "the Creed",
+     "pt": "o Credo"
     },
     {
-     "en": "bead",
-     "pt": "conta (do terço)"
+     "en": "the Gloria",
+     "pt": "o Glória"
+    },
+    {
+     "en": "the Memorare",
+     "pt": "a oração Lembrai-vos"
+    },
+    {
+     "en": "to savor",
+     "pt": "saborear"
+    },
+    {
+     "en": "confidence",
+     "pt": "confiança"
+    },
+    {
+     "en": "praise",
+     "pt": "louvor"
     }
    ],
    "questions": [
     {
      "type": "mc",
-     "q": "When we pray the rosary, we think about...",
+     "q": "Which three prayers does Fr. Mark Mary want us to memorize?",
      "options": [
-      "the life of Jesus and Mary",
-      "our work tasks",
-      "football"
+      "The Creed, the Gloria and the Memorare",
+      "The Our Father, the Hail Mary and the Glory Be",
+      "The Angelus, the Rosary and the Creed"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "How many Hail Marys are in one decade?",
+     "q": "He says to pray the Creed slowly, like...",
      "options": [
-      "Ten",
-      "Five",
-      "Twenty"
+      "a hard candy that you savor",
+      "a fast song",
+      "a list for the supermarket"
      ],
      "answer": 0
     },
     {
      "type": "mc",
-     "q": "Which group of mysteries do we pray on Tuesdays and Fridays?",
+     "q": "When can the Gloria help us, besides the good days?",
      "options": [
-      "Sorrowful",
-      "Joyful",
-      "Glorious"
+      "When things are hard and we are struggling",
+      "Only on Christmas",
+      "Only when we are at home"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "The Memorare is a prayer of confidence in...",
+     "options": [
+      "Mary, our mother",
+      "our own strength",
+      "the priest"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Why is it good to have these prayers memorized?",
+     "options": [
+      "We can pray them anywhere: in the car, on the train, walking",
+      "To win a contest",
+      "So we never need to go to Mass"
      ],
      "answer": 0
     },
     {
      "type": "short",
-     "q": "Write the English word for \"terço\".",
+     "q": "Complete the Creed: I believe in one ___, the Father almighty.",
      "answers": [
-      "rosary",
-      "the rosary"
+      "God"
      ]
     },
     {
-     "type": "open",
-     "q": "When do you usually pray the rosary?",
-     "model": "I usually pray the rosary at night, before I go to bed."
+     "type": "short",
+     "q": "Complete the Gloria: Glory to God in the highest, and on earth ___ to people of good will.",
+     "answers": [
+      "peace"
+     ]
     }
    ],
-   "summaryModel": "The video talks about the rosary as a simple way to pray with Mary and think about the life of Jesus."
+   "summaryModel": "Fr. Mark Mary invites us to memorize the Creed, the Gloria and the Memorare, and to pray them slowly, even when life is hard."
   }
  ]
 }

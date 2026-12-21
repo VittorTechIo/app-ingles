@@ -14,7 +14,7 @@ import { RUNNERS, runUnit, runReading, runPrayer, runVideo, lessonHtml } from '.
 import { icon } from './icons.js';
 import { heroArt, saintArt, saintPicture, heroPicture, bindFallbacks, HERO_PAINTING, banner } from './art.js';
 
-export const APP_VERSION = '1.5.0';
+export const APP_VERSION = '1.6.0';
 
 const SKILL_LABEL = { anki: 'Cartões', escrita: 'Escrita', aula: 'Aula', listening: 'Listening', speaking: 'Speaking', leitura: 'Leitura' };
 const SKILL_SPLIT = { escrita: 75, listening: 75, aula: 60, speaking: 60, anki: 45, leitura: 45 }; // minutos de 6 h
@@ -449,7 +449,7 @@ function viewLer() {
     <h2 class="level-title">Orações</h2>
     <ul class="menu">${content.prayers.map((p) => `<li><a href="#/oracao/${encodeURIComponent(p.id)}"><span class="m-ic">${icon('church')}</span><span><b>${esc(p.title)}</b><small>${esc(p.pt || '')}</small></span><span class="chev">›</span></a></li>`).join('')}</ul>
     <h2 class="level-title">Vídeos</h2>
-    <ul class="menu">${content.videos.map((v) => `<li><a href="#/video/${encodeURIComponent(v.id)}"><span class="m-ic">${icon(state.videosDone[v.id] ? 'circle-check' : (state.videoIds[v.id] || v.youtubeId) ? 'play' : 'search')}</span><span><b>${esc(v.title)}</b><small>${(state.videoIds[v.id] || v.youtubeId) ? esc(v.topic || '') : 'falta colar o ID do vídeo'}</small></span><span class="chev">›</span></a></li>`).join('')}</ul>`;
+    <ul class="menu">${content.videos.map((v) => `<li><a href="#/video/${encodeURIComponent(v.id)}"><span class="m-ic">${icon(state.videosDone[v.id] ? 'circle-check' : (state.videoIds[v.id] || v.youtubeId) ? 'play' : 'search')}</span><span><b>${esc(v.title)}</b><small>${esc([v.speaker, v.duration, v.level].filter(Boolean).join(' · ') || v.topic || '')}</small></span><span class="chev">›</span></a></li>`).join('')}</ul>`;
   bindFallbacks(view());
 }
 

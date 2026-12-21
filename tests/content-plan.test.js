@@ -118,3 +118,14 @@ test('arquivo de lembretes: seg a sex às 7h, com alarme e backup aos domingos',
   // começa no próximo dia escolhido
   assert.match(makeIcs({ days: [2], time: '19:30', startDate: '2026-12-21', backupReminder: false }), /DTSTART:20261223T193000/);
 });
+
+test('os 8 vídeos já vêm com ID do YouTube e exercícios prontos', () => {
+  for (const v of content.videos) {
+    assert.match(v.youtubeId, /^[\w-]{11}$/, v.id);
+    assert.ok(v.keywords.length >= 5, v.id);
+    assert.ok(v.questions.length >= 5, v.id);
+    assert.ok(v.summaryModel, v.id);
+    for (const q of v.questions) if (q.type === 'mc') assert.ok(q.options.includes(q.answer) || Number.isInteger(q.answer), v.id + ' ' + q.q);
+  }
+  assert.equal(new Set(content.videos.map((v) => v.youtubeId)).size, content.videos.length);
+});
