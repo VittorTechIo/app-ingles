@@ -80,3 +80,36 @@ test('estado corrompido no aparelho não trava o app', () => {
   st.setItem(STORAGE_KEY, '{quebrado');
   assert.equal(loadState(st).xp, 0);
 });
+
+test('cópia do IndexedDB: vale a salva por último; sem data, a com mais estudo', async () => {
+  const { pickNewer, studySeconds } = await import('../js/core/store.js');
+  const a = defaultState(); addTime(a, 'anki', 600, '2026-12-20'); a.savedAt = '2026-12-30T10:00:00Z';
+  const b = defaultState(); addTime(b, 'anki', 60, '2026-12-20'); b.savedAt = '2026-12-30T11:00:00Z';
+  assert.equal(pickNewer(a, b), b);
+  assert.equal(pickNewer(a, null), a);
+  const vazio = defaultState(); // localStorage apagado pelo iPhone
+  const antigo = defaultState(); addTime(antigo, 'leitura', 900, '2026-12-22');
+  assert.equal(pickNewer(vazio, antigo), antigo);
+  assert.equal(studySeconds(antigo), 900);
+});
+
+// Backup de verdade (fica fora do repositório, por ser dado pessoal): BACKUP_FIXTURE=/caminho/backup.json npm test
+test('um backup real importa com as horas certas (o log guarda segundos)', async () => {
+  const fs = await import('node:fs');
+  const path = process.env.BACKUP_FIXTURE;
+  if (!path || !fs.existsSync(path)) return;
+  const st = parseBackup(fs.readFileSync(path, 'utf8'));
+  const { totalHours, history } = await import('../js/core/insights.js');
+  let sec = 0;
+  for (const d of Object.values(st.log)) for (const v of Object.values(d)) sec += v;
+  assert.ok(Math.abs(totalHours(st) - sec / 3600) < 1e-9);
+  const days = Object.keys(st.log).sort();
+  const h = history(st, days[days.length - 1]);
+  assert.equal(h.totalSec, sec);
+  assert.equal(h.first, days[0]);
+  // Salvar e carregar de novo mantém tudo
+  const mem = new Map();
+  const storage = { getItem: (k) => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, v) };
+  saveState(st, storage);
+  assert.deepEqual(loadState(storage).log, st.log);
+});

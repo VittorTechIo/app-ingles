@@ -65,193 +65,6 @@
    "credit": "Francisco de Zurbarán, Meditação de São Francisco (século XVII). Domínio público."
   },
   {
-   "id": "s02",
-   "kind": "saint",
-   "title": "Saint Thérèse of Lisieux",
-   "feast": "1º de outubro",
-   "level": "A2",
-   "text": [
-    "Thérèse Martin was born in France in 1873. She was the youngest of five sisters. Her mother died when Thérèse was only four years old, and she was a very sensitive little girl.",
-    "When she was fifteen, she entered the Carmel, a convent of nuns who pray all day. She asked the Pope himself for permission because she was very young.",
-    "Thérèse did not do big things. She called her spirituality \"the little way\": to do small, simple things with great love. She smiled at difficult sisters, she worked in silence and she prayed for priests and missionaries.",
-    "She got sick with tuberculosis and died in 1897, when she was only twenty-four. Her book, \"Story of a Soul\", became famous all over the world. Today she is a Doctor of the Church."
-   ],
-   "glossary": [
-    {
-     "en": "youngest",
-     "pt": "a mais nova"
-    },
-    {
-     "en": "convent",
-     "pt": "convento"
-    },
-    {
-     "en": "nuns",
-     "pt": "freiras"
-    },
-    {
-     "en": "little way",
-     "pt": "pequeno caminho"
-    }
-   ],
-   "questions": [
-    {
-     "type": "mc",
-     "q": "What is \"the little way\"?",
-     "options": [
-      "Doing small things with great love",
-      "Walking to church every day",
-      "Writing big books"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "How old was Thérèse when she entered the Carmel?",
-     "options": [
-      "Fifteen",
-      "Twenty-four",
-      "Four"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "short",
-     "q": "What is the past of \"die\"? (She ___ in 1897.)",
-     "answers": [
-      "died"
-     ]
-    }
-   ],
-   "image": "images/rose.jpg",
-   "credit": "Arte relacionada: Pierre-Joseph Redouté, Rosa (1817–1824). Santa Teresinha prometeu \"uma chuva de rosas\". Domínio público."
-  },
-  {
-   "id": "s03",
-   "kind": "saint",
-   "title": "Saint Anthony of Padua",
-   "feast": "13 de junho",
-   "level": "A2",
-   "text": [
-    "Anthony was born in Lisbon, Portugal, around 1195. His family was rich, but he wanted to give his life to God. He studied a lot and became a priest.",
-    "One day he saw the bodies of five Franciscan martyrs. He felt a strong call, and he joined the Franciscans. He wanted to go to Africa as a missionary, but he got very sick, and his ship went to Italy.",
-    "In Italy, nobody knew that Anthony was a great preacher. At a meeting, a priest did not come to give the homily, so Anthony spoke. Everybody was amazed. After that, he preached in many cities, and thousands of people listened to him.",
-    "He died in 1231 near Padua. He was only about thirty-six. Today many people pray to him when they lose something. In Brazil, people also call him the matchmaker saint."
-   ],
-   "glossary": [
-    {
-     "en": "martyrs",
-     "pt": "mártires"
-    },
-    {
-     "en": "preacher",
-     "pt": "pregador"
-    },
-    {
-     "en": "amazed",
-     "pt": "impressionados"
-    },
-    {
-     "en": "matchmaker",
-     "pt": "casamenteiro"
-    }
-   ],
-   "questions": [
-    {
-     "type": "mc",
-     "q": "Where was Anthony born?",
-     "options": [
-      "In Lisbon",
-      "In Padua",
-      "In Rome"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "Why did people discover that Anthony was a great preacher?",
-     "options": [
-      "A priest did not come, so he gave the homily",
-      "He wrote a book",
-      "He sang in the choir"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "short",
-     "q": "Complete: People pray to Saint Anthony when they ___ something. (perdem)",
-     "answers": [
-      "lose"
-     ]
-    }
-   ],
-   "image": "images/anthony.jpg",
-   "credit": "Bartolomé Esteban Murillo, Santo Antônio de Pádua e o Menino (século XVII). Domínio público."
-  },
-  {
-   "id": "s04",
-   "kind": "saint",
-   "title": "Saint Joseph",
-   "feast": "19 de março",
-   "level": "A2",
-   "text": [
-    "Joseph lived in Nazareth. He was a carpenter, and he worked with wood every day. He was engaged to a young woman called Mary.",
-    "When Joseph learned that Mary was pregnant, he was confused. But an angel spoke to him in a dream and said: \"Do not be afraid to take Mary as your wife.\" Joseph woke up and obeyed.",
-    "Later, another angel warned him in a dream that King Herod wanted to kill the baby. That same night, Joseph took Mary and Jesus and traveled to Egypt. They lived there until it was safe to go home.",
-    "The Bible does not record any words from Joseph. He listened, he worked and he protected his family. Today he is the patron saint of workers, fathers and the whole Church."
-   ],
-   "glossary": [
-    {
-     "en": "carpenter",
-     "pt": "carpinteiro"
-    },
-    {
-     "en": "engaged",
-     "pt": "noivo"
-    },
-    {
-     "en": "obeyed",
-     "pt": "obedeceu"
-    },
-    {
-     "en": "warned",
-     "pt": "avisou"
-    }
-   ],
-   "questions": [
-    {
-     "type": "mc",
-     "q": "What was Joseph's job?",
-     "options": [
-      "Carpenter",
-      "Fisherman",
-      "Priest"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "How did God speak to Joseph?",
-     "options": [
-      "In dreams, through an angel",
-      "In a letter",
-      "On the phone"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "short",
-     "q": "Where did Joseph take Mary and Jesus? (one word)",
-     "answers": [
-      "Egypt",
-      "to Egypt"
-     ]
-    }
-   ],
-   "image": "images/joseph.jpg",
-   "credit": "Guido Reni, São José e o Menino Jesus (c. 1635). Domínio público."
-  },
-  {
    "id": "s05",
    "kind": "saint",
    "title": "Saint Augustine",
@@ -312,68 +125,6 @@
    ],
    "image": "images/augustine.jpg",
    "credit": "Philippe de Champaigne, Santo Agostinho (1645–1650). Domínio público."
-  },
-  {
-   "id": "s06",
-   "kind": "saint",
-   "title": "Saint Cecilia",
-   "feast": "22 de novembro",
-   "level": "A2",
-   "text": [
-    "Cecilia lived in Rome a long time ago, probably in the third century. She came from a noble family, and she loved Jesus with all her heart. At that time, being a Christian was dangerous.",
-    "An old story says that, on her wedding day, while the musicians played, Cecilia sang to God in her heart. Because of this story, she became the patron saint of musicians and of sacred music.",
-    "The same story tells that her husband, Valerian, also became a Christian, and together they helped the poor and buried the martyrs. Later the authorities arrested Cecilia, and she died as a martyr.",
-    "Today many church choirs and musicians pray to Saint Cecilia before they play or sing. When you rehearse on guitar for Mass, you can ask for her help too."
-   ],
-   "glossary": [
-    {
-     "en": "noble",
-     "pt": "nobre"
-    },
-    {
-     "en": "patron saint",
-     "pt": "padroeira"
-    },
-    {
-     "en": "sacred music",
-     "pt": "música sacra"
-    },
-    {
-     "en": "arrested",
-     "pt": "prenderam"
-    }
-   ],
-   "questions": [
-    {
-     "type": "mc",
-     "q": "Saint Cecilia is the patron saint of...",
-     "options": [
-      "musicians",
-      "doctors",
-      "farmers"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What did Cecilia do on her wedding day, according to the story?",
-     "options": [
-      "She sang to God in her heart",
-      "She went to the gym",
-      "She wrote a book"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "short",
-     "q": "What is the past of \"sing\"? (Cecilia ___ to God.)",
-     "answers": [
-      "sang"
-     ]
-    }
-   ],
-   "image": "images/cecilia.jpg",
-   "credit": "Guido Reni, Santa Cecília (1606). Domínio público."
   },
   {
    "id": "s07",
@@ -498,6 +249,734 @@
    ],
    "image": "images/lastsupper.jpg",
    "credit": "Arte relacionada: Juan de Juanes, A Última Ceia (século XVI), a Eucaristia que Carlo tanto amava. Domínio público."
+  },
+  {
+   "id": "s09",
+   "kind": "saint",
+   "title": "Saint Benedict",
+   "feast": "11 de julho",
+   "level": "A2",
+   "text": [
+    "Benedict was born in Nursia, a town in Italy, around the year 480. His twin sister was Saint Scholastica. As a young man, he went to Rome to study.",
+    "But Rome was full of noise and bad examples, and Benedict wanted to live only for God. So he left the city and lived alone in a cave near Subiaco for three years. He prayed, fasted and read the Scriptures.",
+    "Many people heard about him and wanted to learn from him. He started small communities of monks. Later he built a famous monastery on a mountain called Monte Cassino.",
+    "Benedict wrote a short book of rules for monks, the Rule of Saint Benedict. Its spirit is in two Latin words: \"Ora et labora\", pray and work. He died around 547. Today he is a patron saint of Europe, and many Catholics wear the Saint Benedict medal."
+   ],
+   "glossary": [
+    {
+     "en": "twin sister",
+     "pt": "irmã gêmea"
+    },
+    {
+     "en": "cave",
+     "pt": "caverna, gruta"
+    },
+    {
+     "en": "monk / monastery",
+     "pt": "monge / mosteiro"
+    },
+    {
+     "en": "to fast",
+     "pt": "jejuar"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Where did Benedict live alone for three years?",
+     "options": [
+      "In a cave near Subiaco",
+      "In a big house in Rome",
+      "On a ship"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What does \"Ora et labora\" mean?",
+     "options": [
+      "Pray and work",
+      "Eat and sleep",
+      "Read and write"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"build\"? (He ___ a monastery on a mountain.)",
+     "answers": [
+      "built"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "saint",
+   "title": "Saint Rita of Cascia",
+   "feast": "22 de maio",
+   "level": "A2",
+   "text": [
+    "Rita was born in 1381 in Roccaporena, a small village near Cascia, in Italy. She wanted to be a nun, but her parents arranged her marriage when she was very young.",
+    "Her husband was an angry and violent man. Rita was patient and kind with him, and she prayed for him every day. Slowly he changed and became a better man. They had two sons.",
+    "One day her husband was killed by enemies. Rita forgave the killers and asked her sons not to take revenge. Not long after, both sons got sick and died.",
+    "Alone, Rita asked to enter the convent of the Augustinian sisters in Cascia. There she lived in prayer for forty years. She died in 1457. People call her the saint of impossible causes, and her symbol is a rose."
+   ],
+   "glossary": [
+    {
+     "en": "nun",
+     "pt": "freira"
+    },
+    {
+     "en": "to forgive",
+     "pt": "perdoar"
+    },
+    {
+     "en": "revenge",
+     "pt": "vingança"
+    },
+    {
+     "en": "impossible causes",
+     "pt": "causas impossíveis"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "How did Rita treat her violent husband?",
+     "options": [
+      "She was patient and prayed for him",
+      "She ran away to Rome",
+      "She never talked to him"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What do people call Saint Rita?",
+     "options": [
+      "The saint of impossible causes",
+      "The saint of animals",
+      "The saint of computers"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"forgive\"? (Rita ___ the killers.)",
+     "answers": [
+      "forgave"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "saint",
+   "title": "Saint Pio of Pietrelcina",
+   "feast": "23 de setembro",
+   "level": "B1",
+   "text": [
+    "Francesco Forgione was born in 1887 in Pietrelcina, a poor village in the south of Italy. When he was a teenager, he joined the Capuchin friars and took the name Pio. He was ordained a priest in 1910.",
+    "In 1918, while he was praying in the friary of San Giovanni Rotondo, wounds like the wounds of Jesus appeared on his hands, feet and side. These marks are called the stigmata. They stayed with him for fifty years.",
+    "Thousands of people came to see him. Padre Pio celebrated Mass with great devotion and heard confessions for many hours every day. He was known for his humor, but also for being very direct with sinners. He used to say: \"Pray, hope and don't worry.\"",
+    "He also built a large hospital for the poor, called the House for the Relief of Suffering. He died in 1968, and Pope John Paul II declared him a saint in 2002."
+   ],
+   "glossary": [
+    {
+     "en": "friar / friary",
+     "pt": "frade / convento"
+    },
+    {
+     "en": "wounds",
+     "pt": "feridas, chagas"
+    },
+    {
+     "en": "to hear confessions",
+     "pt": "atender confissões"
+    },
+    {
+     "en": "relief",
+     "pt": "alívio"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What appeared on Padre Pio's hands in 1918?",
+     "options": [
+      "Wounds like the wounds of Jesus",
+      "A ring",
+      "Paint"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did Padre Pio do for many hours every day?",
+     "options": [
+      "He heard confessions",
+      "He played football",
+      "He wrote novels"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete his famous phrase: \"Pray, hope and don't ___.\"",
+     "answers": [
+      "worry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "saint",
+   "title": "Saint John Paul II",
+   "feast": "22 de outubro",
+   "level": "B1",
+   "text": [
+    "Karol Wojtyła was born in 1920 in Wadowice, Poland. His mother died when he was eight, and later his brother and his father died too. As a young man, he loved theater, poetry and sports, especially skiing and hiking.",
+    "During the Second World War, the Nazis closed the universities. Karol worked hard in a stone quarry and in a factory, and he studied for the priesthood in a secret seminary. He became a priest in 1946 and, later, Archbishop of Kraków.",
+    "In 1978 he was elected pope and chose the name John Paul II. He was the first non-Italian pope in more than 450 years. He traveled to more than 120 countries, including Brazil, and he started World Youth Day. In 1981 a man shot him in Saint Peter's Square. John Paul survived, and later he visited the man in prison and forgave him.",
+    "His first words as pope were: \"Do not be afraid!\" He died in 2005, and he was declared a saint in 2014."
+   ],
+   "glossary": [
+    {
+     "en": "quarry",
+     "pt": "pedreira"
+    },
+    {
+     "en": "seminary",
+     "pt": "seminário"
+    },
+    {
+     "en": "was elected",
+     "pt": "foi eleito"
+    },
+    {
+     "en": "to survive",
+     "pt": "sobreviver"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What did Karol do during the war?",
+     "options": [
+      "He worked in a quarry and studied in a secret seminary",
+      "He was a soldier in the army",
+      "He lived in Brazil"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did John Paul II do after he was shot?",
+     "options": [
+      "He visited the man in prison and forgave him",
+      "He stopped traveling",
+      "He left the Church"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete his famous words: \"Do not be ___!\"",
+     "answers": [
+      "afraid"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "saint",
+   "title": "Saint Joan of Arc",
+   "feast": "30 de maio",
+   "level": "B1",
+   "text": [
+    "Joan was born around 1412 in Domrémy, a village in France. Her family were farmers, and she never learned to read or write. At that time, France and England were fighting a long war, the Hundred Years' War.",
+    "When she was about thirteen, Joan began to hear the voices of Saint Michael, Saint Catherine and Saint Margaret. They told her that God wanted her to help the true king of France.",
+    "At seventeen she went to see Prince Charles and convinced him to trust her. Wearing armor and carrying a white banner, she led the French army and freed the city of Orléans in 1429. Soon after, Charles was crowned king in the cathedral of Reims.",
+    "In 1430 she was captured and sold to the English. After an unfair trial, she was burned at the stake in Rouen in 1431. She was only nineteen. Years later, the Church declared that she was innocent, and in 1920 she was declared a saint."
+   ],
+   "glossary": [
+    {
+     "en": "armor",
+     "pt": "armadura"
+    },
+    {
+     "en": "banner",
+     "pt": "estandarte"
+    },
+    {
+     "en": "was crowned",
+     "pt": "foi coroado"
+    },
+    {
+     "en": "trial",
+     "pt": "julgamento"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Whose voices did Joan hear?",
+     "options": [
+      "Saint Michael, Saint Catherine and Saint Margaret",
+      "Her teachers",
+      "The English king"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Which city did Joan free in 1429?",
+     "options": [
+      "Orléans",
+      "Lisbon",
+      "Rome"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"lead\"? (She ___ the French army.)",
+     "answers": [
+      "led"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "kind": "saint",
+   "title": "Saint Dulce of the Poor",
+   "feast": "13 de agosto",
+   "level": "A2",
+   "text": [
+    "Maria Rita de Souza Brito Lopes Pontes was born in 1914 in Salvador, Bahia. Her mother died when she was only six. As a girl, she already helped poor and sick people at the door of her house.",
+    "At eighteen she entered a convent, became a nun and took the name Sister Dulce, in honor of her mother. She worked with factory workers and with the poorest people of Salvador.",
+    "Sister Dulce brought sick people from the street to shelter. Once she had no place for them, so she asked permission to use the chicken coop next to the convent. That small chicken coop later became the Saint Anthony Hospital, one of the largest hospitals in Bahia.",
+    "She was very small and often sick, but she never stopped working. Pope John Paul II visited her in 1991. She died in 1992, and in 2019 Pope Francis declared her a saint. She is the first woman born in Brazil to become a saint."
+   ],
+   "glossary": [
+    {
+     "en": "shelter",
+     "pt": "abrigo"
+    },
+    {
+     "en": "chicken coop",
+     "pt": "galinheiro"
+    },
+    {
+     "en": "permission",
+     "pt": "permissão"
+    },
+    {
+     "en": "the poorest",
+     "pt": "os mais pobres"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What did Sister Dulce use to shelter the sick?",
+     "options": [
+      "A chicken coop next to the convent",
+      "A big hotel",
+      "A football stadium"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Why did she choose the name Dulce?",
+     "options": [
+      "In honor of her mother",
+      "Because she liked sweets",
+      "Because the pope asked"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"become\"? (The coop ___ a hospital.)",
+     "answers": [
+      "became"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "kind": "saint",
+   "title": "Saint Frei Galvão",
+   "feast": "25 de outubro",
+   "level": "A2",
+   "text": [
+    "Antônio de Sant'Anna Galvão was born in 1739 in Guaratinguetá, in the state of São Paulo. His family was rich and very religious. He studied with the Jesuits and later joined the Franciscan friars.",
+    "Frei Galvão lived in São Paulo. He was a humble priest, a good preacher and a wise confessor. He walked long distances to visit the poor and the sick.",
+    "He also founded the Monastery of Light, the Mosteiro da Luz, in São Paulo, and he helped to build it with his own hands. Today it is also a museum of sacred art.",
+    "He is famous for his little \"pills\": small pieces of paper with a Latin prayer to Our Lady. People still ask for them today. He died in 1822, and in 2007 Pope Benedict XVI declared him a saint in São Paulo. He was the first saint born in Brazil."
+   ],
+   "glossary": [
+    {
+     "en": "humble",
+     "pt": "humilde"
+    },
+    {
+     "en": "preacher",
+     "pt": "pregador"
+    },
+    {
+     "en": "to found",
+     "pt": "fundar"
+    },
+    {
+     "en": "pills",
+     "pt": "pílulas"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What did Frei Galvão found in São Paulo?",
+     "options": [
+      "The Monastery of Light",
+      "A football club",
+      "A university"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What is written on Frei Galvão's \"pills\"?",
+     "options": [
+      "A Latin prayer to Our Lady",
+      "A recipe",
+      "His name and address"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"walk\"? (He ___ long distances.)",
+     "answers": [
+      "walked"
+     ]
+    }
+   ],
+   "image": "images/vladimir.jpg",
+   "credit": "Arte relacionada: Virgem de Vladimir, ícone bizantino (século XII). Frei Galvão era muito devoto de Nossa Senhora. Domínio público."
+  },
+  {
+   "id": "s16",
+   "kind": "saint",
+   "title": "Saint Maximilian Kolbe",
+   "feast": "14 de agosto",
+   "level": "B1",
+   "text": [
+    "Raymund Kolbe was born in 1894 in Poland. When he was a boy, Our Lady appeared to him and showed him two crowns: a white one for purity and a red one for martyrdom. She asked if he wanted them, and he said he wanted both.",
+    "He became a Franciscan friar and took the name Maximilian. He loved Mary very much and used modern tools to spread the Gospel: magazines, a radio station and a big printing house. He also worked as a missionary in Japan.",
+    "In 1941 the Nazis arrested him and sent him to the Auschwitz concentration camp. One day, after a prisoner escaped, the guards chose ten men to die of hunger. One of them, Franciszek Gajowniczek, cried: \"My wife! My children!\"",
+    "Father Maximilian stepped forward and offered to take his place. In the hunger bunker, he prayed and sang with the other men until the end. He died on 14 August 1941. Franciszek survived the war and was present when Pope John Paul II declared Maximilian a saint in 1982."
+   ],
+   "glossary": [
+    {
+     "en": "crown",
+     "pt": "coroa"
+    },
+    {
+     "en": "martyrdom",
+     "pt": "martírio"
+    },
+    {
+     "en": "concentration camp",
+     "pt": "campo de concentração"
+    },
+    {
+     "en": "to take his place",
+     "pt": "tomar o lugar dele"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What did Maximilian do in Auschwitz?",
+     "options": [
+      "He offered to die in place of another prisoner",
+      "He escaped from the camp",
+      "He worked as a guard"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did the red crown mean?",
+     "options": [
+      "Martyrdom",
+      "Purity",
+      "Money"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"offer\"? (He ___ to take his place.)",
+     "answers": [
+      "offered"
+     ]
+    }
+   ],
+   "image": "images/vladimir.jpg",
+   "credit": "Arte relacionada: Virgem de Vladimir, ícone bizantino (século XII). Maximiliano Kolbe viveu consagrado a Maria. Domínio público."
+  },
+  {
+   "id": "s17",
+   "kind": "saint",
+   "title": "Saint Josephine Bakhita",
+   "feast": "8 de fevereiro",
+   "level": "B1",
+   "text": [
+    "Bakhita was born around 1869 in Darfur, in Sudan. When she was a little girl, slave traders kidnapped her. She was so afraid that she forgot her own name. The traders called her \"Bakhita\", which means \"lucky\".",
+    "She was sold many times, and some of her owners were very cruel. Later an Italian diplomat bought her and took her to Italy, where she worked as a nanny for a family.",
+    "In Venice she stayed with the Canossian Sisters and learned about Jesus. When her owner wanted to take her back to Africa, she refused. In 1889 an Italian court declared that she was free. The next year she was baptized and took the name Josephine.",
+    "She became a Canossian sister and lived in the town of Schio for many years. She was gentle and always smiling, and people loved her. She said she would kiss the hands of the men who kidnapped her, because that path brought her to God. She died in 1947 and was declared a saint in 2000."
+   ],
+   "glossary": [
+    {
+     "en": "slave traders",
+     "pt": "traficantes de escravos"
+    },
+    {
+     "en": "to kidnap",
+     "pt": "sequestrar"
+    },
+    {
+     "en": "nanny",
+     "pt": "babá"
+    },
+    {
+     "en": "court",
+     "pt": "tribunal"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What does the name \"Bakhita\" mean?",
+     "options": [
+      "Lucky",
+      "Strong",
+      "Small"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did the Italian court declare in 1889?",
+     "options": [
+      "That she was free",
+      "That she must go back to Africa",
+      "That she was a saint"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"forget\"? (She ___ her own name.)",
+     "answers": [
+      "forgot"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "kind": "saint",
+   "title": "Saint Faustina Kowalska",
+   "feast": "5 de outubro",
+   "level": "A2",
+   "text": [
+    "Helena Kowalska was born in 1905 in a small village in Poland. Her family was poor, and she went to school for only about three years. As a teenager, she worked as a maid in other people's houses.",
+    "At twenty she entered the Congregation of the Sisters of Our Lady of Mercy and took the name Sister Faustina. In the convent she did simple work: she was a cook, a gardener and a porter.",
+    "Jesus appeared to her many times. He asked her to paint an image of him with two rays of light, red and pale, coming from his heart, with the words: \"Jesus, I trust in you.\" He also asked for a feast of Divine Mercy.",
+    "Faustina wrote everything in a diary. She died in Kraków in 1938, when she was only thirty-three. In 2000 Pope John Paul II declared her a saint and established Divine Mercy Sunday, the Sunday after Easter."
+   ],
+   "glossary": [
+    {
+     "en": "maid",
+     "pt": "empregada doméstica"
+    },
+    {
+     "en": "rays of light",
+     "pt": "raios de luz"
+    },
+    {
+     "en": "to trust",
+     "pt": "confiar"
+    },
+    {
+     "en": "diary",
+     "pt": "diário"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What words are on the Divine Mercy image?",
+     "options": [
+      "\"Jesus, I trust in you\"",
+      "\"Pray and work\"",
+      "\"Do not be afraid\""
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "When is Divine Mercy Sunday?",
+     "options": [
+      "The Sunday after Easter",
+      "On Christmas Day",
+      "On 1 January"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"write\"? (Faustina ___ everything in a diary.)",
+     "answers": [
+      "wrote"
+     ]
+    }
+   ],
+   "image": "images/pantocrator.jpg",
+   "credit": "Arte relacionada: Cristo Pantocrator, ícone do Mosteiro de Santa Catarina, Sinai (século VI). Domínio público."
+  },
+  {
+   "id": "s19",
+   "kind": "saint",
+   "title": "Saint Monica",
+   "feast": "27 de agosto",
+   "level": "A2",
+   "text": [
+    "Monica was born around 331 in Thagaste, in North Africa, where Algeria is today. She married Patricius, a pagan man with a bad temper. She was patient with him, and before he died he became a Christian.",
+    "Her son Augustine was very intelligent, but he lived far from God. He followed strange ideas and lived with a woman without marriage. Monica cried and prayed for him every day, for many years.",
+    "Once she asked a bishop for help. He told her: \"The son of so many tears cannot be lost.\" Monica did not give up. She followed Augustine across the sea to Italy, all the way to Milan.",
+    "In Milan, Augustine heard the sermons of Saint Ambrose and finally converted. He was baptized in 387. A few months later, Monica died in Ostia, near Rome, full of peace. Her son became Saint Augustine. She is the patron saint of mothers."
+   ],
+   "glossary": [
+    {
+     "en": "temper",
+     "pt": "temperamento"
+    },
+    {
+     "en": "tears",
+     "pt": "lágrimas"
+    },
+    {
+     "en": "to give up",
+     "pt": "desistir"
+    },
+    {
+     "en": "sermon",
+     "pt": "sermão"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Why did Monica pray for many years?",
+     "options": [
+      "For her son Augustine to come back to God",
+      "To become rich",
+      "To travel to Rome"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Monica is the patron saint of...",
+     "options": [
+      "mothers",
+      "soldiers",
+      "students"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"cry\"? (Monica ___ and prayed.)",
+     "answers": [
+      "cried"
+     ]
+    }
+   ],
+   "image": "images/augustine.jpg",
+   "credit": "Arte relacionada: Philippe de Champaigne, Santo Agostinho (1645–1650), o filho por quem Mônica tanto rezou. Domínio público."
+  },
+  {
+   "id": "s20",
+   "kind": "saint",
+   "title": "Saint Peter the Apostle",
+   "feast": "29 de junho",
+   "level": "A2",
+   "text": [
+    "Simon was a fisherman from Galilee, like his brother Andrew. One day Jesus saw them by the lake and said: \"Follow me, and I will make you fishers of men.\" They left their nets and followed him.",
+    "Jesus gave Simon a new name: Peter, which means \"rock\". He said: \"On this rock I will build my Church.\" Peter was brave but also impulsive. Once he walked on the water toward Jesus, but he became afraid and started to sink.",
+    "On the night before Jesus died, Peter denied him three times. Then he cried bitterly. After the Resurrection, Jesus asked him three times: \"Do you love me?\" Peter answered: \"Lord, you know that I love you.\"",
+    "Peter became the leader of the apostles and the first pope. He preached in Jerusalem and later in Rome, where he died as a martyr around the year 64. The Basilica of Saint Peter in the Vatican stands over his tomb."
+   ],
+   "glossary": [
+    {
+     "en": "fisherman / nets",
+     "pt": "pescador / redes"
+    },
+    {
+     "en": "rock",
+     "pt": "rocha, pedra"
+    },
+    {
+     "en": "to sink",
+     "pt": "afundar"
+    },
+    {
+     "en": "to deny",
+     "pt": "negar"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What does the name Peter mean?",
+     "options": [
+      "Rock",
+      "Fisherman",
+      "Friend"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What did Jesus ask Peter three times?",
+     "options": [
+      "\"Do you love me?\"",
+      "\"Where are you going?\"",
+      "\"Are you hungry?\""
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "What is the past of \"deny\"? (Peter ___ Jesus three times.)",
+     "answers": [
+      "denied"
+     ]
+    }
+   ]
   }
  ]
 }

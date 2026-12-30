@@ -48,15 +48,49 @@ export function qualityFactor(state, today) {
   return { factor: clamp(0.6 + a.acc * 0.5, 0.85, 1.1), acc: a.acc, total: a.total, neutral: false };
 }
 
-// Ritmo: horas por semana nas últimas 4 semanas. Com menos de 14 dias de uso, vale a sua meta semanal.
+// Ritmo: horas por semana, pelo que você estudou de verdade (últimas 4 semanas, ou desde o primeiro dia de estudo).
+// Nas 2 primeiras semanas o ritmo real ainda oscila muito, então ele é misturado com a sua meta semanal:
+// no 1º dia vale quase só a meta; a cada dia o ritmo real pesa mais; a partir de 14 dias vale só o real.
 export function pace(state, today) {
-  const days = Object.keys(state.log || {}).filter((d) => sumDay(state.log[d]) > 0).sort();
+  const days = Object.keys(state.log || {}).filter((d) => d <= today && sumDay(state.log[d]) > 0).sort();
   const planned = (state.settings?.weeklyGoalMin || 360) / 60;
-  if (!days.length) return { hoursPerWeek: planned, source: 'meta', days: 0 };
-  const since = Math.min(28, daysBetween(days[0], today) + 1);
-  if (since < 14) return { hoursPerWeek: planned, source: 'meta', days: since };
-  const h = hoursBetween(state, addDays(today, -(since - 1)), today);
-  return { hoursPerWeek: h / (since / 7), source: 'real', days: since };
+  if (!days.length) return { hoursPerWeek: planned, source: 'meta', days: 0, planned, real: null };
+  const since = daysBetween(days[0], today) + 1;
+  const win = Math.min(28, since);
+  const real = hoursBetween(state, addDays(today, -(win - 1)), today) / (win / 7);
+  if (since >= 14) return { hoursPerWeek: real, source: 'real', days: win, planned, real };
+  const w = since / 14;
+  return { hoursPerWeek: w * real + (1 - w) * planned, source: 'misto', days: since, planned, real, weight: w };
+}
+
+// Histórico completo do estudo, para a tela Progresso: total, dias, semanas e os últimos dias.
+export function history(state, today = todayStr(), maxWeeks = 12) {
+  const all = Object.entries(state.log || {}).filter(([d, v]) => d <= today && sumDay(v) > 0).sort(([a], [b]) => a.localeCompare(b));
+  const totalSec = all.reduce((a, [, v]) => a + sumDay(v), 0);
+  const first = all.length ? all[0][0] : null;
+  const firstWeek = weekStart(first || today);
+  const weeks = [];
+  for (let ws = weekStart(today); ws >= firstWeek && weeks.length < maxWeeks; ws = addDays(ws, -7)) {
+    const we = addDays(ws, 6);
+    weeks.unshift({ ws, sec: all.filter(([d]) => d >= ws && d <= we).reduce((a, [, v]) => a + sumDay(v), 0) });
+  }
+  const manual = (state.manualLog || []).reduce((a, m) => a + (Number(m.minutes) || 0) * 60, 0);
+  const lastDays = [];
+  for (let i = 0; i < 14; i++) {
+    const d = addDays(today, -i);
+    if (first && d < first) break;
+    lastDays.push({ date: d, sec: sumDay(state.log?.[d]), skills: state.log?.[d] || {} });
+  }
+  return {
+    totalSec,
+    manualSec: manual,
+    daysStudied: all.length,
+    first,
+    avgPerStudyDay: all.length ? totalSec / all.length : 0,
+    bestDay: all.reduce((b, [d, v]) => (sumDay(v) > (b?.sec || 0) ? { date: d, sec: sumDay(v) } : b), null),
+    weeks,
+    lastDays,
+  };
 }
 
 // Autoavaliação mais recente: quanto das frases do nível você marcou como "consigo".

@@ -19,14 +19,32 @@ test('todos os arquivos de conteúdo são válidos', () => {
   }
 });
 
-test('conteúdo inicial: 150 cartões, 8 vídeos, 8 santos, 5 orações, unidades A2/B1', () => {
-  assert.equal(content.cards.length, 150);
+test('conteúdo inicial: 155 cartões, 8 vídeos, 16 santos, 5 orações, unidades A2/B1', () => {
+  assert.equal(content.cards.length, 155);
   assert.equal(content.videos.length, 8);
-  assert.equal(content.readings.length, 8);
+  assert.equal(content.readings.length, 16);
   assert.equal(content.prayers.length, 5);
   assert.ok(content.units.filter((u) => !u.placeholder).length >= 8);
   const backs = content.cards.map((c) => [].concat(c.back)[0]);
-  for (const s of ['I met my girlfriend this morning.', 'I rehearsed on guitar for tomorrow at church.', 'I rehearsed for two hours.', 'I liked this song.', 'I build ETL pipelines, and I do the whole ETL process.', "I'm a data engineer."]) assert.ok(backs.includes(s), s);
+  for (const s of ['I met my girlfriend this morning.', 'I rehearsed on guitar for tomorrow at church.', 'I liked this song.', 'I build ETL pipelines, and I do the whole ETL process.', "I'm a data engineer."]) assert.ok(backs.includes(s), s);
+});
+
+test('v1.7: conteúdo já feito saiu; santos e vídeos novos completos e com ids únicos', () => {
+  const ids = (l) => l.map((x) => x.id);
+  for (const id of ['s02', 's03', 's04', 's06']) assert.ok(!ids(content.readings).includes(id), id);
+  for (const id of ['v01', 'v02', 'v03', 'v07']) assert.ok(!ids(content.videos).includes(id), id);
+  for (const id of ['c003', 'c007', 'c016']) assert.ok(!ids(content.cards).includes(id), id);
+  for (const id of ['c001', 'c002', 'c004', 'c005', 'c006']) assert.ok(ids(content.cards).includes(id), id); // cartões com erro ficam
+  for (const k of ['cards', 'readings', 'videos', 'speaking']) assert.equal(new Set(ids(content[k])).size, content[k].length, k);
+  for (const r of content.readings) {
+    assert.ok(r.title && r.feast && r.text.length >= 3 && r.glossary.length >= 3, r.id);
+    for (const q of r.questions) if (q.type === 'mc') assert.ok(q.answer >= 0 && q.answer < q.options.length, r.id);
+  }
+  for (const v of content.videos) {
+    assert.match(v.youtubeId, /^[\w-]{11}$/, v.id);
+    assert.ok(v.questions.length >= 5 && v.summaryModel, v.id);
+    for (const q of v.questions) if (q.type === 'mc') assert.ok(q.answer >= 0 && q.answer < q.options.length, v.id);
+  }
 });
 
 test('a resposta de cada exercício confere com a frase completa', () => {
@@ -50,7 +68,7 @@ test('pacote inválido mostra erros em português', () => {
 
 test('pacote importado substitui pelo mesmo id', () => {
   const c = mergeContent(...packs, { cards: [{ id: 'c001', front: 'novo', back: 'new' }] });
-  assert.equal(c.cards.length, 150);
+  assert.equal(c.cards.length, 155);
   assert.equal(c.cards[0].front, 'novo');
 });
 
@@ -128,4 +146,17 @@ test('os 8 vídeos já vêm com ID do YouTube e exercícios prontos', () => {
     for (const q of v.questions) if (q.type === 'mc') assert.ok(q.options.includes(q.answer) || Number.isInteger(q.answer), v.id + ' ' + q.q);
   }
   assert.equal(new Set(content.videos.map((v) => v.youtubeId)).size, content.videos.length);
+});
+
+test('escrita não puxa exercícios de unidade já concluída', async () => {
+  const { pickWriting } = await import('../js/core/plan.js');
+  const s = defaultState(new Date(2026, 11, 21));
+  s.units['a2-u01'] = { best: 0.83, passed: true, attempts: 4 };
+  let x = 0.1;
+  const rand = () => { x = (x * 9301 + 49297) % 233280 / 233280; return x; };
+  for (let i = 0; i < 20; i++) {
+    const ids = pickWriting(s, content, 8, rand);
+    assert.equal(ids.length, 8);
+    assert.ok(ids.every((id) => !id.startsWith('a2-u01#')), ids.join(','));
+  }
 });

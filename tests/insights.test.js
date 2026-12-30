@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { defaultState, recordTopic, migrate } from '../js/core/store.js';
-import { estimate, pace, projections, qualityFactor, accuracyTrend, weakestSkill, weakestTopic, levelFromHours, LEVEL_HOURS } from '../js/core/insights.js';
+import { estimate, pace, history, projections, qualityFactor, accuracyTrend, weakestSkill, weakestTopic, levelFromHours, LEVEL_HOURS } from '../js/core/insights.js';
 import { addDays } from '../js/core/util.js';
 
 const T = '2026-12-21';
@@ -45,9 +45,29 @@ test('ritmo real usa as últimas 4 semanas', () => {
   assert.ok(Math.abs(p.hoursPerWeek - 7) < 1e-9);
 });
 
-test('menos de 14 dias de uso ainda usa a meta', () => {
-  const s = studied(10, 60);
-  assert.equal(pace(s, T).source, 'meta');
+test('menos de 14 dias: mistura o ritmo real com a meta, e o real pesa mais a cada dia', () => {
+  const s = studied(10, 60); // 1 h por dia = 7 h por semana; meta 6 h
+  const p = pace(s, T);
+  assert.equal(p.source, 'misto');
+  assert.ok(Math.abs(p.real - 7) < 1e-9);
+  const w = 10 / 14;
+  assert.ok(Math.abs(p.hoursPerWeek - (w * 7 + (1 - w) * 6)) < 1e-9);
+  // Estudo bem abaixo da meta puxa a projeção para baixo (antes ficava presa na meta)
+  const pouco = studied(9, 18); // 18 min por dia
+  assert.ok(pace(pouco, T).hoursPerWeek < 6);
+});
+
+test('histórico: total, dias, semanas desde o começo e últimos dias', () => {
+  const s = studied(10, 30);
+  const h = history(s, T, 8);
+  assert.equal(h.daysStudied, 10);
+  assert.equal(h.totalSec, 10 * 30 * 60);
+  assert.equal(h.first, addDays(T, -9));
+  assert.ok(h.weeks.length >= 1 && h.weeks.length <= 8);
+  assert.equal(h.weeks.reduce((a, w) => a + w.sec, 0), h.totalSec);
+  assert.equal(h.lastDays[0].date, T);
+  assert.equal(h.lastDays.length, 10);
+  assert.equal(h.avgPerStudyDay, 30 * 60);
 });
 
 test('fator de qualidade: neutro com poucas respostas, limitado entre 0,85 e 1,1', () => {

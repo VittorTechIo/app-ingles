@@ -321,7 +321,7 @@ export function runQuestions(ctx, questions, el, onFinish) {
 }
 
 // ---------- Listening com vídeo ----------
-export function runVideo(ctx, video, el, onDone) {
+export function runVideo(ctx, video, el, onDone, tm) {
   const ytId = video.youtubeId || ctx.state.videoIds[video.id];
   if (!ytId) {
     const q = encodeURIComponent(video.searchHint || `Ascension Presents ${video.title}`);
@@ -337,7 +337,7 @@ export function runVideo(ctx, video, el, onDone) {
       if (!id) return toast('Não reconheci esse link. Cole o link inteiro do vídeo.');
       ctx.state.videoIds[video.id] = id;
       ctx.save();
-      runVideo(ctx, video, el, onDone);
+      runVideo(ctx, video, el, onDone, tm);
     });
     $('.skip', el).addEventListener('click', () => questionsStep());
     return;
@@ -357,10 +357,23 @@ export function runVideo(ctx, video, el, onDone) {
         <div class="row wrap speeds">${[0.5, 0.75, 1].map((r) => `<button class="btn ghost small speed ${r === 1 ? 'on' : ''}" data-r="${r}">${r}x</button>`).join('')}</div>
         <div class="row wrap"><button class="btn ghost small back" data-s="10">${icon('rewind')} 10 s</button><button class="btn ghost small back" data-s="30">${icon('rewind')} 30 s</button><button class="btn ghost small cc">Legenda</button></div>
         <p class="small">Dica: assista uma vez inteiro, depois volte nos trechos difíceis em 0.75x. Para legenda em inglês, use o botão CC do próprio vídeo.</p>
-        <a class="btn ghost small" href="https://www.youtube.com/watch?v=${encodeURIComponent(ytId)}${video.start ? `&t=${Number(video.start)}s` : ''}" target="_blank" rel="noopener">${icon('external-link')} Abrir no YouTube</a>
+        <a class="btn ghost small yt-out" href="https://www.youtube.com/watch?v=${encodeURIComponent(ytId)}${video.start ? `&t=${Number(video.start)}s` : ''}" target="_blank" rel="noopener">${icon('external-link')} Abrir no YouTube</a>
       </div>
       <button class="btn primary wide go">Já assisti → perguntas</button>`;
     let player = null;
+    // Se você assistir no app do YouTube, o tempo fora conta também (até a duração do vídeo e mais 5 minutos).
+    let outAt = null;
+    const maxOut = durationSeconds(video.duration) + 300;
+    const onBack = () => {
+      if (!el.isConnected) return document.removeEventListener('visibilitychange', onBack);
+      if (document.visibilityState !== 'visible' || !outAt) return;
+      const secs = Math.min((Date.now() - outAt) / 1000, maxOut);
+      outAt = null;
+      if (secs >= 30 && tm && tm.add) { tm.add(secs); toast(`Contei ${Math.round(secs / 60)} min de vídeo no YouTube.`); }
+    };
+    $('.yt-out', el).addEventListener('click', () => { outAt = Date.now(); });
+    document.addEventListener('visibilitychange', onBack);
+    const stopBack = () => document.removeEventListener('visibilitychange', onBack);
     createPlayer($('#yt-player', el), ytId, Number(video.start) || 0).then((p) => { player = p; }).catch(() => {
       $('#yt-player', el).outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(ytId)}?playsinline=1&rel=0${video.start ? `&start=${Number(video.start)}` : ''}" allowfullscreen allow="encrypted-media; picture-in-picture" title="Vídeo"></iframe>`;
       toast('Os controles de velocidade precisam de internet. Use os do próprio vídeo.');
@@ -372,7 +385,7 @@ export function runVideo(ctx, video, el, onDone) {
     }));
     $$('.back', el).forEach((b) => b.addEventListener('click', () => { if (player) player.seekTo(Math.max(0, player.getCurrentTime() - Number(b.dataset.s)), true); }));
     $('.cc', el).addEventListener('click', () => { try { player && player.loadModule('captions'); player && player.setOption('captions', 'track', { languageCode: 'en' }); } catch { /* sem legenda */ } });
-    $('.go', el).addEventListener('click', () => { try { player && player.pauseVideo(); } catch { /* */ } questionsStep(); });
+    $('.go', el).addEventListener('click', () => { stopBack(); try { player && player.pauseVideo(); } catch { /* */ } questionsStep(); });
   }
 
   function questionsStep() {
@@ -388,10 +401,19 @@ export function runVideo(ctx, video, el, onDone) {
   }
 }
 
-function video(ctx, block, el, finish) {
-  const v = ctx.content.videos.find((x) => x.id === block.ref.videoId);
+// "8:46" -> 526 segundos (sem duração: 15 minutos).
+export function durationSeconds(txt) {
+  const p = String(txt || '').split(':').map(Number);
+  if (!p.length || p.some((n) => !Number.isFinite(n))) return 900;
+  return p.reduce((a, n) => a * 60 + n, 0) || 900;
+}
+
+function video(ctx, block, el, finish, tm) {
+  // Se o vídeo da sessão saiu do app (conteúdo já feito), usa o próximo que você ainda não viu.
+  const v = ctx.content.videos.find((x) => x.id === block.ref.videoId)
+    || ctx.content.videos.find((x) => !ctx.state.videosDone[x.id]);
   if (!v) { el.innerHTML = '<div class="card">Sem vídeo disponível.</div><button class="btn primary wide fin">Concluir</button>'; $('.fin', el).onclick = () => finish(); return; }
-  runVideo(ctx, v, el, () => finish());
+  runVideo(ctx, v, el, () => finish(), tm);
 }
 
 // ---------- Speaking ----------
@@ -490,7 +512,8 @@ export function runReading(ctx, r, el, onDone) {
 }
 
 function leitura(ctx, block, el, finish) {
-  const list = (block.ref.readingIds || []).map((id) => ctx.content.readings.find((r) => r.id === id)).filter(Boolean);
+  let list = (block.ref.readingIds || []).map((id) => ctx.content.readings.find((r) => r.id === id)).filter(Boolean);
+  if (!list.length) list = ctx.content.readings.filter((r) => !ctx.state.readingsDone[r.id]).slice(0, 2);
   let i = 0;
   const show = () => {
     if (i >= list.length) {

@@ -34,6 +34,7 @@ export function defaultState(now = new Date()) {
     imported: { units: [], cards: [], drills: [], videos: [], readings: [], prayers: [], speaking: [], cando: [] },
     stats: { reviews: 0, sessionsDone: 0, errorsToCards: 0 },
     lastBackupAt: null,
+    savedAt: null,      // quando o estado foi salvo pela última vez (para comparar as cópias)
   };
 }
 
@@ -65,7 +66,86 @@ export function loadState(storage = globalThis.localStorage) {
 }
 
 export function saveState(state, storage = globalThis.localStorage) {
-  storage.setItem(STORAGE_KEY, JSON.stringify(state));
+  state.savedAt = new Date().toISOString();
+  const txt = JSON.stringify(state);
+  storage.setItem(STORAGE_KEY, txt);
+  mirrorSave(txt);
+}
+
+// ---------- Cópia de segurança dentro do próprio iPhone ----------
+// Além do localStorage, o estado vai para o IndexedDB. Se um dos dois for apagado, o app recupera pelo outro.
+const IDB_NAME = 'appIngles';
+const IDB_STORE = 'kv';
+
+function idbOpen() {
+  return new Promise((resolve, reject) => {
+    if (!globalThis.indexedDB) return reject(new Error('sem IndexedDB'));
+    const req = indexedDB.open(IDB_NAME, 1);
+    req.onupgradeneeded = () => req.result.createObjectStore(IDB_STORE);
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  });
+}
+
+let mirrorTimer = null, mirrorPending = null;
+export function mirrorSave(txt) {
+  if (!globalThis.indexedDB) return;
+  mirrorPending = txt;
+  if (mirrorTimer) return;
+  mirrorTimer = setTimeout(() => { mirrorTimer = null; mirrorFlush(); }, 1500);
+}
+
+export async function mirrorFlush() {
+  if (!globalThis.indexedDB || mirrorPending == null) return;
+  const txt = mirrorPending; mirrorPending = null;
+  try {
+    const db = await idbOpen();
+    await new Promise((resolve, reject) => {
+      const tx = db.transaction(IDB_STORE, 'readwrite');
+      tx.objectStore(IDB_STORE).put(txt, STORAGE_KEY);
+      tx.oncomplete = resolve; tx.onerror = () => reject(tx.error);
+    });
+    db.close();
+  } catch { /* sem IndexedDB: fica só o localStorage */ }
+}
+
+export async function loadMirror() {
+  try {
+    const db = await idbOpen();
+    const txt = await new Promise((resolve, reject) => {
+      const req = db.transaction(IDB_STORE, 'readonly').objectStore(IDB_STORE).get(STORAGE_KEY);
+      req.onsuccess = () => resolve(req.result || null);
+      req.onerror = () => reject(req.error);
+    });
+    db.close();
+    return txt ? migrate(JSON.parse(txt)) : null;
+  } catch { return null; }
+}
+
+// Quanto estudo um estado guarda (segundos no total), para decidir qual cópia é a mais completa.
+export function studySeconds(state) {
+  let t = 0;
+  for (const d of Object.values(state?.log || {})) for (const v of Object.values(d || {})) t += Number(v) || 0;
+  return t;
+}
+
+// Escolhe entre a cópia do localStorage e a do IndexedDB: a salva por último; se não der para saber, a com mais estudo.
+export function pickNewer(a, b) {
+  if (!b) return a;
+  if (!a) return b;
+  if (a.savedAt && b.savedAt) return b.savedAt > a.savedAt ? b : a;
+  return studySeconds(b) > studySeconds(a) ? b : a;
+}
+
+// Pede ao iPhone para não apagar os dados deste app quando faltar espaço.
+export async function requestPersist() {
+  try {
+    if (navigator.storage && navigator.storage.persist) {
+      if (await navigator.storage.persisted()) return true;
+      return await navigator.storage.persist();
+    }
+  } catch { /* sem suporte */ }
+  return false;
 }
 
 export function addTime(state, skill, seconds, date = todayStr()) {

@@ -269,6 +269,62 @@
    "type": "shadow",
    "text": "Thank you, Lord, for this beautiful day.",
    "pt": "Obrigado, Senhor, por este dia lindo."
+  },
+  {
+   "id": "sq21",
+   "type": "question",
+   "level": "A2",
+   "q": "Which saint do you like the most, and why?",
+   "model": "I like Saint Francis the most because he loved the poor and lived with joy.",
+   "pt": "De qual santo você mais gosta, e por quê?"
+  },
+  {
+   "id": "sq22",
+   "type": "question",
+   "level": "A2",
+   "q": "What did you do at Mass last Sunday?",
+   "model": "Last Sunday I sang with the choir, listened to the homily and received Communion.",
+   "pt": "O que você fez na Missa no domingo passado?"
+  },
+  {
+   "id": "sq23",
+   "type": "question",
+   "level": "B1",
+   "q": "When did you last ask a saint to pray for you?",
+   "model": "Last week I asked Saint Joseph to pray for my work, because I had a difficult project.",
+   "pt": "Quando foi a última vez que você pediu a um santo que rezasse por você?"
+  },
+  {
+   "id": "sq24",
+   "type": "question",
+   "level": "B1",
+   "q": "What gives you hope when things are hard?",
+   "model": "When things are hard, I remember that God is still good, and I pray the rosary.",
+   "pt": "O que te dá esperança quando as coisas estão difíceis?"
+  },
+  {
+   "id": "sh19",
+   "type": "shadow",
+   "text": "Pray, hope and don't worry.",
+   "pt": "Reze, espere e não se preocupe. (Padre Pio)"
+  },
+  {
+   "id": "sh20",
+   "type": "shadow",
+   "text": "Do not be afraid. Open wide the doors for Christ.",
+   "pt": "Não tenham medo. Abram as portas a Cristo. (João Paulo II)"
+  },
+  {
+   "id": "sh21",
+   "type": "shadow",
+   "text": "Jesus, I trust in you.",
+   "pt": "Jesus, eu confio em vós. (Santa Faustina)"
+  },
+  {
+   "id": "sh22",
+   "type": "shadow",
+   "text": "A saint is someone who says yes to God and never stops saying yes.",
+   "pt": "Santo é quem diz sim a Deus e nunca para de dizer sim. (Fr. Mike)"
   }
  ]
 }

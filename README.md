@@ -42,12 +42,12 @@ app/
 ├── content/              ← TODO o conteúdo de estudo, em JSON
 │   ├── index.json        ← lista dos arquivos de conteúdo
 │   ├── units.json        ← 8 unidades (6 A2 + 2 B1) e o roteiro até C1
-│   ├── cards.json        ← 150 cartões (inclui os 6 que você já tinha)
+│   ├── cards.json        ← 155 cartões (v1.7.0: saíram 11 que você já acertava; entraram 16 católicos; os seus cartões de erro ficam no aparelho)
 │   ├── drills.json       ← 30 exercícios extras de escrita
 │   ├── videos.json       ← 8 vídeos com perguntas
-│   ├── readings.json     ← 8 histórias de santos
+│   ├── readings.json     ← 16 histórias de santos (v1.7.0: saíram as 4 já lidas, entraram 12)
 │   ├── prayers.json      ← 5 orações em inglês
-│   ├── speaking.json     ← 20 perguntas e 18 frases de shadowing
+│   ├── speaking.json     ← 24 perguntas e 22 frases de shadowing
 │   └── cando.json        ← frases "can do" para a autoavaliação
 ├── images/               ← arte sacra (ícones e pinturas em domínio público)
 ├── icons/                ← ícone do app e licença dos ícones Lucide
@@ -275,22 +275,23 @@ Como o pacote substitui a leitura inteira, copie junto o texto, o glossário e a
 
 O app só incorpora o vídeo pelo ID (nada é baixado). Os controles de 0.5x / 0.75x / 1x e "voltar 10 s / 30 s" usam o player oficial do YouTube.
 
-Os 8 vídeos já vêm prontos, todos do canal **Ascension Presents**. Você não precisa colar nenhum link.
+Os 8 vídeos já vêm prontos, todos do canal **Ascension Presents**. Você não precisa colar nenhum link. Na versão 1.7.0 saíram os 4 vídeos que você já tinha feito (The Power of Prayer, How to Go to Confession, Are You Hoping for the Right Things?, St. Francis' Secret to Holiness) e entraram 4 novos.
 
 | # | Vídeo | Quem fala | Duração | Nível |
 |---|---|---|---|---|
-| 1 | The Power of Prayer | Fr. Mike Schmitz | 6:05 | A2 |
-| 2 | How to Go to Confession (Step-by-Step Guide) | Fr. David Michael Moses | 6:00 | A2 |
-| 3 | Are You Hoping for the Right Things? | Fr. Mark Mary | 8:05 | B1 |
 | 4 | Priest Explains How to Actually Apologize | Fr. Mark Mary | 8:46 | B1 |
 | 5 | The Shocking Reality of the Eucharist | Fr. Mike Schmitz | 8:26 | B1 |
 | 6 | The True Meaning of Advent | Fr. Mike Schmitz | 8:27 | B1 |
-| 7 | St. Francis' Secret to Holiness | Fr. Mark Mary | 7:43 | B1 |
 | 8 | Memorize These Three Prayers Today | Fr. Mark Mary | 8:47 | A2 |
+| 9 | Feeling Hopeless? Watch This. (esperança) | Fr. Mike Schmitz | 6:20 | A2 |
+| 10 | How Do People Become Saints? (canonização) | Fr. Mike Schmitz | 7:14 | B1 |
+| 11 | Do Catholics Worship Saints? (santos e imagens) | Fr. Mike Schmitz | 6:49 | B1 |
+| 12 | Understanding the Theology of the Immaculate Conception | Fr. Mike Schmitz | 6:03 | B1 |
 
 - Antes de cada vídeo aparecem 6 ou 7 palavras-chave com tradução e áudio.
 - Depois vêm 7 perguntas feitas a partir do que o padre fala de verdade no vídeo (eu li a transcrição de cada um), mais um resumo em uma frase, comparado com uma resposta-modelo.
-- O vídeo 3 começa com um anúncio; o app já abre o vídeo em 0:34.
+- O vídeo 9 começa com um anúncio; o app já abre o vídeo em 0:32. O 12 abre em 0:14.
+- Se você tocar em **Abrir no YouTube** e assistir no app do YouTube, o tempo fora do app conta como listening quando você volta (até a duração do vídeo e mais 5 minutos).
 - Se o vídeo não tocar dentro do app, use o botão **Abrir no YouTube**.
 - Para adicionar mais vídeos depois, crie um pacote com a lista `videos` no mesmo formato de `content/videos.json` e importe em **Mais → Importar conteúdo**.
 
@@ -308,8 +309,12 @@ No alto da tela Progresso ficam dois cartões:
 2. Ponto de partida: começo do A2 (200 h). Se você achar que já estava no meio ou no fim do A2, mude em **Onde eu estava quando comecei**, no próprio cartão.
 3. Somo as horas que você estudou no app (incluindo o tempo lançado à mão), com um fator de qualidade entre 0,85 e 1,1 conforme o seu acerto nas últimas 4 semanas (com menos de 20 respostas, o fator é 1).
 4. A autoavaliação do mês ajusta no máximo 10% da faixa do nível.
-5. Ritmo: média de horas por semana nos últimos 28 dias. Nas 2 primeiras semanas, vale a sua meta semanal.
+5. Ritmo: média real de horas por semana nos últimos 28 dias (ou desde o primeiro dia de estudo). Nas 2 primeiras semanas o ritmo real é misturado com a sua meta semanal: no começo pesa mais a meta e, a cada dia, pesa mais o real; a partir de 14 dias vale só o real. (Até a versão 1.6.0 o app usava só a meta nas 2 primeiras semanas, e a projeção saía otimista demais.)
 6. As unidades confirmam o nível: se as horas já indicam B1 mas as unidades A2 não foram concluídas com 80%, o app avisa.
+
+**Histórico de estudo** (mais abaixo na tela Progresso): total de horas desde o primeiro dia, dias com estudo, média por dia estudado, melhor dia, horas por semana (até 8 semanas) e os últimos 14 dias, um por um.
+
+**Onde o histórico fica guardado:** no próprio iPhone, em duas cópias (localStorage e IndexedDB). Se uma for apagada, o app recupera pela outra ao abrir. O app também pede ao iOS para não apagar os dados quando faltar espaço. O tempo é gravado a cada 10 segundos e, além disso, na hora em que você sai do app. Isso não substitui o backup semanal: se o iPhone apagar os dados do app inteiro, só o arquivo de backup salva.
 
 É uma estimativa para orientar o ritmo, não um certificado. Uma prova oficial ou o seu professor dão a palavra final.
 

@@ -3,330 +3,6 @@
  "version": 2,
  "videos": [
   {
-   "id": "v01",
-   "title": "The Power of Prayer",
-   "channel": "Ascension Presents",
-   "youtubeId": "kiAMzghLcMA",
-   "duration": "6:05",
-   "topic": "oração",
-   "level": "A2",
-   "speaker": "Fr. Mike Schmitz",
-   "verified": "Confirmado no canal Ascension Presents (2/11/2016). Perguntas feitas a partir da transcrição do vídeo.",
-   "keywords": [
-    {
-     "en": "prayer / to pray",
-     "pt": "oração / rezar"
-    },
-    {
-     "en": "to ask",
-     "pt": "pedir"
-    },
-    {
-     "en": "to change",
-     "pt": "mudar"
-    },
-    {
-     "en": "coworker",
-     "pt": "colega de trabalho"
-    },
-    {
-     "en": "shed",
-     "pt": "galpão, depósito no quintal"
-    },
-    {
-     "en": "relationship",
-     "pt": "relacionamento"
-    }
-   ],
-   "questions": [
-    {
-     "type": "mc",
-     "q": "Does our prayer change God, according to Fr. Mike?",
-     "options": [
-      "No. God is already good and already loves us",
-      "Yes, it makes God good",
-      "Yes, it makes God love us more"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What is the first reason we pray?",
-     "options": [
-      "Because Jesus told us to pray",
-      "Because it is a nice habit",
-      "Because our parents pray"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "In prayer, God invites us to be his...",
-     "options": [
-      "coworkers",
-      "teachers",
-      "bosses"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What did Fr. Mike's dad build with his children?",
-     "options": [
-      "A shed in the backyard",
-      "A church",
-      "A car"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What does prayer give us, more than an answer?",
-     "options": [
-      "A relationship with our Father",
-      "More money",
-      "A perfect day"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "short",
-     "q": "Complete: Prayer doesn't change God, but it changes things and it changes ___.",
-     "answers": [
-      "us"
-     ]
-    },
-    {
-     "type": "short",
-     "q": "Complete: So today, take the time and pray for ___.",
-     "answers": [
-      "someone",
-      "somebody"
-     ]
-    }
-   ],
-   "summaryModel": "Fr. Mike says that prayer doesn't change God, but it changes things and changes us. God invites us to work with him and to know his heart."
-  },
-  {
-   "id": "v02",
-   "title": "How to Go to Confession (Step-by-Step Guide)",
-   "channel": "Ascension Presents",
-   "youtubeId": "a0sNNXaHwVY",
-   "duration": "6:00",
-   "topic": "confissão",
-   "level": "A2",
-   "speaker": "Fr. David Michael Moses",
-   "verified": "Confirmado no canal Ascension Presents (11/3/2025). Perguntas feitas a partir da transcrição do vídeo.",
-   "keywords": [
-    {
-     "en": "confession",
-     "pt": "confissão"
-    },
-    {
-     "en": "sin / sinner",
-     "pt": "pecado / pecador"
-    },
-    {
-     "en": "examination of conscience",
-     "pt": "exame de consciência"
-    },
-    {
-     "en": "confessional",
-     "pt": "confessionário"
-    },
-    {
-     "en": "penance",
-     "pt": "penitência"
-    },
-    {
-     "en": "absolution",
-     "pt": "absolvição"
-    },
-    {
-     "en": "to be forgiven",
-     "pt": "ser perdoado"
-    }
-   ],
-   "questions": [
-    {
-     "type": "mc",
-     "q": "What is step two, before you go to the church?",
-     "options": [
-      "Make an examination of conscience",
-      "Buy a new Bible",
-      "Call a friend"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "Where can you find the confession times?",
-     "options": [
-      "On the parish website or bulletin, or by calling the parish office",
-      "Only on TV",
-      "In the newspaper"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "Some confessionals have a light. What does a red light mean?",
-     "options": [
-      "Don't go in, someone is already inside",
-      "Welcome, come in",
-      "The church is closed"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What can you say if your last confession was a long time ago?",
-     "options": [
-      "'Father, it's been a while. Can you walk me through it?'",
-      "'I don't want to talk.'",
-      "'Please give me a book.'"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What is the trick when you confess your sins?",
-     "options": [
-      "Be specific, but not too specific",
-      "Tell long stories",
-      "Say only 'I'm a good person'"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "short",
-     "q": "Complete how you start: Bless me, Father, for I have ___.",
-     "answers": [
-      "sinned"
-     ]
-    },
-    {
-     "type": "short",
-     "q": "Complete: When you leave, you have been fully ___ of your sins.",
-     "answers": [
-      "forgiven"
-     ]
-    }
-   ],
-   "summaryModel": "Fr. David Michael explains confession step by step: examine your conscience, find a time, confess your sins, say the Act of Contrition and do your penance."
-  },
-  {
-   "id": "v03",
-   "title": "Are You Hoping for the Right Things?",
-   "channel": "Ascension Presents",
-   "youtubeId": "rSa8wBXrF8I",
-   "duration": "8:05",
-   "start": 34,
-   "topic": "esperança",
-   "level": "B1",
-   "speaker": "Fr. Mark Mary, CFR",
-   "verified": "Confirmado no canal Ascension Presents (14/12/2026). Perguntas feitas a partir da transcrição do vídeo.",
-   "tip": "O vídeo começa com um anúncio de 30 segundos. A parte do Fr. Mark Mary começa em 0:34.",
-   "keywords": [
-    {
-     "en": "hope",
-     "pt": "esperança"
-    },
-    {
-     "en": "promise",
-     "pt": "promessa"
-    },
-    {
-     "en": "grace",
-     "pt": "graça"
-    },
-    {
-     "en": "salvation",
-     "pt": "salvação"
-    },
-    {
-     "en": "to sweat",
-     "pt": "suar"
-    },
-    {
-     "en": "goal",
-     "pt": "objetivo, meta"
-    },
-    {
-     "en": "pilgrim",
-     "pt": "peregrino"
-    }
-   ],
-   "questions": [
-    {
-     "type": "mc",
-     "q": "What kind of hope is Fr. Mark Mary talking about?",
-     "options": [
-      "The virtue of hope, a gift that God gives us",
-      "Hope to get a new job",
-      "Hope that our team wins the game"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "Where does this hope point us?",
-     "options": [
-      "To heaven, to be with God forever",
-      "To money and success",
-      "To perfect health"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What does he say about hoping for a job or a good interview?",
-     "options": [
-      "It is good to bring it to God, but it is not promised",
-      "It is a sin",
-      "It always happens if we pray"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "In his NBA example, what does the player worry about?",
-     "options": [
-      "Not sweating",
-      "His new shoes",
-      "The music in the stadium"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What is the lesson of the NBA example?",
-     "options": [
-      "Don't forget the real goal of your life",
-      "Never play sports",
-      "Always stay comfortable"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "short",
-     "q": "Complete: God is the Father who always keeps his ___.",
-     "answers": [
-      "promises",
-      "promise"
-     ]
-    },
-    {
-     "type": "short",
-     "q": "Complete: Remember, we are pilgrims on this ___.",
-     "answers": [
-      "earth"
-     ]
-    }
-   ],
-   "summaryModel": "Fr. Mark Mary says that true hope is a gift from God. It points us to heaven, because God always keeps his promises."
-  },
-  {
    "id": "v04",
    "title": "Priest Explains How to Actually Apologize",
    "channel": "Ascension Presents",
@@ -652,114 +328,6 @@
    "summaryModel": "Fr. Mike says Advent prepares us for Christmas and for meeting Jesus face to face. This Advent we can pray more and ask for forgiveness."
   },
   {
-   "id": "v07",
-   "title": "St. Francis' Secret to Holiness",
-   "channel": "Ascension Presents",
-   "youtubeId": "DZa5Yv7F3Y8",
-   "duration": "7:43",
-   "topic": "santidade",
-   "level": "B1",
-   "speaker": "Fr. Mark Mary, CFR",
-   "verified": "Confirmado no canal Ascension Presents (23/11/2026). Perguntas feitas a partir da transcrição do vídeo.",
-   "keywords": [
-    {
-     "en": "holiness",
-     "pt": "santidade"
-    },
-    {
-     "en": "pride",
-     "pt": "orgulho"
-    },
-    {
-     "en": "self-reliance",
-     "pt": "contar só consigo mesmo"
-    },
-    {
-     "en": "grace",
-     "pt": "graça"
-    },
-    {
-     "en": "gratitude",
-     "pt": "gratidão"
-    },
-    {
-     "en": "manger",
-     "pt": "manjedoura"
-    },
-    {
-     "en": "humble",
-     "pt": "humilde"
-    }
-   ],
-   "questions": [
-    {
-     "type": "mc",
-     "q": "What wrong 'fuel' do we often use to try to become holy?",
-     "options": [
-      "Pride and self-reliance: 'I will do it by my own strength'",
-      "Too much prayer",
-      "Going to Mass every day"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "What is the real fuel for our conversion?",
-     "options": [
-      "Grace, the life of God himself",
-      "A new app on the phone",
-      "Cold showers"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "St. Francis received everything from God with...",
-     "options": [
-      "great gratitude",
-      "fear",
-      "frustration"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "Where did St. Francis contemplate Jesus?",
-     "options": [
-      "In the manger, on the cross and in the Eucharist",
-      "Only in books",
-      "In the mountains"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "mc",
-     "q": "How does Jesus look in these three places?",
-     "options": [
-      "Poor, humble and dependent",
-      "Rich and strong",
-      "Angry and tired"
-     ],
-     "answer": 0
-    },
-    {
-     "type": "short",
-     "q": "Complete: My brothers and sisters, Jesus is the ___.",
-     "answers": [
-      "way"
-     ]
-    },
-    {
-     "type": "short",
-     "q": "Complete: Little by ___, we're going to make it.",
-     "answers": [
-      "little"
-     ]
-    }
-   ],
-   "summaryModel": "Fr. Mark Mary says that we cannot become holy by our own strength. Like St. Francis, we receive grace from Jesus with gratitude."
-  },
-  {
    "id": "v08",
    "title": "Memorize These Three Prayers Today",
    "channel": "Ascension Presents",
@@ -866,6 +434,433 @@
     }
    ],
    "summaryModel": "Fr. Mark Mary invites us to memorize the Creed, the Gloria and the Memorare, and to pray them slowly, even when life is hard."
+  },
+  {
+   "id": "v09",
+   "title": "Feeling Hopeless? Watch This.",
+   "channel": "Ascension Presents",
+   "youtubeId": "jhDzCWD3xOw",
+   "duration": "6:20",
+   "start": 32,
+   "topic": "esperança",
+   "level": "A2",
+   "speaker": "Fr. Mike Schmitz",
+   "verified": "Confirmado no canal Ascension Presents (23/12/2026). Perguntas feitas a partir da transcrição do vídeo. Começa em 0:32, depois de um anúncio do Fr. Josh Johnson.",
+   "tip": "O vídeo começa direto na fala do Fr. Mike (pulei o anúncio do início).",
+   "keywords": [
+    {
+     "en": "hope",
+     "pt": "esperança"
+    },
+    {
+     "en": "virtue",
+     "pt": "virtude"
+    },
+    {
+     "en": "faith, hope and love",
+     "pt": "fé, esperança e caridade"
+    },
+    {
+     "en": "wishful thinking",
+     "pt": "pensamento positivo sem base"
+    },
+    {
+     "en": "to trust",
+     "pt": "confiar"
+    },
+    {
+     "en": "struggle",
+     "pt": "luta, dificuldade"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What are the three theological virtues?",
+     "options": [
+      "Faith, hope and love",
+      "Prayer, work and rest",
+      "Peace, joy and patience"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Which Bible verse made Fr. Mike want to study theology?",
+     "options": [
+      "1 Peter 3:15: always be ready to give a reason for your hope",
+      "John 3:16",
+      "Psalm 23"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "For Fr. Mike, what is hope?",
+     "options": [
+      "Trust in God extended into the future",
+      "Optimism that things will get better",
+      "A big bag that we carry"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What does optimism say?",
+     "options": [
+      "Things will get better",
+      "God will still be good",
+      "I will never suffer"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Hope says that even if things don't change...",
+     "options": [
+      "I will be able to trust God",
+      "I will be happy",
+      "I will get what I want"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: Hope that is not ___ is hope that cannot be trusted.",
+     "answers": [
+      "tested"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Complete: All three theological virtues are ___. (relacionais)",
+     "answers": [
+      "relational"
+     ]
+    }
+   ],
+   "summaryModel": "Fr. Mike says that hope is not optimism. Hope is trust in God extended into the future: even if things don't change, God will still be good and will be with us."
+  },
+  {
+   "id": "v10",
+   "title": "How Do People Become Saints?",
+   "channel": "Ascension Presents",
+   "youtubeId": "0VfXo16Fvt4",
+   "duration": "7:14",
+   "topic": "santos e canonização",
+   "level": "B1",
+   "speaker": "Fr. Mike Schmitz",
+   "verified": "Confirmado no canal Ascension Presents (6/9/2025). Perguntas feitas a partir da transcrição do vídeo.",
+   "tip": "Ele fala rápido. Use 0.75x na primeira vez e acompanhe os 4 passos.",
+   "keywords": [
+    {
+     "en": "saint",
+     "pt": "santo"
+    },
+    {
+     "en": "Servant of God",
+     "pt": "Servo de Deus"
+    },
+    {
+     "en": "Venerable",
+     "pt": "Venerável"
+    },
+    {
+     "en": "Blessed / beatification",
+     "pt": "Beato / beatificação"
+    },
+    {
+     "en": "canonization",
+     "pt": "canonização"
+    },
+    {
+     "en": "miracle",
+     "pt": "milagre"
+    },
+    {
+     "en": "heroic virtue",
+     "pt": "virtude heroica"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What is a saint, according to Fr. Mike?",
+     "options": [
+      "Someone who says yes to God and never stops saying yes",
+      "A person who never makes mistakes",
+      "A person who does famous things"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Does the Church make saints?",
+     "options": [
+      "No. It declares that a person is a saint",
+      "Yes, the pope makes them",
+      "Only bishops make saints"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What is the first step?",
+     "options": [
+      "Servant of God",
+      "Blessed",
+      "Venerable"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "How many miracles does a non-martyr need to be canonized?",
+     "options": [
+      "Two",
+      "One",
+      "Ten"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Which two young men were going to be declared saints?",
+     "options": [
+      "Carlo Acutis and Pier Giorgio Frassati",
+      "Francis and Anthony",
+      "Peter and Paul"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: You don't have to be ___ to be a saint.",
+     "answers": [
+      "perfect"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Complete: The only real tragedy in life is to die saying ___ to God.",
+     "answers": [
+      "no"
+     ]
+    }
+   ],
+   "summaryModel": "Fr. Mike explains the four steps to become a saint: Servant of God, Venerable, Blessed and Saint. He says everyone is called to be a saint by saying yes to God."
+  },
+  {
+   "id": "v11",
+   "title": "Do Catholics Worship Saints?",
+   "channel": "Ascension Presents",
+   "youtubeId": "3K9yGNPaIcA",
+   "duration": "6:49",
+   "topic": "santos, imagens e intercessão",
+   "level": "B1",
+   "speaker": "Fr. Mike Schmitz",
+   "verified": "Confirmado no canal Ascension Presents (21/6/2017). Perguntas feitas a partir da transcrição do vídeo.",
+   "keywords": [
+    {
+     "en": "to worship",
+     "pt": "adorar"
+    },
+    {
+     "en": "statue / painting",
+     "pt": "estátua / pintura"
+    },
+    {
+     "en": "reminder",
+     "pt": "lembrança, lembrete"
+    },
+    {
+     "en": "to intercede / intercession",
+     "pt": "interceder / intercessão"
+    },
+    {
+     "en": "mediator",
+     "pt": "mediador"
+    },
+    {
+     "en": "artist",
+     "pt": "artista"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "What did the missionary from FOCUS believe before?",
+     "options": [
+      "That Catholics worshipped the saints",
+      "That saints don't exist",
+      "That Catholics don't pray"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "For Fr. Mike, statues and paintings of saints are like...",
+     "options": [
+      "pictures of our family",
+      "magic objects",
+      "gods"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What example does Fr. Mike use about praising the saints?",
+     "options": [
+      "Praising a painting also praises the artist",
+      "Praising a car praises the driver",
+      "Praising a song praises the radio"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Who is the one mediator between God and man?",
+     "options": [
+      "Jesus",
+      "Mary",
+      "The pope"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What do the saints in heaven do for us, according to Revelation?",
+     "options": [
+      "They pray for us",
+      "They judge us",
+      "They forget us"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: Worship belongs to God ___.",
+     "answers": [
+      "alone"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Complete: The saints point us more and more to ___.",
+     "answers": [
+      "Jesus",
+      "jesus"
+     ]
+    }
+   ],
+   "summaryModel": "Fr. Mike explains that Catholics do not worship saints. Statues remind us of what God did in their lives, and we ask the saints to pray for us, like we ask a friend."
+  },
+  {
+   "id": "v12",
+   "title": "Understanding the Theology of the Immaculate Conception",
+   "channel": "Ascension Presents",
+   "youtubeId": "zUppdkbtW3k",
+   "duration": "6:03",
+   "start": 14,
+   "topic": "Nossa Senhora",
+   "level": "B1",
+   "speaker": "Fr. Mike Schmitz",
+   "verified": "Confirmado no canal Ascension Presents (8/12/2021). Perguntas feitas a partir da transcrição do vídeo.",
+   "tip": "Ele repete a definição duas vezes. Na segunda vez, tente acompanhar sem legenda.",
+   "keywords": [
+    {
+     "en": "the Immaculate Conception",
+     "pt": "a Imaculada Conceição"
+    },
+    {
+     "en": "original sin",
+     "pt": "pecado original"
+    },
+    {
+     "en": "preserved",
+     "pt": "preservada"
+    },
+    {
+     "en": "the new Eve",
+     "pt": "a nova Eva"
+    },
+    {
+     "en": "to equip",
+     "pt": "capacitar, dar o necessário"
+    },
+    {
+     "en": "vocation",
+     "pt": "vocação"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mc",
+     "q": "Every Marian doctrine is actually about...",
+     "options": [
+      "Jesus",
+      "the pope",
+      "the angels"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What does the Immaculate Conception say?",
+     "options": [
+      "Mary was preserved from original sin from the first moment of her conception",
+      "Jesus was born without a father",
+      "Mary never died"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Who is the new Eve?",
+     "options": [
+      "Mary",
+      "Saint Anne",
+      "Saint Elizabeth"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "Where the old Eve said no, Mary...",
+     "options": [
+      "said yes",
+      "said nothing",
+      "ran away"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mc",
+     "q": "What does God always do when he calls us to a task?",
+     "options": [
+      "He gives us what we need to do it",
+      "He waits for us to be perfect",
+      "He makes it easy"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "short",
+     "q": "Complete: Mary was saved by the merits of her ___. (filho)",
+     "answers": [
+      "son",
+      "Son"
+     ]
+    },
+    {
+     "type": "short",
+     "q": "Complete: Do what Mary did: say ___.",
+     "answers": [
+      "yes"
+     ]
+    }
+   ],
+   "summaryModel": "Fr. Mike explains that Mary was preserved from original sin because of the merits of Jesus. She is the new Eve who said yes, and God also gives us what we need for our vocation."
   }
  ]
 }

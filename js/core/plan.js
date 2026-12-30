@@ -82,9 +82,15 @@ function accuracy(state, tags) {
 }
 
 // Escolhe exercícios de escrita, dando mais peso aos temas em que você mais erra.
+// Exercícios de unidades já concluídas (80%+) saem da escrita: o que você errou nelas já virou cartão.
+// Se sobrarem poucos exercícios, eles voltam, para a sessão não ficar vazia.
 export function pickWriting(state, content, n, rand) {
-  const unlocked = unitStatus(content, state).filter((s) => s.unlocked).map((s) => s.unit.id);
-  const ex = [...exerciseMap(content).values()].filter((e) => !e.unitId || unlocked.includes(e.unitId));
+  const st = unitStatus(content, state);
+  const unlocked = st.filter((s) => s.unlocked).map((s) => s.unit.id);
+  const passed = st.filter((s) => s.passed).map((s) => s.unit.id);
+  const all = [...exerciseMap(content).values()].filter((e) => !e.unitId || unlocked.includes(e.unitId));
+  const fresh = all.filter((e) => !passed.includes(e.unitId));
+  const ex = fresh.length >= n ? fresh : all;
   const weighted = ex.map((e) => ({ e, w: 1 + (1 - accuracy(state, e.tags)) * 3, k: 0 }));
   for (const x of weighted) x.k = Math.pow(rand(), 1 / x.w); // amostragem ponderada
   weighted.sort((a, b) => b.k - a.k);

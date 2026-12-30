@@ -1,6 +1,6 @@
 // App de inglês: telas, navegação e estado. Sem build, sem servidor.
 import { $, $$, esc, toast, floatXp, progressBar, fmtClock, fmtDateBR, INPUT_ATTRS, speakBtn } from './ui.js';
-import { loadState, saveState, addTime, SKILLS, defaultState } from './core/store.js';
+import { loadState, saveState, addTime, SKILLS, defaultState, loadMirror, mirrorFlush, pickNewer, requestPersist } from './core/store.js';
 import { todayStr, weekStart, addDays, daysBetween, monthKey, fmtMinutes } from './core/util.js';
 import { loadBuiltIn, mergeContent, validatePack, KINDS, CONTENT_FORMAT, LEVELS } from './core/content.js';
 import { buildSession, dayTypeFor, DAY_INFO, BLOCK_INFO, sessionsDoneThisWeek, unitStatus, currentLevel, weekSecondsBySkill, streak, CYCLE } from './core/plan.js';
@@ -8,13 +8,13 @@ import { countDue, isDue } from './core/srs.js';
 import { normalize } from './core/check.js';
 import { backupToText, backupFileName, parseBackup } from './core/backup.js';
 import { makeIcs } from './core/ics.js';
-import { projections, accuracyTrend, weakestSkill, weakestTopic, START_POINTS, LEVEL_HOURS } from './core/insights.js';
+import { projections, accuracyTrend, weakestSkill, weakestTopic, START_POINTS, LEVEL_HOURS, history } from './core/insights.js';
 import { speak, stopSpeaking, voices, canSpeak } from './speech.js';
 import { RUNNERS, runUnit, runReading, runPrayer, runVideo, lessonHtml } from './blocks.js';
 import { icon } from './icons.js';
 import { heroArt, saintArt, saintPicture, heroPicture, bindFallbacks, HERO_PAINTING, banner } from './art.js';
 
-export const APP_VERSION = '1.6.0';
+export const APP_VERSION = '1.7.0';
 
 const SKILL_LABEL = { anki: 'Cartões', escrita: 'Escrita', aula: 'Aula', listening: 'Listening', speaking: 'Speaking', leitura: 'Leitura' };
 const SKILL_SPLIT = { escrita: 75, listening: 75, aula: 60, speaking: 60, anki: 45, leitura: 45 }; // minutos de 6 h
@@ -117,9 +117,15 @@ function startTimer(skill, initial, onTick) {
     onTick && onTick(elapsed);
     if (pending >= 10) flush();
   }, 1000);
-  const stop = () => { clearInterval(id); flush(); };
+  // Ao sair do app (trocar de app, bloquear a tela), salva na hora os segundos que ainda não tinham sido gravados.
+  const onHide = () => { if (document.visibilityState !== 'visible') { flush(); mirrorFlush(); } };
+  document.addEventListener('visibilitychange', onHide);
+  window.addEventListener('pagehide', onHide);
+  const stop = () => { clearInterval(id); document.removeEventListener('visibilitychange', onHide); window.removeEventListener('pagehide', onHide); flush(); };
   cleanup.push(stop);
-  return { elapsed: () => elapsed, stop };
+  // Tempo estudado fora da tela do app (ex.: vídeo aberto no app do YouTube).
+  const add = (secs) => { const n = Math.max(0, Math.round(secs)); if (!n) return; elapsed += n; pending += n; onTick && onTick(elapsed); flush(); };
+  return { elapsed: () => elapsed, stop, add };
 }
 
 function header(title, back = '#/hoje') {
@@ -223,7 +229,7 @@ function viewBlock(n) {
     clockEl.textContent = fmtClock(e);
     barEl.innerHTML = progressBar(e, b.minutes * 60, e >= b.minutes * 60 ? 'full' : '');
   });
-  const tm = { elapsed: () => timer.elapsed(), target: () => b.minutes * 60 };
+  const tm = { elapsed: () => timer.elapsed(), target: () => b.minutes * 60, add: (x) => timer.add(x) };
   const finish = (res = {}) => {
     timer.stop();
     stopSpeaking();
@@ -246,7 +252,7 @@ function practice(title, skill, back, run) {
   view().innerHTML = `${header(title, back)}<div class="block-meta"><span>Prática livre</span><span class="clock">${icon('timer')} <b>0:00</b></span></div><div class="block-body"></div>`;
   const clockEl = $('.clock b');
   const timer = startTimer(skill, 0, (e) => { clockEl.textContent = fmtClock(e); });
-  run($('.block-body'), () => { timer.stop(); checkMedals(); save(); go(back); }, { elapsed: () => timer.elapsed(), target: () => 15 * 60 });
+  run($('.block-body'), () => { timer.stop(); checkMedals(); save(); go(back); }, { elapsed: () => timer.elapsed(), target: () => 15 * 60, add: (x) => timer.add(x) });
 }
 
 // ---------- Tela: Unidades ----------
@@ -326,13 +332,15 @@ function levelHtml() {
   }).join('');
   const paceLine = pc.source === 'real'
     ? `Seu ritmo real: <b>${fmtH(pc.hoursPerWeek)} h por semana</b> (média dos últimos ${pc.days} dias).`
-    : `Ainda há pouco histórico, então usei a sua meta: <b>${fmtH(pc.hoursPerWeek)} h por semana</b>. Depois de 2 semanas de uso, vale o seu ritmo real.`;
+    : pc.source === 'misto'
+      ? `Seu ritmo real até agora é de ${fmtH(pc.real)} h por semana (${pc.days} dia(s) desde o primeiro estudo). Como ainda é pouco tempo, misturei com a sua meta de ${fmtH(pc.planned)} h: <b>${fmtH(pc.hoursPerWeek)} h por semana</b>. A cada dia o ritmo real pesa mais; com 2 semanas, vale só ele.`
+      : `Ainda não há estudo registrado, então usei a sua meta: <b>${fmtH(pc.hoursPerWeek)} h por semana</b>.`;
   const gate = est.level !== 'A2' && unitsLevel === 'A2'
     ? `<p class="small">Pelas horas você já está no ${est.level}. Conclua as unidades A2 com 80% para confirmar.</p>` : '';
   return `<section class="card level-card"><h2>Seu nível e projeção</h2>
     <div class="lvl-head"><span class="lvl-badge">${est.level}</span>
       <div><b>${est.next ? `${Math.round(est.pct * 100)}% do caminho até o ${est.next}` : 'Nível C1 alcançado'}</b>
-      <small>${fmtH(est.studied)} h estudadas no app · nível pelas unidades: ${unitsLevel}</small></div></div>
+      <small>${fmtH(est.studied)} h estudadas no app${est.next ? ` · faltam cerca de ${fmtH(Math.max(0, LEVEL_HOURS[est.next] - est.hours))} h de ${fmtH(LEVEL_HOURS[est.next] - LEVEL_HOURS[est.level])} h até o ${est.next}` : ''} · nível pelas unidades: ${unitsLevel}</small></div></div>
     ${est.next ? progressBar(est.pct * 100, 100, 'good') : ''}
     <p class="small">${paceLine}</p>
     <div class="proj">${rows}</div>
@@ -384,14 +392,12 @@ function viewProgress() {
   const topics = Object.entries(state.topicStats).filter(([, v]) => v.total >= 3).sort((a, b) => a[1].right / a[1].total - b[1].right / b[1].total);
   const scale = state.settings.weeklyGoalMin / 360;
 
-  // Últimas 4 semanas em horas
-  const weeksHist = [3, 2, 1, 0].map((k) => {
-    const ws = addDays(weekStart(t), -7 * k);
-    const we = addDays(ws, 6);
-    let sec = 0;
-    for (const [d, v] of Object.entries(state.log)) if (d >= ws && d <= we) sec += Object.values(v).reduce((a, b) => a + b, 0);
-    return { ws, sec };
-  });
+  // Histórico completo, guardado no aparelho (e na cópia do IndexedDB).
+  const hi = history(state, t, 8);
+  const weekMax = Math.max(goal, ...hi.weeks.map((w) => w.sec), 1);
+  const dayMax = Math.max(state.settings.weeklyGoalMin * 60 / 5, ...hi.lastDays.map((d) => d.sec), 1);
+  const WD = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+  const wd = (d) => WD[new Date(Number(d.slice(0, 4)), Number(d.slice(5, 7)) - 1, Number(d.slice(8, 10)), 12).getDay()];
 
   view().innerHTML = `<header class="top"><h1>Progresso</h1></header>${banner('trinity', 'screen-banner')}
     ${levelHtml()}
@@ -405,8 +411,15 @@ function viewProgress() {
     <section class="card"><h2>Horas por habilidade (semana)</h2>
       ${SKILLS.map((k) => `<div class="skill-row"><span>${SKILL_LABEL[k]}</span><span class="small">${fmtMinutes(bySkill[k] || 0)} / ${fmtMinutes(SKILL_SPLIT[k] * 60 * scale)}</span>${progressBar(bySkill[k] || 0, SKILL_SPLIT[k] * 60 * scale)}</div>`).join('')}
     </section>
-    <section class="card"><h2>Últimas 4 semanas</h2>
-      <div class="hist">${weeksHist.map((w) => `<div class="hcol"><span class="hbar" style="height:${Math.min(100, (w.sec / Math.max(goal, 1)) * 100)}%"></span><small>${fmtDateBR(w.ws).slice(0, 5)}</small><b>${(w.sec / 3600).toFixed(1)}h</b></div>`).join('')}</div>
+    <section class="card"><h2>Histórico de estudo</h2>
+      <div class="stats"><div><b>${fmtH(hi.totalSec / 3600)} h</b><span>no total${hi.first ? `, desde ${fmtDateBR(hi.first)}` : ''}</span></div><div><b>${hi.daysStudied}</b><span>dias com estudo</span></div><div><b>${fmtMinutes(hi.avgPerStudyDay)}</b><span>média por dia estudado</span></div><div><b>${hi.bestDay ? fmtMinutes(hi.bestDay.sec) : '0 min'}</b><span>melhor dia${hi.bestDay ? ` (${fmtDateBR(hi.bestDay.date).slice(0, 5)})` : ''}</span></div></div>
+      <h3 class="sub">Por semana</h3>
+      <div class="hist${hi.weeks.length > 5 ? ' many' : ''}">${hi.weeks.map((w) => `<div class="hcol"><span class="hbar" style="height:${Math.min(100, (w.sec / weekMax) * 100)}%"></span><small>${fmtDateBR(w.ws).slice(0, 5)}</small><b>${(w.sec / 3600).toFixed(1).replace('.', ',')}h</b></div>`).join('')}</div>
+      <p class="small">A meta da semana é ${fmtMinutes(goal)}. Cada coluna começa na segunda-feira.</p>
+      ${hi.lastDays.length ? `<h3 class="sub">Últimos dias</h3>
+      ${hi.lastDays.map((d) => `<div class="skill-row"><span>${wd(d.date)} ${fmtDateBR(d.date).slice(0, 5)}</span><span class="small">${d.sec ? fmtMinutes(d.sec) : 'sem estudo'}</span>${progressBar(d.sec, dayMax, d.sec ? '' : 'low')}</div>`).join('')}` : ''}
+      ${hi.manualSec ? `<p class="small">Inclui ${fmtMinutes(hi.manualSec)} lançados à mão.</p>` : ''}
+      <p class="small">Tudo fica guardado neste iPhone, em duas cópias. Mesmo assim, faça o backup toda semana em Mais › Backup.</p>
     </section>
     <section class="card"><h2>Cartões</h2>
       <div class="stats"><div><b>${due}</b><span>devidos hoje</span></div><div><b>${seen}</b><span>já vistos</span></div><div><b>${learned}</b><span>firmes (21+ dias)</span></div><div><b>${cards.length}</b><span>no baralho</span></div></div>
@@ -737,7 +750,7 @@ function render() {
     }
     case 'video': {
       const v = content.videos.find((x) => x.id === parts[1]);
-      return v ? practice(v.title, 'listening', '#/ler', (el, done) => runVideo(ctx, v, el, done)) : go('#/ler');
+      return v ? practice(v.title, 'listening', '#/ler', (el, done, tm) => runVideo(ctx, v, el, done, tm)) : go('#/ler');
     }
     case 'baralho': return viewDeck();
     case 'tempo': return viewTime();
@@ -757,6 +770,13 @@ async function boot() {
     view().innerHTML = '<div class="card">Não consegui carregar o conteúdo. Abra o app uma vez com internet para ele ficar disponível offline.</div>';
     return;
   }
+  // Se o localStorage tiver sido apagado, recupera o histórico pela cópia do IndexedDB (e vice-versa).
+  const mirror = await loadMirror();
+  const best = pickNewer(state, mirror);
+  if (best !== state) state = best;
+  save();
+  requestPersist();
+  window.addEventListener('pagehide', () => mirrorFlush());
   rebuildContent();
   applyTheme();
   document.querySelectorAll('[data-ic]').forEach((el) => { el.innerHTML = icon(el.dataset.ic); });

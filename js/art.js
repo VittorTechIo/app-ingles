@@ -15,6 +15,14 @@ const SAINTS = {
   s06: { name: 'Santa Cecília', a: '#FDF2EC', b: '#F0C6AE', ink: '#A2614A', symbols: ['music', 'flower'] },
   s07: { name: 'Santa Teresa de Calcutá', a: '#F1F6FC', b: '#A9C2E5', ink: '#3F619A', symbols: ['hand-heart', 'heart'] },
   s08: { name: 'São Carlo Acutis', a: '#EDF8F6', b: '#A9DCD3', ink: '#3C8277', symbols: ['laptop', 'sparkles'] },
+  s09: { name: 'São Bento', a: '#F4F1EA', b: '#CFC2A3', ink: '#6E5B36', symbols: ['book', 'cross'] },
+  s10: { name: 'Santa Rita de Cássia', a: '#FBEFF3', b: '#E9B9C9', ink: '#97506A', symbols: ['flower', 'heart'] },
+  s11: { name: 'São Padre Pio', a: '#F5EFEA', b: '#D8C0AE', ink: '#7D5A44', symbols: ['hand-heart', 'cross'] },
+  s12: { name: 'São João Paulo II', a: '#F2F5FB', b: '#B9C8E6', ink: '#4A5F92', symbols: ['church', 'heart'] },
+  s13: { name: 'Santa Joana d’Arc', a: '#EEF3FA', b: '#AFC3E3', ink: '#3E5D8F', symbols: ['flame', 'star'] },
+  s14: { name: 'Santa Dulce dos Pobres', a: '#EEF5FB', b: '#A8C9E8', ink: '#3B6791', symbols: ['hand-heart', 'heart'] },
+  s17: { name: 'Santa Josefina Bakhita', a: '#F6F1EA', b: '#DCC6A6', ink: '#7A5E3A', symbols: ['heart', 'sparkles'] },
+  s20: { name: 'São Pedro', a: '#EEF4F6', b: '#ADCBD4', ink: '#3F6E7B', symbols: ['church', 'cross'] },
 };
 const DEFAULT = { a: '#F6F3EE', b: '#D9CBB4', ink: '#7A6648', symbols: ['cross', 'sparkles'] };
 

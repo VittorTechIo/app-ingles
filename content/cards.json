@@ -24,16 +24,6 @@
    "note": "\"No violão\" = on guitar; \"na igreja\" = at church; \"para amanhã\" = for tomorrow."
   },
   {
-   "id": "c003",
-   "front": "Eu ensaiei por duas horas.",
-   "back": "I rehearsed for two hours.",
-   "tags": [
-    "past-ed",
-    "prepositions",
-    "spelling"
-   ]
-  },
-  {
    "id": "c004",
    "front": "Eu gostei desta música.",
    "back": "I liked this song.",
@@ -61,95 +51,6 @@
    ],
    "tags": [
     "work"
-   ]
-  },
-  {
-   "id": "c007",
-   "front": "altar",
-   "back": "altar",
-   "tags": [
-    "church-vocab",
-    "spelling"
-   ]
-  },
-  {
-   "id": "c008",
-   "front": "homilia",
-   "back": "homily",
-   "tags": [
-    "church-vocab",
-    "spelling"
-   ]
-  },
-  {
-   "id": "c009",
-   "front": "Eucaristia",
-   "back": "Eucharist",
-   "tags": [
-    "church-vocab",
-    "spelling"
-   ]
-  },
-  {
-   "id": "c010",
-   "front": "confissão",
-   "back": "confession",
-   "tags": [
-    "church-vocab",
-    "spelling"
-   ]
-  },
-  {
-   "id": "c011",
-   "front": "terço / rosário",
-   "back": "rosary",
-   "tags": [
-    "church-vocab"
-   ]
-  },
-  {
-   "id": "c012",
-   "front": "santo / santa",
-   "back": "saint",
-   "tags": [
-    "church-vocab"
-   ]
-  },
-  {
-   "id": "c013",
-   "front": "dia de festa (de um santo)",
-   "back": "feast day",
-   "tags": [
-    "church-vocab"
-   ]
-  },
-  {
-   "id": "c014",
-   "front": "paróquia",
-   "back": "parish",
-   "tags": [
-    "church-vocab",
-    "spelling"
-   ]
-  },
-  {
-   "id": "c015",
-   "front": "padre",
-   "back": [
-    "priest",
-    "father"
-   ],
-   "tags": [
-    "church-vocab"
-   ]
-  },
-  {
-   "id": "c016",
-   "front": "coral",
-   "back": "choir",
-   "tags": [
-    "church-vocab",
-    "spelling"
    ]
   },
   {
@@ -1484,6 +1385,178 @@
    ],
    "tags": [
     "past-irregular",
+    "prepositions",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c151",
+   "front": "Nós rezamos o terço na igreja ontem.",
+   "back": [
+    "We prayed the rosary at church yesterday.",
+    "We prayed the rosary in church yesterday."
+   ],
+   "tags": [
+    "past-ed",
+    "prepositions",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c152",
+   "front": "O padre abençoou as crianças.",
+   "back": "The priest blessed the children.",
+   "tags": [
+    "past-ed",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c153",
+   "front": "Ela se confessou no sábado.",
+   "back": [
+    "She went to confession on Saturday.",
+    "She confessed on Saturday."
+   ],
+   "tags": [
+    "past-irregular",
+    "prepositions",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c154",
+   "front": "São Bento escreveu uma regra para os monges.",
+   "back": "Saint Benedict wrote a rule for monks.",
+   "tags": [
+    "past-irregular",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c155",
+   "front": "Santa Rita perdoou os inimigos do marido.",
+   "back": [
+    "Saint Rita forgave her husband's enemies.",
+    "Saint Rita forgave the enemies of her husband."
+   ],
+   "tags": [
+    "past-irregular",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c156",
+   "front": "Irmã Dulce cuidou dos doentes em Salvador.",
+   "back": "Sister Dulce cared for the sick in Salvador.",
+   "tags": [
+    "past-ed",
+    "prepositions",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c157",
+   "front": "Pedro negou Jesus três vezes.",
+   "back": "Peter denied Jesus three times.",
+   "tags": [
+    "past-ed",
+    "spelling",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c158",
+   "front": "Nós assistimos à Missa no domingo.",
+   "back": [
+    "We attended Mass on Sunday.",
+    "We went to Mass on Sunday."
+   ],
+   "tags": [
+    "past-ed",
+    "prepositions",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c159",
+   "front": "padroeiro / padroeira",
+   "back": [
+    "patron saint",
+    "patron"
+   ],
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c160",
+   "front": "peregrinação",
+   "back": "pilgrimage",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c161",
+   "front": "bênção",
+   "back": "blessing",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c162",
+   "front": "mártir",
+   "back": "martyr",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c163",
+   "front": "misericórdia",
+   "back": "mercy",
+   "tags": [
+    "church-vocab",
+    "spelling"
+   ]
+  },
+  {
+   "id": "c164",
+   "front": "Nossa Senhora",
+   "back": [
+    "Our Lady",
+    "the Virgin Mary"
+   ],
+   "tags": [
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c165",
+   "front": "Eu não rezei ontem à noite.",
+   "back": [
+    "I didn't pray last night.",
+    "I did not pray last night."
+   ],
+   "tags": [
+    "past-neg-q",
+    "church-vocab"
+   ]
+  },
+  {
+   "id": "c166",
+   "front": "Você foi à Missa ontem?",
+   "back": [
+    "Did you go to Mass yesterday?"
+   ],
+   "tags": [
+    "past-neg-q",
     "prepositions",
     "church-vocab"
    ]

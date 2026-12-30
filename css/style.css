@@ -202,6 +202,8 @@ input[type=checkbox] { width: 22px; height: 22px; accent-color: var(--primary); 
 .hcol { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 4px; }
 .hbar { width: 64%; background: linear-gradient(180deg, #A9BEE3, var(--primary)); border-radius: 10px 10px 6px 6px; min-height: 4px; }
 .hcol small { color: var(--muted); font-size: .74rem; }
+.hist.many { gap: 6px; } .hist.many .hbar { width: 80%; } .hist.many small, .hist.many b { font-size: .68rem; }
+.card h3.sub { font-size: .92rem; margin: 16px 2px 8px; color: var(--muted); font-weight: 600; }
 .timeline { position: relative; height: 92px; margin: 10px 18px 6px; }
 .tl-track { position: absolute; top: 40px; left: 0; right: 0; height: 8px; background: var(--soft); border-radius: 99px; overflow: hidden; }
 .tl-fill { display: block; height: 100%; background: linear-gradient(90deg, #EBD3A6, var(--gold)); }
